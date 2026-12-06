@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T08:03:39+00:00",
+ "updated_at": "2026-12-06T20:53:21+00:00",
  "sources": {
   "builtin": {
-   "fetched_at": "2026-12-06T08:03:36+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": 1,
    "builtin": true
   },
   "jichang-tuijian": {
-   "fetched_at": "2026-12-06T08:03:36+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": [
     "happy.bigmess.org",
     "sleddc9.com"
@@ -17,7 +17,7 @@
    "csv": ""
   },
   "dijiajichang": {
-   "fetched_at": "2026-12-06T08:03:36+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": [
     "5.6bcloud.top",
     "666.66jc.top",
@@ -34,7 +34,7 @@
    "csv": ""
   },
   "xingjiabijichang": {
-   "fetched_at": "2026-12-06T08:03:36+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": [
     "666.subef.top",
     "ktmcloud.link",
@@ -50,7 +50,7 @@
    "csv": ""
   },
   "cheap-airports": {
-   "fetched_at": "2026-12-06T08:03:36+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": [
     "repostars.dev",
     "sink.cheapairports.dpdns.org"
@@ -59,7 +59,7 @@
    "csv": ""
   },
   "vpn-deep-test": {
-   "fetched_at": "2026-12-06T08:03:37+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": [
     "xn--5hqx9equq.com",
     "xn--mes358a9urctx.com"
@@ -68,13 +68,13 @@
    "csv": ""
   },
   "airport-recommendations-2026": {
-   "fetched_at": "2026-12-06T08:03:37+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": [],
    "kind": "airports-json",
    "csv": ""
   },
   "telegram-group": {
-   "fetched_at": "2026-12-06T08:03:37+00:00",
+   "fetched_at": "2026-12-06T20:53:19+00:00",
    "domains": [
     "accboy9tgge.acceboy.com",
     "blog.rawstack.co",
@@ -87,7 +87,7 @@
    "csv": ""
   },
   "sspanel-mining": {
-   "fetched_at": "2026-12-06T08:03:38+00:00",
+   "fetched_at": "2026-12-06T20:53:20+00:00",
    "domains": [
     "2233.wtf",
     "4thunter.net",
@@ -139,7 +139,7 @@
    "csv": "mining_2025-11-03 21-50-07.csv"
   },
   "hwanz-airports": {
-   "fetched_at": "2026-12-06T08:03:38+00:00",
+   "fetched_at": "2026-12-06T20:53:20+00:00",
    "domains": [
     "1.2beibei.com",
     "222.boostnet3.com",
@@ -973,7 +973,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:38+00:00",
+   "last_scanned": "2026-12-06T20:53:20+00:00",
    "status": "failed",
    "sspanel_mining_label": "Email Validation",
    "probe": true,
@@ -1037,7 +1037,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:39+00:00",
+   "last_scanned": "2026-12-06T20:53:21+00:00",
    "status": "failed",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1085,7 +1085,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:39+00:00",
+   "last_scanned": "2026-12-06T20:53:21+00:00",
    "status": "failed",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1117,7 +1117,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:38+00:00",
+   "last_scanned": "2026-12-06T20:53:20+00:00",
    "status": "failed",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1133,7 +1133,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:38+00:00",
+   "last_scanned": "2026-12-06T20:53:20+00:00",
    "status": "failed",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1213,7 +1213,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:39+00:00",
+   "last_scanned": "2026-12-06T20:53:20+00:00",
    "status": "failed",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1456,7 +1456,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:38+00:00",
+   "last_scanned": "2026-12-06T20:53:20+00:00",
    "status": "failed",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1571,7 +1571,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:38+00:00",
+   "last_scanned": "2026-12-06T20:53:20+00:00",
    "status": "failed",
    "sspanel_mining_label": "Email Validation",
    "probe": true,
@@ -1587,7 +1587,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-06T08:03:38+00:00",
+   "last_scanned": "2026-12-06T20:53:20+00:00",
    "status": "failed",
    "sspanel_mining_label": "Email Validation",
    "probe": true,
