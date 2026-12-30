@@ -89,11 +89,14 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 
 ## 当前结果（2026-12-30）
 
-- registry：317 个机场；7 个 qualified，写入 `whitelist`
-- 已产出节点（`nodes/scan_*_nodes.txt`）：bgpnet.org、easier.site、huojian888.xyz、
-  huojian999.xyz、linbei.net、paofu.cloud、yiyo.io
+- registry：318 个机场；7 个 qualified，写入 `whitelist`（最终以
+  `nodes/airport_registry.json` 为准）
+- 当前 whitelist：bgpnet.org、easier.site、huojian888.xyz、huojian999.xyz、
+  linbei.net、user.huojian999.com、yiyo.io
 - yiyo.io 通过 `SCAN_ACCOUNTS` 已有账号登录（Turnstile 无法自动注册）
 - 其它新增站点通过 CF 邮箱或 Gmail 别名 + 邮箱验证码自动注册
+- 站点状态会波动：例如 paofu.cloud 在触发运行中返回 HTTP 404 被排除，
+  下一轮若恢复且再次进入候选，仍会重新扫描
 
 ## License
 
