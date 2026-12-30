@@ -55,8 +55,14 @@ try:
 except ImportError:  # pragma: no cover
     CfMailRegister = None
 
-# CF 邮箱注册器单例：只初始化一次（无凭据时会尝试部署/读 KV，每次实例化很慢）
+try:
+    from _gmail_register import GmailAliasRegister  # noqa: E402
+except ImportError:  # pragma: no cover
+    GmailAliasRegister = None
+
+# CF / Gmail 邮箱注册器单例：只初始化一次（无凭据时初始化失败，之后直接跳过）
 _cf_register = None
+_gmail_register = None
 
 
 def _get_cf_register():
@@ -64,13 +70,26 @@ def _get_cf_register():
     if _cf_register is None and CfMailRegister is not None:
         try:
             _cf_register = CfMailRegister()
-        except Exception:
+        except Exception:  # noqa: BLE001
             _cf_register = False
     return _cf_register if _cf_register else None
+
+
+def _get_gmail_register():
+    global _gmail_register
+    if _gmail_register is None and GmailAliasRegister is not None:
+        try:
+            _gmail_register = GmailAliasRegister()
+        except Exception:  # noqa: BLE001
+            _gmail_register = False
+    return _gmail_register if _gmail_register else None
 
 SOURCE_NAME = "SSPanelScan"
 TIMEOUT = int(os.getenv("SCAN_TIMEOUT", "20"))
 ONLY_PROBE = os.getenv("SCAN_ONLY_PROBE", "") == "1"
+# 邮箱验证码等待时间；collect_airports 的单机场超时也要大于它
+EMAIL_CODE_TIMEOUT = int(os.getenv("SCAN_EMAIL_CODE_TIMEOUT", "60"))
+SEND_PATHS = ("/auth/send", "/auth/email/verify/1", "/auth/email/verify/2")
 
 # 实测可注册的邮箱域（heduian 等 SSPanel 机场；icandoit.eu.org 被部分机场黑名单）
 FALLBACK_DOMAINS = ("163.com", "126.com", "qq.com", "outlook.com")
@@ -112,7 +131,11 @@ def load_airports() -> list[dict]:
             continue
         if not base.startswith("http"):
             base = f"https://{base}"
-        normalized.append({"name": name, "base": base})
+        normalized.append({
+            "name": name,
+            "base": base,
+            "invite_code": str(item.get("invite_code") or "").strip(),
+        })
     return normalized
 
 
@@ -126,18 +149,21 @@ def _request(
     path: str,
     method: str = "GET",
     data: dict[str, str] | None = None,
+    referer: str | None = None,
 ) -> tuple[int, str]:
     headers = {
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
-        "Referer": f"{base}{path}",
+        "Referer": referer or f"{base}{path}",
         "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
     }
     body = None
     if data is not None:
         body = urllib.parse.urlencode(data).encode("utf-8")
         headers["Content-Type"] = "application/x-www-form-urlencoded"
         headers["X-Requested-With"] = "XMLHttpRequest"
+        headers["Origin"] = base
     request = urllib.request.Request(
         f"{base}{path}", data=body, headers=headers, method=method
     )
@@ -171,27 +197,109 @@ def _random_password() -> str:
     return "".join(secrets.choice(string.ascii_letters + string.digits) for _ in range(12)) + "Aa1!"
 
 
+def _mask_email(email: str) -> str:
+    try:
+        local, domain = str(email).split("@", 1)
+        return (local[:2] + "***@" + domain) if local else "***@" + domain
+    except ValueError:
+        return "***"
+
+
+def _json_from_body(body: str) -> dict:
+    """解析响应开头的 JSON；SSPanel 偶尔在 JSON 后附带 PHP Warning。"""
+    text = (body or "").lstrip("\ufeff \t\r\n")
+    if not text.startswith("{"):
+        raise ValueError("响应不是 JSON")
+    data, _ = json.JSONDecoder().raw_decode(text)
+    if not isinstance(data, dict):
+        raise ValueError("响应不是 JSON 对象")
+    return data
+
+
+_KNOWN_ACCOUNTS_CACHE: dict[str, dict] | None = None
+
+
+def _account_key(value: str) -> str:
+    text = str(value or "").strip().lower()
+    if text.startswith("http"):
+        text = urllib.parse.urlsplit(text).netloc
+    text = text.split("/")[0]
+    if text.startswith("www."):
+        text = text[4:]
+    return text
+
+
+def _load_known_accounts() -> dict[str, dict]:
+    """SCAN_ACCOUNTS：已有账号 JSON（secret），避免对验证码/人机验证站点硬注册。
+
+    支持两种结构：
+      {"yiyo.io": {"email": "...", "password": "..."}}
+      [{"domain": "yiyo.io", "email": "...", "password": "..."}]
+    """
+    global _KNOWN_ACCOUNTS_CACHE
+    if _KNOWN_ACCOUNTS_CACHE is not None:
+        return _KNOWN_ACCOUNTS_CACHE
+    raw = os.getenv("SCAN_ACCOUNTS", "").strip()
+    accounts: dict[str, dict] = {}
+    if raw:
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            print("[!] SCAN_ACCOUNTS 不是合法 JSON，忽略已有账号")
+            data = {}
+        items: list[tuple[str, dict]] = []
+        if isinstance(data, dict):
+            items = [(k, v) for k, v in data.items() if isinstance(v, dict)]
+        elif isinstance(data, list):
+            for item in data:
+                if isinstance(item, dict):
+                    items.append((item.get("domain") or item.get("host") or item.get("base") or "", item))
+        for domain, cred in items:
+            email = str(cred.get("email") or cred.get("username") or "").strip()
+            password = str(cred.get("password") or cred.get("passwd") or "").strip()
+            key = _account_key(domain)
+            if key and email and password:
+                accounts[key] = {"email": email, "password": password}
+    _KNOWN_ACCOUNTS_CACHE = accounts
+    return accounts
+
+
+def _known_account(base: str) -> dict | None:
+    accounts = _load_known_accounts()
+    if not accounts:
+        return None
+    key = _account_key(base)
+    if key in accounts:
+        return accounts[key]
+    host = urllib.parse.urlsplit(base).hostname or ""
+    if host.startswith("www."):
+        host = host[4:]
+    return accounts.get(host)
+
+
 def register(
-    session: urllib.request.OpenerDirector, base: str, email: str, password: str
+    session: urllib.request.OpenerDirector, base: str, email: str, password: str,
+    emailcode: str = "", code: str = "0",
 ) -> bool:
+    payload = {
+        "email": email,
+        "name": email.split("@")[0],
+        "passwd": password,
+        "repasswd": password,
+        "code": str(code or "0"),
+    }
+    # 不需要邮箱验证码的站点不要带空 emailcode，避免个别后端把它当“必填但为空”
+    if emailcode:
+        payload["emailcode"] = emailcode
     status, body = _request(
-        session,
-        base,
-        "/auth/register",
-        method="POST",
-        data={
-            "email": email,
-            "name": email.split("@")[0],
-            "passwd": password,
-            "repasswd": password,
-            "code": "0",
-        },
+        session, base, "/auth/register", method="POST", data=payload,
+        referer=f"{base}/auth/register",
     )
     if status != 200:
         return False
     try:
-        data = json.loads(body)
-    except json.JSONDecodeError:
+        data = _json_from_body(body)
+    except Exception:  # noqa: BLE001
         return False
     return data.get("ret") == 1
 
@@ -204,15 +312,59 @@ def login(
         base,
         "/auth/login",
         method="POST",
-        data={"email": email, "passwd": password, "remember_me": "on"},
+        data={"email": email, "passwd": password, "code": "", "remember_me": "on"},
+        referer=f"{base}/auth/login",
     )
     if status != 200:
         return False
     try:
-        data = json.loads(body)
-    except json.JSONDecodeError:
+        data = _json_from_body(body)
+    except Exception:  # noqa: BLE001
         return False
     return data.get("ret") == 1
+
+
+def send_email_code(
+    session: urllib.request.OpenerDirector, base: str, email: str
+) -> tuple[bool, str]:
+    """发送邮箱验证码，兼容 SSPanel 常见的三种路由。
+
+    - /auth/send                     普通 SSPanel（bgpnet / easier / linbei）
+    - /auth/email/verify/1|2         部分定制版（huojian 系列）
+    """
+    notes: list[str] = []
+    for path in SEND_PATHS:
+        status, body = _request(
+            session, base, path, method="POST", data={"email": email},
+            referer=f"{base}/auth/register",
+        )
+        if status != 200:
+            notes.append(f"{path}: HTTP {status}")
+            continue
+        try:
+            data = _json_from_body(body)
+        except Exception:  # noqa: BLE001
+            notes.append(f"{path}: 非 JSON")
+            continue
+        if data.get("ret") == 1:
+            return True, f"{path}: {data.get('msg', 'ok')}"
+        notes.append(f"{path}: {data.get('msg', 'ret=' + str(data.get('ret')))}")
+    return False, "; ".join(notes)
+
+
+def allowed_email_domains(
+    session: urllib.request.OpenerDirector, base: str
+) -> set[str]:
+    """读取注册页 email_postfix 下拉框，返回站点允许的邮箱后缀（如 @gmail.com）。"""
+    status, body = _request(
+        session, base, "/auth/register", referer=f"{base}/auth/register"
+    )
+    if status != 200:
+        return set()
+    return {
+        m.group(1).lower()
+        for m in re.finditer(r'<option[^>]+value=["\'](@[^"\']+)["\']', body, re.I)
+    }
 
 
 def fetch_nodes(
@@ -222,8 +374,9 @@ def fetch_nodes(
     if status != 200:
         return [], {"error": f"HTTP {status}"}
     try:
-        data = json.loads(body)
-    except json.JSONDecodeError:
+        # yiyo 等站点会在 JSON 后附带 PHP Warning，不能直接 json.loads
+        data = _json_from_body(body)
+    except Exception:  # noqa: BLE001
         return [], {"error": "non-json"}
     if data.get("ret") != 1 or not isinstance(data.get("nodeinfo"), dict):
         return [], {"error": f"ret={data.get('ret')}"}
@@ -255,34 +408,124 @@ def scan_one(airport: dict) -> dict:
     if ONLY_PROBE:
         return result
 
-    # 注册：优先 CF 邮箱（单例，只初始化一次），失败降级随机邮箱
-    email, password = "", ""
-    cf_reg = _get_cf_register()
-    if cf_reg is not None:
+    # 1) 已有账号优先：人机验证/关闭注册的站点可用 SCAN_ACCOUNTS secret 登录
+    known = _known_account(base)
+    if known:
         try:
-            email = cf_reg.new_email()
-            password = _random_password()
-            if register(session, base, email, password):
+            if login(session, base, known["email"], known["password"]):
+                result["known_account"] = True
                 result["registered"] = True
-                result["email_domain"] = email.split("@")[1]
-        except Exception:
+                result["login"] = True
+                result["email_domain"] = known["email"].split("@")[-1]
+                result["note"] = "使用已有账号登录"
+                links, info = fetch_nodes(session, base)
+                info = dict(info)
+                info.pop("email", None)  # 不把已有账号邮箱写进公开 probe.json
+                result["links"] = links
+                result.update(info)
+                if not links:
+                    result["note"] = "已有账号登录成功，但无可用节点（可能无流量/未订阅）"
+                return result
+            print("    [i] 已有账号登录失败，尝试自动注册")
+        except Exception as exc:  # noqa: BLE001
+            print(f"    [!] 已有账号登录异常: {exc}")
+
+    # 2) 自动注册：按注册页允许的邮箱域选择 CF 域名 / Gmail 加号别名
+    code = str(airport.get("invite_code") or "0")
+    allowed = allowed_email_domains(session, base)
+    cf_reg = _get_cf_register()
+    gmail_reg = _get_gmail_register()
+    cf_domain = ""
+    if cf_reg is not None:
+        cf_domain = "@" + (getattr(cf_reg, "domain", "") or os.getenv("CF_EMAIL_DOMAIN", "")).strip().lower()
+    providers: list[tuple[str, object, str, str]] = []
+    if allowed:
+        if cf_reg is not None and cf_domain in allowed:
+            providers.append(("CF", cf_reg, cf_domain, ""))
+        if gmail_reg is not None and "@gmail.com" in allowed:
+            # 点号别名优先：不含 +，能过只允许 [A-Za-z0-9._-] 的严格校验
+            providers.append(("gmail.", gmail_reg, "@gmail.com", "dots"))
+            providers.append(("gmail+", gmail_reg, "@gmail.com", "plus"))
+        if not providers:
+            result["note"] = f"站点限制邮箱域名 {sorted(allowed)}，当前收信通道都不支持"
+            return result
+    else:
+        # 开放域名：CF 优先；部分站点会静默丢弃 CF 域名邮件，再用 Gmail 别名兜底
+        if cf_reg is not None:
+            providers.append(("CF", cf_reg, cf_domain, ""))
+        if gmail_reg is not None:
+            providers.append(("gmail.", gmail_reg, "@gmail.com", "dots"))
+            providers.append(("gmail+", gmail_reg, "@gmail.com", "plus"))
+
+    email, password = "", ""
+    registered = False
+    email_code_used = False
+    gmail_send_succeeded = False
+    for provider_name, provider, provider_domain, style in providers:
+        if provider_name == "gmail+" and gmail_send_succeeded:
+            # 点号别名已经成功发码到同一个 Gmail 收件箱，加号变体不会带来新结果
+            continue
+        try:
+            email = provider.new_email(style=style) if style else provider.new_email()
+            password = _random_password()
+            result["email_domain"] = email.split("@")[1]
+            result["email_provider"] = provider_name
+            # 2a) 先不带邮箱验证码注册（Normal 站点可以直接成功）
+            if register(session, base, email, password, code=code):
+                registered = True
+                result["note"] = ""
+                break
+            # 2b) 需要邮箱验证码：发码 → 收件箱取码 → 再注册
+            print(f"    [i] {provider_name} 直接注册未成功，尝试邮箱验证码流程: {_mask_email(email)}")
+            sent, send_note = send_email_code(session, base, email)
+            if sent:
+                if provider_name.startswith("gmail"):
+                    gmail_send_succeeded = True
+                print(f"    [i] 发送验证码: {send_note}")
+                code_value = provider.wait_code(email, timeout=EMAIL_CODE_TIMEOUT)
+                if code_value:
+                    email_code_used = True
+                    print(f"    [+] 收到邮箱验证码: {code_value}")
+                    if register(session, base, email, password, emailcode=code_value, code=code):
+                        registered = True
+                        result["note"] = ""
+                        break
+                    result["note"] = "邮箱验证码已收到，但注册被拒"
+                else:
+                    result["note"] = f"{provider_name} 未收到邮箱验证码（邮箱域可能被站点屏蔽/邮件延迟）"
+            else:
+                result["note"] = f"发送邮箱验证码失败: {send_note}"
+        except Exception as exc:  # noqa: BLE001
+            print(f"    [!] {provider_name} 邮箱注册异常: {exc}")
             email, password = "", ""
 
-    if not result["registered"]:
-        email, password = _random_email(), _random_password()
-        if register(session, base, email, password):
-            result["registered"] = True
-            result["email_domain"] = email.split("@")[1]
-        else:
-            result["note"] = "注册失败（可能需要邀请码/验证码/域名黑名单）"
-            return result
+    if not registered and not email_code_used:
+        # 2c) 随机邮箱兜底：只对不要求邮箱验证码的站点有意义
+        fallback_email, fallback_password = _random_email(), _random_password()
+        try:
+            if register(session, base, fallback_email, fallback_password, code=code):
+                registered = True
+                email, password = fallback_email, fallback_password
+                result["email_domain"] = email.split("@")[1]
+                result["email_provider"] = "random"
+                result["note"] = "CF/Gmail 注册失败，已降级随机邮箱注册"
+        except Exception as exc:  # noqa: BLE001
+            print(f"    [!] 随机邮箱注册异常: {exc}")
 
+    if not registered:
+        if not result["note"]:
+            result["note"] = "注册失败（可能需要邀请码/邮箱验证码/域名黑名单/人机验证）"
+        return result
+
+    result["registered"] = True
     if not login(session, base, email, password):
         result["note"] = "注册成功但登录失败"
         return result
     result["login"] = True
 
     links, info = fetch_nodes(session, base)
+    info = dict(info)
+    info.pop("email", None)  # 不把注册邮箱写进公开 probe.json
     result["links"] = links
     result.update(info)
     if not links:

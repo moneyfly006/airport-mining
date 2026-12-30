@@ -34,6 +34,7 @@ CLI：
 from __future__ import annotations
 
 import argparse
+import html as _html
 import json
 import os
 import random
@@ -59,6 +60,13 @@ CODE_PATTERNS = [
     re.compile(r"验证码[:：]?\s*(\d{6})", re.IGNORECASE),
     re.compile(r"\b(\d{6})\b"),
 ]
+
+
+def _html_to_text(text: str) -> str:
+    """去掉 <style>/<script> 和标签，避免把 #585858 这类 CSS 颜色当验证码。"""
+    text = re.sub(r"(?is)<(style|script)[^>]*>.*?</\1>", " ", text or "")
+    text = re.sub(r"(?is)<[^>]+>", " ", text)
+    return _html.unescape(text)
 
 
 def _extract_code_from_mail(mail: dict, patterns: list[re.Pattern]) -> str:
@@ -93,12 +101,13 @@ def _extract_code_from_mail(mail: dict, patterns: list[re.Pattern]) -> str:
                     try:
                         payload = part.get_content()
                         if isinstance(payload, str):
-                            bodies.append(payload)
+                            bodies.append(_html_to_text(payload) if ctype == "text/html" else payload)
                     except Exception:
                         try:
                             payload = part.get_payload(decode=True)
                             if payload:
-                                bodies.append(payload.decode("utf-8", errors="replace"))
+                                text = payload.decode("utf-8", errors="replace")
+                                bodies.append(_html_to_text(text) if ctype == "text/html" else text)
                         except Exception:
                             pass
 
@@ -114,7 +123,10 @@ def _extract_code_from_mail(mail: dict, patterns: list[re.Pattern]) -> str:
             pass  # raw 解析失败，回退预解析字段
 
     for field in ("text", "html", "subject"):
-        code = match_all(str(mail.get(field) or ""))
+        value = str(mail.get(field) or "")
+        if field == "html":
+            value = _html_to_text(value)
+        code = match_all(value)
         if code:
             return code
     return ""
@@ -142,10 +154,13 @@ class CfApi:
         self.global_key = os.getenv("CF_GLOBAL_KEY", "").strip()
 
     def _auth_headers(self) -> dict:
-        # Global API Key 优先（更宽松的凭据），否则 Bearer token
+        # API Token 优先（权限最小化），Global Key 仅作兼容兜底。
+        # 之前把 Global Key 排在前面，导致一个失效的旧 Global Key 会掩盖有效的 Token。
+        if self.token:
+            return {"Authorization": f"Bearer {self.token}"}
         if self.email and self.global_key:
             return {"X-Auth-Email": self.email, "X-Auth-Key": self.global_key}
-        return {"Authorization": f"Bearer {self.token}"}
+        return {}
 
     def request(self, method: str, path: str, data: Any = None,
                 headers: dict | None = None, raw_body: bytes | None = None,

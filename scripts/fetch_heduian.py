@@ -96,10 +96,12 @@ def login(session: urllib.request.OpenerDirector) -> None:
 
 
 def parse_json(text: str) -> dict[str, Any]:
+    """解析响应开头的 JSON；SSPanel 站点偶尔在 JSON 后附带 PHP Warning。"""
+    raw = (text or "").lstrip("\ufeff \t\r\n")
     try:
-        data = json.loads(text)
-    except json.JSONDecodeError as exc:
-        raise RuntimeError(f"非 JSON 响应: {text[:120]}") from exc
+        data, _ = json.JSONDecoder().raw_decode(raw)
+    except Exception as exc:  # noqa: BLE001
+        raise RuntimeError(f"非 JSON 响应: {raw[:120]}") from exc
     if not isinstance(data, dict):
         raise RuntimeError(f"响应不是对象: {str(data)[:120]}")
     return data
@@ -194,8 +196,57 @@ def shadowsocks_link(node: dict[str, Any], user: dict[str, Any]) -> str:
     return f"ss://{credentials}@{server}#{quote_tag(node.get('name', ''))}"
 
 
+def anytls_link(node: dict[str, Any], user: dict[str, Any]) -> str:
+    """SSPanel AnyTLS 节点（yiyo 等）：
+    host;port=内部端口|sni=...|insecure=1|outside_port=对外端口|fp=chrome|udp=1|
+    min_idle_session=5|idle_session_check_interval=30|idle_session_timeout=30
+
+    密码用 user.uuid；extract_links 已优先把 nodes_muport[0].user 作为 user。
+    """
+    raw = str(node.get("server", ""))
+    head, _, rest = raw.partition(";")
+    host = head.strip()
+    if not host:
+        return ""
+    params: dict[str, str] = {}
+    for part in rest.split("|"):
+        if "=" in part:
+            key, value = part.split("=", 1)
+            params[key.strip()] = value.strip()
+    try:
+        port = int(params.get("outside_port") or params.get("port") or 443)
+    except (TypeError, ValueError):
+        return ""
+    password = str(user.get("uuid") or user.get("passwd") or "").strip()
+    if not password:
+        return ""
+    sni = params.get("sni") or host
+    query: list[tuple[str, str]] = [
+        ("security", "tls"),
+        ("sni", sni),
+        ("insecure", params.get("insecure", "1")),
+        ("fp", params.get("fp", "chrome")),
+    ]
+    if params.get("udp"):
+        query.append(("udp", params["udp"]))
+    for key in ("min_idle_session", "idle_session_check_interval", "idle_session_timeout"):
+        value = params.get(key)
+        if value:
+            if key != "min_idle_session" and value.isdigit():
+                value += "s"
+            query.append((key, value))
+    host_text = f"[{host}]" if ":" in host and not host.startswith("[") else host
+    return (
+        f"anytls://{urllib.parse.quote(password, safe='')}@{host_text}:{port}"
+        f"?{urllib.parse.urlencode(query)}#{quote_tag(node.get('name', ''))}"
+    )
+
+
 def node_link(node: dict[str, Any], user: dict[str, Any]) -> str:
     raw = str(node.get("server", ""))
+    # yiyo 这类 AnyTLS：分号 segment 用 | 分隔，带 outside_port 和 idle_session 参数
+    if "outside_port=" in raw or ("|" in raw and "min_idle_session=" in raw):
+        return anytls_link(node, user)
     if raw.count(";") >= 3:
         return vmess_link(node, str(user.get("uuid", "")))
     if "port=" in raw:

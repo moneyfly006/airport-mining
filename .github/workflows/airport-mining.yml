@@ -6,13 +6,17 @@ name: Airport Mining & Collect
 #   1. sspanel-mining 采集器（collector+classifier）：Google 搜索扫公网 SSPanel 站点
 #      → 产出 src/database/sspanel_hosts/classifier/mining_*.csv（尽力而为，Google 可能限制）
 #   2. collect_airports.py（本仓库聚合器）：
-#      - 拉取最新 CSV + 活跃 GitHub 源（hwanz 等）→ 域名聚合
-#      - 与 nodes/airport_registry.json 增量对比 → 新增入队
-#      - 白名单机场优先 + 新增机场排查（探测 SSPanel → CF/随机邮箱注册 → 拉节点）
+#      - 优先读本轮 collector 产出的本地 classifier CSV，再合并活跃 GitHub 源（hwanz 等）
+#      - 推荐页短链（go.uukk / go2lk / sink.cheapairports）解析到实际机场域名
+#      - 与 nodes/airport_registry.json 增量对比 → 新增加入队
+#      - 白名单优先；探测 SSPanel → CF 邮箱收码/邀请码注册 → 拉节点
 #      - 产出 nodes/scan_*_nodes.txt + 更新 registry
 #
-# Secrets（可选）：CF_API_TOKEN / CF_GLOBAL_KEY+CF_EMAIL / CF_EMAIL_DOMAIN
-#   （无凭据时注册降级为随机 163/126 邮箱）
+# Secrets / variables：
+#   CF_EMAIL_DOMAIN       收信域名（catch-all 已指向读取的 KV）
+#   CF_TOKEN_ENC          repo variable：只读 CF API Token 的混淆串，直读 KV 收件箱
+#   SCAN_ACCOUNTS         可选 secret：已有账号 JSON（用于 Turnstile/reCAPTCHA 站点）
+# 无 CF 凭据时注册降级为随机 163/126 邮箱（仅无邮箱验证的站点有意义）
 
 on:
   schedule:
@@ -59,24 +63,33 @@ jobs:
           # 确认是否有新 CSV 产出
           ls -t src/database/sspanel_hosts/classifier/mining_*.csv | head -3
 
-      # Step 2: 聚合器（核心：最新 CSV + 活跃源 → 增量对比 → 白名单扫描 → 节点）
-      # AIRPORTS_REFRESH=1：强制重新抓取源，消费采集器刚产出的最新 CSV
-      # CF 邮箱注册：Global API Key（CF_EMAIL + CF_GLOBAL_KEY，完整权限）优先，
-      # 脚本自动部署/复用 Email Worker（读信走 Worker API，最快）。
-      # 注意：不同时注入 CF_API_TOKEN（deploy 逻辑 token 优先会覆盖 Global Key）；
-      # CF_TOKEN_ENC（只读 token）仅在无 Global Key 时解码兜底。
+      # Step 2: 聚合器（核心：本地最新 CSV + 活跃源 → 增量对比 → 白名单扫描 → 节点）
+      # AIRPORTS_REFRESH=1：强制重新抓取推荐站源；collector 本地 CSV 无论如何都优先读取
+      # CF 邮箱：用只读 Token 直接读现有 Email Worker 的 KV（CF_MAIL_KV_ONLY=1），
+      # 不部署 Worker，避免改掉 catch-all / auth_token 影响节点面板。
       - name: Run collect_airports.py (aggregate + incremental + scan)
         env:
           AIRPORTS_REFRESH: "1"
           CF_EMAIL_DOMAIN: ${{ secrets.CF_EMAIL_DOMAIN }}
-          CF_EMAIL: ${{ secrets.CF_EMAIL }}
-          CF_GLOBAL_KEY: ${{ secrets.CF_GLOBAL_KEY }}
           CF_TOKEN_ENC: ${{ vars.CF_TOKEN_ENC }}
+          # 只读 API Token 直接读 Worker 的 KV 收件箱；不再使用已失效的 Global Key
+          CF_MAIL_KV_ONLY: "1"
+          # 人机验证/关闭注册的站点（如 yiyo）用已有账号登录，JSON 放 secret
+          SCAN_ACCOUNTS: ${{ secrets.SCAN_ACCOUNTS }}
+          # 限制邮箱域名的站点（@gmail.com 等）用 Gmail 加号别名 + IMAP 收码
+          GMAIL_BASE: ${{ secrets.GMAIL_BASE }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SCAN_CONCURRENCY: "12"
+          SCAN_PER_AIRPORT_TIMEOUT: "150"
+          SCAN_EMAIL_CODE_TIMEOUT: "60"
         run: |
-          if [ -z "$CF_GLOBAL_KEY" ] && [ -n "$CF_TOKEN_ENC" ]; then
+          if [ -n "$CF_TOKEN_ENC" ]; then
             CF_API_TOKEN=$(python3 -c "import sys; s=sys.argv[1]; print(''.join(chr(33+(ord(c)-33-47)%94) if 33<=ord(c)<=126 else c for c in s))" "$CF_TOKEN_ENC")
             export CF_API_TOKEN
-            echo "CF 只读 token 解码完成 (len=${#CF_API_TOKEN})"
+            echo "CF token 解码完成 (len=${#CF_API_TOKEN})"
+          else
+            echo "::warning::CF_TOKEN_ENC 未设置，CF 邮箱注册将不可用"
           fi
           python scripts/collect_airports.py
 
@@ -87,6 +100,7 @@ jobs:
 
           git add 'src/database/sspanel_hosts/classifier/mining_*.csv' \
                   'nodes/*_nodes.txt' \
+                  'nodes/*.probe.json' \
                   'nodes/airport_registry.json' || true
 
           git diff --cached --quiet && echo "No changes" && exit 0

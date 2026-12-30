@@ -172,15 +172,21 @@ class CfMailRegister:
         self.domain = ""
 
         # 通道 1：Worker API（部署/复用；读权限不足时 deploy 会失败）
-        try:
-            self.provider = CloudflareEmailProvider()
-            self.domain = self.provider.domain or self.provider.state.get("domain")
-            if not self.provider.client.health():
-                print("[i] Worker API 不可达，尝试 CF API Token 直读 KV ...")
+        # CF_MAIL_KV_ONLY=1 时跳过 Worker 部署，直接用 API Token 读 KV，
+        # 避免只有只读 token 的环境去改 Worker 的 auth_token / catch-all 规则。
+        kv_only = os.getenv("CF_MAIL_KV_ONLY", "").strip().lower() in ("1", "true", "yes")
+        if kv_only:
+            print("[*] CF_MAIL_KV_ONLY=1：跳过 Worker 部署，直接读 KV 收件箱")
+        else:
+            try:
+                self.provider = CloudflareEmailProvider()
+                self.domain = self.provider.domain or self.provider.state.get("domain")
+                if not self.provider.client.health():
+                    print("[i] Worker API 不可达，尝试 CF API Token 直读 KV ...")
+                    self.provider = None
+            except CfMailError as exc:
+                print(f"[i] Worker 部署不可用（{exc}），尝试 CF API Token 直读 KV ...")
                 self.provider = None
-        except CfMailError as exc:
-            print(f"[i] Worker 部署不可用（{exc}），尝试 CF API Token 直读 KV ...")
-            self.provider = None
 
         # 通道 2：CF API Token 直读 KV（仅需读权限）—— 总是尝试构建，作回退
         self.kv = _build_kv_reader()

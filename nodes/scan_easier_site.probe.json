@@ -1,0 +1,15 @@
+{
+ "name": "easier.site",
+ "base": "https://easier.site",
+ "probe": true,
+ "registered": true,
+ "login": true,
+ "note": "",
+ "probe_note": "{\"ret\":-1}",
+ "email_domain": "gmail.com",
+ "email_provider": "gmail.",
+ "node_count": 38,
+ "link_count": 37,
+ "plan": "A",
+ "transfer_enable": 0
+}

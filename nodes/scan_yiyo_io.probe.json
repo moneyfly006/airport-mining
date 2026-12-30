@@ -1,0 +1,15 @@
+{
+ "name": "yiyo.io",
+ "base": "https://yiyo.io",
+ "probe": true,
+ "registered": true,
+ "login": true,
+ "note": "使用已有账号登录",
+ "probe_note": "{\"ret\":-1}",
+ "known_account": true,
+ "email_domain": "gmail.com",
+ "node_count": 30,
+ "link_count": 30,
+ "plan": "A",
+ "transfer_enable": 0
+}

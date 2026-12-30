@@ -1,0 +1,15 @@
+{
+ "name": "bgpnet.org",
+ "base": "https://bgpnet.org",
+ "probe": true,
+ "registered": true,
+ "login": true,
+ "note": "",
+ "probe_note": "{\"ret\":-1}",
+ "email_domain": "gmail.com",
+ "email_provider": "gmail.",
+ "node_count": 39,
+ "link_count": 39,
+ "plan": "A",
+ "transfer_enable": 0
+}

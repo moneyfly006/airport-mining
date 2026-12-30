@@ -3,24 +3,31 @@
 SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 
 基于 [lkmvip/sspanel-mining](https://github.com/lkmvip/sspanel-mining)（持续采集 sspanel-uim 站点），
-整合多源聚合与自动注册扫描，产出可直接使用的节点。
+整合多源聚合、推荐站短链解析、邮箱验证码自动注册与节点扫描，产出可直接使用的节点。
 
 ## 流程（每 12 小时自动运行，见 `.github/workflows/airport-mining.yml`）
 
 ```
 ┌─ Step 1: sspanel-mining 采集器 ─────────────┐
 │  Google 搜索扫公网 → collector → classifier │
-│  → 产出 classifier/mining_*.csv（尽力而为）  │
+│  → 产出 src/.../classifier/mining_*.csv      │
 └────────────────────────────────────────────┘
-        ↓ 最新 CSV
+        ↓
 ┌─ Step 2: collect_airports.py（本仓库聚合器）─┐
-│  1. 多源聚合：最新 CSV + 活跃 GitHub 源       │
-│     （lkmvip CSV / hwanz 机场推荐等）         │
-│  2. 增量对比：nodes/airport_registry.json     │
-│     → 新增机场入队，白名单优先                │
-│  3. 扫描：探测 SSPanel → 注册（CF邮箱优先/    │
-│     随机163降级）→ 拉节点                    │
-│  4. 产出 nodes/scan_*_nodes.txt + registry   │
+│  1. 源聚合                                      │
+│     - 本仓库 classifier 最新 CSV 优先           │
+│     - 历史 classifier CSV 并集（补老候选）      │
+│     - 推荐站 GitHub 源 + 短链解析               │
+│       (go.uukk / go2lk / sink.cheapairports)    │
+│  2. 与 nodes/airport_registry.json 增量对比     │
+│     白名单优先 → 新候选 → 历史并集候选          │
+│  3. 扫描：探测 SSPanel → 登录/注册 → 拉节点    │
+│     - 已有账号：SCAN_ACCOUNTS (Turnstile 站点)  │
+│     - CF 邮箱：只读 Token + KV 收件箱           │
+│     - Gmail 点号别名：处理 @gmail.com 限制站点  │
+│     - 邮箱验证码：/auth/send 或                 │
+│       /auth/email/verify/1|2                    │
+│  4. 产出 nodes/scan_*_nodes.txt + registry      │
 └────────────────────────────────────────────┘
 ```
 
@@ -28,10 +35,14 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 
 - `src/` — sspanel-mining 原版采集器（collector / classifier）
 - `src/database/sspanel_hosts/classifier/mining_*.csv` — 采集分类快照（自动更新）
-- `scripts/collect_airports.py` — 聚合 + 增量对比 + 并发扫描（核心）
-- `scripts/scan_sspanel_airports.py` — 单机场扫描（探测/注册/解析）
+- `scripts/collect_airports.py` — 聚合 + 来源解析 + 增量对比 + 并发扫描（核心）
+- `scripts/scan_sspanel_airports.py` — 单机场扫描（探测/已有账号/邮箱注册/解析）
+- `scripts/fetch_heduian.py` — SSPanel `getnodelist` 节点解析（VMess / Hysteria2 / SS / AnyTLS）
+- `scripts/_cf_mail.py` / `_cf_mail_register.py` — CF 邮箱（KV 直读）收码
+- `scripts/_gmail_register.py` — Gmail 点号/加号别名 + IMAP 收码
 - `nodes/airport_registry.json` — 机场状态 registry（白名单/排除/失败，跨运行持久）
 - `nodes/scan_*_nodes.txt` — 符合条件的机场节点（base64 订阅）
+- `nodes/scan_*.probe.json` — 探测/注册明细
 
 ## 本地运行
 
@@ -44,15 +55,45 @@ python scripts/collect_airports.py
 
 # 只探测不注册
 SCAN_ONLY_PROBE=1 python scripts/collect_airports.py
+
+# 只扫描指定机场
+SCAN_AIRPORTS='[{"name":"yiyo","base":"https://yiyo.io"}]' \
+SCAN_ACCOUNTS='{"yiyo.io":{"email":"...","password":"..."}}' \
+python scripts/scan_sspanel_airports.py
 ```
 
-## 环境变量 / Secrets（可选）
+## 环境变量 / Secrets
 
 | 变量 | 说明 |
 | --- | --- |
-| `CF_API_TOKEN` / `CF_GLOBAL_KEY`+`CF_EMAIL` / `CF_EMAIL_DOMAIN` | CF 无限邮箱注册（无则降级随机 163/126 邮箱） |
-| `SCAN_CONCURRENCY` | 并发扫描数（默认 8） |
-| `SCAN_PER_AIRPORT_TIMEOUT` | 单机场超时秒（默认 45） |
+| `CF_EMAIL_DOMAIN` | CF 收信域名（catch-all 已指向读取的 Worker KV） |
+| `CF_TOKEN_ENC` | repo variable：只读 CF API Token 的混淆串；工作流解码为 `CF_API_TOKEN` |
+| `CF_MAIL_KV_ONLY` | 工作流固定为 `1`：不部署 Worker，只读现有 KV 收件箱 |
+| `SCAN_ACCOUNTS` | 可选 secret：已有账号 JSON；用于 Turnstile/reCAPTCHA/关闭注册的站点 |
+| `GMAIL_BASE` / `GMAIL_APP_PASSWORD` | Gmail 主邮箱 + App Password；处理限制 `@gmail.com` 的站点 |
+| `SCAN_CONCURRENCY` | 并发扫描数（默认 8；工作流 12） |
+| `SCAN_PER_AIRPORT_TIMEOUT` | 单机场超时秒（默认 150） |
+| `SCAN_EMAIL_CODE_TIMEOUT` | 等邮箱验证码秒数（默认 60） |
+| `SCAN_MAX_QUEUE` | 可选：本轮最多扫描多少机场（默认 0 = 全部） |
+| `GITHUB_TOKEN` | 工作流提供；用于 GitHub API 源，避免匿名限流 |
+
+`SCAN_ACCOUNTS` 示例：
+
+```json
+{"yiyo.io": {"email": "your@gmail.com", "password": "your-password"}}
+```
+
+旧的 `CF_GLOBAL_KEY` / `CF_EMAIL` 已不再被工作流使用（现存值已失效）；当前 CF 通道是
+`CF_TOKEN_ENC` 只读 Token 直读 `CF_EMAIL_DOMAIN` 对应 Worker 的 KV。不要把 Worker 部署/切换
+catch-all 到其它脚本，否则会抢走面板的收信路由。
+
+## 当前结果（2026-12-30）
+
+- registry：317 个机场；7 个 qualified，写入 `whitelist`
+- 已产出节点（`nodes/scan_*_nodes.txt`）：bgpnet.org、easier.site、huojian888.xyz、
+  huojian999.xyz、linbei.net、paofu.cloud、yiyo.io
+- yiyo.io 通过 `SCAN_ACCOUNTS` 已有账号登录（Turnstile 无法自动注册）
+- 其它新增站点通过 CF 邮箱或 Gmail 别名 + 邮箱验证码自动注册
 
 ## License
 

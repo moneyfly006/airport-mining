@@ -1,0 +1,15 @@
+{
+ "name": "linbei.net",
+ "base": "https://linbei.net",
+ "probe": true,
+ "registered": true,
+ "login": true,
+ "note": "",
+ "probe_note": "{\"ret\":-1}",
+ "email_domain": "gmail.com",
+ "email_provider": "gmail.",
+ "node_count": 22,
+ "link_count": 22,
+ "plan": "A",
+ "transfer_enable": 107374182
+}

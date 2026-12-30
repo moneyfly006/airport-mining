@@ -1,0 +1,15 @@
+{
+ "name": "paofu.cloud",
+ "base": "https://paofu.cloud",
+ "probe": true,
+ "registered": true,
+ "login": true,
+ "note": "",
+ "probe_note": "{\"ret\":-1}",
+ "email_domain": "icandoit.eu.org",
+ "email_provider": "CF",
+ "node_count": 34,
+ "link_count": 34,
+ "plan": "A",
+ "transfer_enable": 0
+}
