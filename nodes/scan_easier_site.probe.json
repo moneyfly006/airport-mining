@@ -8,8 +8,8 @@
  "probe_note": "{\"ret\":-1}",
  "email_domain": "gmail.com",
  "email_provider": "gmail.",
- "node_count": 38,
- "link_count": 37,
+ "node_count": 40,
+ "link_count": 39,
  "plan": "A",
  "transfer_enable": 0
 }
