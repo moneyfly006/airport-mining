@@ -120,12 +120,13 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 
 ## 当前结果（2026-12-31）
 
-- registry：340 个机场；7 个 qualified，写入 `whitelist`（最终以
+- registry：519 个机场；7 个 qualified，写入 `whitelist`（最终以
   `nodes/airport_registry.json` 为准）
 - 当前 whitelist：bgpnet.org、easier.site、huojian888.xyz、huojian999.xyz、
   linbei.net、user.huojian999.com、yiyo.io
-- 2026-12-31 补跑中 `easier`/`huojian999`/`linbei` 通过持久 Gmail 账号直接登录，
-  `user.huojian999` 通过 126 邮箱持久账号登录，`huojian888` 恢复注册
+- 2026-12-31 的运行中 `bgpnet`/`huojian888`/`huojian999`/`linbei` 复用持久 Gmail，
+  `user.huojian999` 复用 126，`easier` 用 126 注册；动态 GitHub 搜索把候选从
+  340 推到 519，但本轮还没有新增 qualified
 - yiyo.io 通过 `SCAN_ACCOUNTS` 已有账号登录（Turnstile 无法自动注册）
 - 新增站点优先 CF，CF 域名受限制时用 126（两个邮箱）或 Gmail 别名 + 验证码；
   已注册账号通过 `ACCOUNT_SALT` 派生密码，下一轮先登录复用
