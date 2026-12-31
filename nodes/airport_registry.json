@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T04:45:44+00:00",
+ "updated_at": "2026-12-31T06:54:17+00:00",
  "sources": {
   "builtin": {
-   "fetched_at": "2026-12-31T04:44:13+00:00",
+   "fetched_at": "2026-12-31T06:51:42+00:00",
    "domains": [
     "heduian.my"
    ],
    "builtin": true
   },
   "jichang-tuijian": {
-   "fetched_at": "2026-12-31T04:44:15+00:00",
+   "fetched_at": "2026-12-31T06:51:44+00:00",
    "domains": [
     "a05.fcvipaffa08.cc",
     "b8cfff2a4jquxdbmwbaj.wgetcloud.org",
@@ -60,7 +60,7 @@
    "csv": ""
   },
   "cheap-airports": {
-   "fetched_at": "2026-12-31T04:44:17+00:00",
+   "fetched_at": "2026-12-31T06:51:46+00:00",
    "domains": [
     "154.36.174.92:4433",
     "app.yue.to",
@@ -73,7 +73,7 @@
    "csv": ""
   },
   "vpn-deep-test": {
-   "fetched_at": "2026-12-31T04:44:18+00:00",
+   "fetched_at": "2026-12-31T06:51:48+00:00",
    "domains": [
     "j05.tbcache.us",
     "xn--mes358a9urctx.com"
@@ -82,7 +82,7 @@
    "csv": ""
   },
   "airport-recommendations-2026": {
-   "fetched_at": "2026-12-31T04:44:31+00:00",
+   "fetched_at": "2026-12-31T06:51:58+00:00",
    "domains": [
     "01.yuzoucloud.cc",
     "1.xn--66tw07h.com",
@@ -116,6 +116,7 @@
     "flafflnk01.flaff9.cc",
     "go.nicecc.cc",
     "happyvless.com",
+    "hyy.52kok.cn",
     "in.mesl.cloud",
     "lajiaoyun.xyz",
     "lm.civetxx.cfd",
@@ -134,7 +135,7 @@
    "csv": ""
   },
   "telegram-group": {
-   "fetched_at": "2026-12-31T04:44:31+00:00",
+   "fetched_at": "2026-12-31T06:51:58+00:00",
    "domains": [
     "accboy9tgge.acceboy.com",
     "blog.rawstack.co",
@@ -150,7 +151,7 @@
    "csv": ""
   },
   "sspanel-mining": {
-   "fetched_at": "2026-12-31T04:44:31+00:00",
+   "fetched_at": "2026-12-31T06:51:58+00:00",
    "domains": [
     "amatrixap.com",
     "anegg.win",
@@ -178,10 +179,10 @@
     "yiyo.io"
    ],
    "kind": "sspanel-csv-latest",
-   "csv": "mining_2026-12-31 12-44-13.csv"
+   "csv": "mining_2026-12-31 14-51-42.csv"
   },
   "local-classifier-union": {
-   "fetched_at": "2026-12-31T04:44:31+00:00",
+   "fetched_at": "2026-12-31T06:51:58+00:00",
    "domains": [
     "1.mjjspeed.com",
     "11v.io",
@@ -341,10 +342,10 @@
     "znetvpn.xyz"
    ],
    "kind": "local-sspanel-csv-union",
-   "files": 256
+   "files": 257
   },
   "hwanz-airports": {
-   "fetched_at": "2026-12-31T04:44:31+00:00",
+   "fetched_at": "2026-12-31T06:51:59+00:00",
    "domains": [
     "1.2beibei.com",
     "222.boostnet3.com",
@@ -377,7 +378,71 @@
     "zhu.haita.io"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 12-44-13.csv"
+   "csv": "mining_2026-12-31 14-51-42.csv"
+  },
+  "nigewen-airports": {
+   "fetched_at": "2026-12-31T06:51:59+00:00",
+   "domains": [
+    "feimiaoyun.xyz",
+    "fmyun.top",
+    "goflybit.com",
+    "kuaileigo.top",
+    "main.fqlist.com",
+    "main.fqrun.com",
+    "mojie.nl",
+    "xn--9kqs1lo79d.com",
+    "xn--9kqz23b19z.com",
+    "xn--mes358aby2apfg.com",
+    "xn--mes358aby2apfg.site",
+    "xnyun.wiki"
+   ],
+   "kind": "markdown-with-code",
+   "csv": "mining_2026-12-31 14-51-42.csv"
+  },
+  "vpn-proxy-bot-airports": {
+   "fetched_at": "2026-12-31T06:51:59+00:00",
+   "domains": [
+    "apps.apple.com",
+    "cjmy.xyz",
+    "zutizi.com"
+   ],
+   "kind": "markdown-with-code",
+   "csv": "mining_2026-12-31 14-51-42.csv"
+  },
+  "songwenquan-airports": {
+   "fetched_at": "2026-12-31T06:51:59+00:00",
+   "domains": [
+    "codeberg.org",
+    "dwz.zzmy.dpdns.org",
+    "jc.bb6.cc.cd",
+    "jc.zzmy.dpdns.org"
+   ],
+   "kind": "markdown-with-code",
+   "csv": "mining_2026-12-31 14-51-42.csv"
+  },
+  "airport-bookmarks": {
+   "fetched_at": "2026-12-31T06:51:59+00:00",
+   "domains": [],
+   "kind": "markdown-with-code",
+   "csv": "mining_2026-12-31 14-51-42.csv"
+  },
+  "airport-subscriptions": {
+   "fetched_at": "2026-12-31T06:52:00+00:00",
+   "domains": [],
+   "kind": "markdown-with-code",
+   "csv": "mining_2026-12-31 14-51-42.csv"
+  },
+  "dongchengjie-airport": {
+   "fetched_at": "2026-12-31T06:52:00+00:00",
+   "domains": [
+    "datatracker.ietf.org",
+    "shadowsocks.org",
+    "v2.hysteria.network",
+    "v2fly.org",
+    "wireguard.com"
+   ],
+   "kind": "markdown-with-code",
+   "csv": "mining_2026-12-31 14-51-42.csv"
   }
  },
  "airports": {
@@ -493,7 +558,8 @@
    "name": "xn--9kqs1lo79d.com",
    "base": "https://xn--9kqs1lo79d.com",
    "sources": [
-    "dijiajichang"
+    "dijiajichang",
+    "nigewen-airports"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:21+00:00",
@@ -502,7 +568,8 @@
    "probe_note": "HTTP 403",
    "node_count": null,
    "link_count": null,
-   "note": "非 SSPanel vue 版: HTTP 403"
+   "note": "非 SSPanel vue 版: HTTP 403",
+   "invite_code": "LC9Cz1TX"
   },
   "666.subef.top": {
    "name": "666.subef.top",
@@ -1065,6 +1132,7 @@
    "name": "xn--mes358aby2apfg.com",
    "base": "https://xn--mes358aby2apfg.com",
    "sources": [
+    "nigewen-airports",
     "telegram-group"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
@@ -1074,7 +1142,8 @@
    "probe_note": "HTTP 404",
    "node_count": null,
    "link_count": null,
-   "note": "非 SSPanel vue 版: HTTP 404"
+   "note": "非 SSPanel vue 版: HTTP 404",
+   "invite_code": "IUYystUb"
   },
   "2233.wtf": {
    "name": "2233.wtf",
@@ -1186,7 +1255,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T04:45:44+00:00",
+   "last_scanned": "2026-12-31T06:54:17+00:00",
    "status": "qualified",
    "sspanel_mining_label": "Email Validation",
    "probe": true,
@@ -1261,14 +1330,14 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T04:44:51+00:00",
+   "last_scanned": "2026-12-31T06:52:08+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 40,
    "link_count": 40,
-   "note": "",
+   "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
    "email_provider": "gmail.",
@@ -1353,19 +1422,21 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T04:44:35+00:00",
-   "status": "failed",
+   "last_scanned": "2026-12-31T06:52:20+00:00",
+   "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
-   "node_count": null,
-   "link_count": null,
-   "note": "发送邮箱验证码失败: /auth/send: 非 JSON; /auth/email/verify/1: 邮箱地址格式不正确; /auth/email/verify/2: 邮箱地址格式不正确",
+   "node_count": 196,
+   "link_count": 196,
+   "note": "",
    "registered": true,
    "email_domain": "gmail.com",
-   "email_provider": "gmail+",
+   "email_provider": "gmail.",
    "plan": "A",
-   "protocols": null
+   "protocols": {
+    "vmess": 196
+   }
   },
   "huojian999.xyz": {
    "name": "huojian999.xyz",
@@ -1375,14 +1446,14 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T04:44:48+00:00",
+   "last_scanned": "2026-12-31T06:52:08+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 196,
    "link_count": 196,
-   "note": "",
+   "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
    "email_provider": "gmail.",
@@ -1467,14 +1538,14 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T04:44:43+00:00",
+   "last_scanned": "2026-12-31T06:52:03+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 22,
    "link_count": 22,
-   "note": "",
+   "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
    "email_provider": "gmail.",
@@ -1733,17 +1804,17 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T04:44:48+00:00",
+   "last_scanned": "2026-12-31T06:52:08+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 196,
    "link_count": 196,
-   "note": "",
-   "email_provider": "gmail.",
+   "note": "复用持久账号登录 (mail126)",
+   "email_provider": "mail126",
    "registered": true,
-   "email_domain": "gmail.com",
+   "email_domain": "126.com",
    "plan": "A",
    "protocols": {
     "vmess": 196
@@ -1862,7 +1933,7 @@
     "sspanel-mining"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T04:44:32+00:00",
+   "last_scanned": "2026-12-31T06:52:01+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -2756,7 +2827,8 @@
    "name": "xn--9kqz23b19z.com",
    "base": "https://xn--9kqz23b19z.com",
    "sources": [
-    "dijiajichang"
+    "dijiajichang",
+    "nigewen-airports"
    ],
    "first_seen": "2026-10-21T17:35:53+00:00",
    "last_scanned": "2026-10-21T17:35:55+00:00",
@@ -2765,7 +2837,8 @@
    "probe_note": "HTTP 404",
    "node_count": null,
    "link_count": null,
-   "note": "非 SSPanel vue 版: HTTP 404"
+   "note": "非 SSPanel vue 版: HTTP 404",
+   "invite_code": "WTDhpuM6"
   },
   "dengta12.com": {
    "name": "dengta12.com",
@@ -2835,7 +2908,7 @@
     "vpn-deep-test"
    ],
    "first_seen": "2026-12-28T22:55:04+00:00",
-   "last_scanned": "2026-12-31T04:45:31+00:00",
+   "last_scanned": "2026-12-31T06:53:11+00:00",
    "status": "failed",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
@@ -4583,7 +4656,7 @@
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:03+00:00",
    "status": "excluded",
-   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
    "probe": false,
    "probe_note": "HTTP 0",
    "node_count": null,
@@ -5142,7 +5215,7 @@
     "local-classifier-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T04:44:39+00:00",
+   "last_scanned": "2026-12-31T06:52:15+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -5570,7 +5643,7 @@
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:20+00:00",
    "status": "excluded",
-   "sspanel_mining_label": "拒绝注册",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
    "probe": false,
    "probe_note": "HTTP 0",
    "node_count": null,
@@ -5619,7 +5692,7 @@
     "local-classifier-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T04:44:43+00:00",
+   "last_scanned": "2026-12-31T06:52:26+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -5696,11 +5769,378 @@
    "link_count": null,
    "email_provider": null,
    "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "feimiaoyun.xyz": {
+   "name": "feimiaoyun.xyz",
+   "base": "https://feimiaoyun.xyz",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "invite_code": "hBsk0gBt",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "fmyun.top": {
+   "name": "fmyun.top",
+   "base": "https://fmyun.top",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "invite_code": "hBsk0gBt",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-wi",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-wi"
+  },
+  "goflybit.com": {
+   "name": "goflybit.com",
+   "base": "https://goflybit.com",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:00+00:00",
+   "status": "excluded",
+   "invite_code": "6r8Gw747xD",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, i",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, i"
+  },
+  "kuaileigo.top": {
+   "name": "kuaileigo.top",
+   "base": "https://kuaileigo.top",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:01+00:00",
+   "status": "excluded",
+   "invite_code": "G42kUJlQ",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "main.fqlist.com": {
+   "name": "main.fqlist.com",
+   "base": "https://main.fqlist.com",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:01+00:00",
+   "status": "excluded",
+   "invite_code": "CINLPDwi",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "main.fqrun.com": {
+   "name": "main.fqrun.com",
+   "base": "https://main.fqrun.com",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:01+00:00",
+   "status": "excluded",
+   "invite_code": "CINLPDwi",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "mojie.nl": {
+   "name": "mojie.nl",
+   "base": "https://mojie.nl",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "invite_code": "gHEqMbAt",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "xn--mes358aby2apfg.site": {
+   "name": "xn--mes358aby2apfg.site",
+   "base": "https://xn--mes358aby2apfg.site",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "invite_code": "IUYystUb",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "xnyun.wiki": {
+   "name": "xnyun.wiki",
+   "base": "https://xnyun.wiki",
+   "sources": [
+    "nigewen-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "invite_code": "3iz0gm1x",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "apps.apple.com": {
+   "name": "apps.apple.com",
+   "base": "https://apps.apple.com",
+   "sources": [
+    "vpn-proxy-bot-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:00+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "cjmy.xyz": {
+   "name": "cjmy.xyz",
+   "base": "https://cjmy.xyz",
+   "sources": [
+    "vpn-proxy-bot-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:00+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n\n<!-- Global site tag (gtag.js) - Google Analytics -->\n<script async src=\"http",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n\n<!-- Global site tag (gtag.js) - Google Analytics -->\n<script async src=\"http"
+  },
+  "zutizi.com": {
+   "name": "zutizi.com",
+   "base": "https://zutizi.com",
+   "sources": [
+    "vpn-proxy-bot-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "codeberg.org": {
+   "name": "codeberg.org",
+   "base": "https://codeberg.org",
+   "sources": [
+    "songwenquan-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:00+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "dwz.zzmy.dpdns.org": {
+   "name": "dwz.zzmy.dpdns.org",
+   "base": "https://dwz.zzmy.dpdns.org",
+   "sources": [
+    "songwenquan-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:00+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width,",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width,"
+  },
+  "jc.bb6.cc.cd": {
+   "name": "jc.bb6.cc.cd",
+   "base": "https://jc.bb6.cc.cd",
+   "sources": [
+    "songwenquan-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "jc.zzmy.dpdns.org": {
+   "name": "jc.zzmy.dpdns.org",
+   "base": "https://jc.zzmy.dpdns.org",
+   "sources": [
+    "songwenquan-airports"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:01+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width"
+  },
+  "datatracker.ietf.org": {
+   "name": "datatracker.ietf.org",
+   "base": "https://datatracker.ietf.org",
+   "sources": [
+    "dongchengjie-airport"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:00+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "shadowsocks.org": {
+   "name": "shadowsocks.org",
+   "base": "https://shadowsocks.org",
+   "sources": [
+    "dongchengjie-airport"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "v2.hysteria.network": {
+   "name": "v2.hysteria.network",
+   "base": "https://v2.hysteria.network",
+   "sources": [
+    "dongchengjie-airport"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "v2fly.org": {
+   "name": "v2fly.org",
+   "base": "https://v2fly.org",
+   "sources": [
+    "dongchengjie-airport"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:02+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=devic",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=devic"
+  },
+  "wireguard.com": {
+   "name": "wireguard.com",
+   "base": "https://wireguard.com",
+   "sources": [
+    "dongchengjie-airport"
+   ],
+   "first_seen": "2026-12-31T06:52:00+00:00",
+   "last_scanned": "2026-12-31T06:52:03+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
   }
  },
  "whitelist": [
   "bgpnet.org",
   "easier.site",
+  "huojian888.xyz",
   "huojian999.xyz",
   "linbei.net",
   "user.huojian999.com",
