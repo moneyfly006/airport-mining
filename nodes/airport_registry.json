@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T07:34:40+00:00",
+ "updated_at": "2026-12-31T20:09:30+00:00",
  "sources": {
   "builtin": {
-   "fetched_at": "2026-12-31T07:33:33+00:00",
+   "fetched_at": "2026-12-31T20:07:21+00:00",
    "domains": [
     "heduian.my"
    ],
    "builtin": true
   },
   "jichang-tuijian": {
-   "fetched_at": "2026-12-31T07:33:36+00:00",
+   "fetched_at": "2026-12-31T20:07:24+00:00",
    "domains": [
     "a05.fcvipaffa08.cc",
     "b8cfff2a4jquxdbmwbaj.wgetcloud.org",
@@ -60,7 +60,7 @@
    "csv": ""
   },
   "cheap-airports": {
-   "fetched_at": "2026-12-31T07:33:38+00:00",
+   "fetched_at": "2026-12-31T20:07:25+00:00",
    "domains": [
     "154.36.174.92:4433",
     "app.yue.to",
@@ -73,7 +73,7 @@
    "csv": ""
   },
   "vpn-deep-test": {
-   "fetched_at": "2026-12-31T07:33:39+00:00",
+   "fetched_at": "2026-12-31T20:07:27+00:00",
    "domains": [
     "j05.tbcache.us",
     "xn--mes358a9urctx.com"
@@ -82,7 +82,7 @@
    "csv": ""
   },
   "airport-recommendations-2026": {
-   "fetched_at": "2026-12-31T07:33:51+00:00",
+   "fetched_at": "2026-12-31T20:07:37+00:00",
    "domains": [
     "01.yuzoucloud.cc",
     "1.xn--66tw07h.com",
@@ -116,6 +116,7 @@
     "flafflnk01.flaff9.cc",
     "go.nicecc.cc",
     "happyvless.com",
+    "hyy.52kok.cn",
     "in.mesl.cloud",
     "lajiaoyun.xyz",
     "lm.civetxx.cfd",
@@ -134,7 +135,7 @@
    "csv": ""
   },
   "telegram-group": {
-   "fetched_at": "2026-12-31T07:33:51+00:00",
+   "fetched_at": "2026-12-31T20:07:37+00:00",
    "domains": [
     "accboy9tgge.acceboy.com",
     "blog.rawstack.co",
@@ -150,7 +151,7 @@
    "csv": ""
   },
   "sspanel-mining": {
-   "fetched_at": "2026-12-31T07:33:51+00:00",
+   "fetched_at": "2026-12-31T20:07:37+00:00",
    "domains": [
     "amatrixap.com",
     "anegg.win",
@@ -178,10 +179,10 @@
     "yiyo.io"
    ],
    "kind": "sspanel-csv-latest",
-   "csv": "mining_2026-12-31 15-33-32.csv"
+   "csv": "mining_2027-01-01 04-07-21.csv"
   },
   "sspanel-mining-remote-union": {
-   "fetched_at": "2026-12-31T07:33:58+00:00",
+   "fetched_at": "2026-12-31T20:07:44+00:00",
    "domains": [
     "1.mjjspeed.com",
     "10cloud.xyz",
@@ -598,7 +599,7 @@
    "files": 881
   },
   "local-classifier-union": {
-   "fetched_at": "2026-12-31T07:33:58+00:00",
+   "fetched_at": "2026-12-31T20:07:44+00:00",
    "domains": [
     "1.mjjspeed.com",
     "11v.io",
@@ -758,10 +759,10 @@
     "znetvpn.xyz"
    ],
    "kind": "local-sspanel-csv-union",
-   "files": 261
+   "files": 262
   },
   "hwanz-airports": {
-   "fetched_at": "2026-12-31T07:33:58+00:00",
+   "fetched_at": "2026-12-31T20:07:44+00:00",
    "domains": [
     "1.2beibei.com",
     "222.boostnet3.com",
@@ -794,10 +795,10 @@
     "zhu.haita.io"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-33-32.csv"
+   "csv": "mining_2027-01-01 04-07-21.csv"
   },
   "nigewen-airports": {
-   "fetched_at": "2026-12-31T07:33:58+00:00",
+   "fetched_at": "2026-12-31T20:07:44+00:00",
    "domains": [
     "feimiaoyun.xyz",
     "fmyun.top",
@@ -813,32 +814,33 @@
     "xnyun.wiki"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-33-32.csv"
+   "csv": "mining_2027-01-01 04-07-21.csv"
   },
   "vpn-proxy-bot-airports": {
-   "fetched_at": "2026-12-31T07:33:58+00:00",
+   "fetched_at": "2026-12-31T20:07:45+00:00",
    "domains": [
     "cjmy.xyz",
     "zutizi.com"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-33-32.csv"
+   "csv": "mining_2027-01-01 04-07-21.csv"
   },
   "songwenquan-airports": {
-   "fetched_at": "2026-12-31T07:33:59+00:00",
+   "fetched_at": "2026-12-31T20:07:45+00:00",
    "domains": [
     "dwz.zzmy.dpdns.org",
     "jc.bb6.cc.cd",
     "jc.zzmy.dpdns.org"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-33-32.csv"
+   "csv": "mining_2027-01-01 04-07-21.csv"
   },
   "github-search-airports": {
-   "fetched_at": "2026-12-31T07:34:00+00:00",
+   "fetched_at": "2026-12-31T20:07:46+00:00",
    "domains": [
     "127.0.0.1:8787",
     "157.230.57.119:8888",
+    "189.qaiu.top",
     "54tianzhisheng.cn",
     "ai-jupyter.com",
     "aidn.jp",
@@ -849,12 +851,15 @@
     "arxiv.org",
     "atlasgo.io",
     "awesome-toolbox-chinese.bestxtools.com",
+    "aws.amazon.com",
     "bbs3.diyhi.com",
     "berthub.eu",
+    "bgm.tv",
     "blinkfox.com",
     "blog.d-l.io",
     "blog.kiko.space",
     "blog.miguelgrinberg.com",
+    "blog.rawstack.co",
     "bugstack.cn",
     "c3pool.com",
     "changkun.de",
@@ -865,6 +870,7 @@
     "code.videolan.org",
     "codefloe.com",
     "cotrans.touhou.ai",
+    "curl.qcloud.com",
     "cyfs.com",
     "d2l.ai",
     "danmuji.org",
@@ -903,6 +909,7 @@
     "git.sr.ht",
     "git.zx2c4.com",
     "gitea.com",
+    "gitee.com",
     "gitlab.com",
     "gitlab.redox-os.org",
     "gitlab.torproject.org",
@@ -920,10 +927,12 @@
     "inkscape.org",
     "interview.disign.me",
     "ipwho.is",
+    "item.taobao.com",
     "jianshu.com",
     "kiro-website-six.vercel.app",
     "kore.io",
     "kubernetes.feisky.xyz",
+    "lcayun.com",
     "leanote.org",
     "learncpp.com",
     "learnopengl.com",
@@ -933,6 +942,7 @@
     "logseq.io",
     "lottiefiles.com",
     "lvbibir.cn",
+    "lz0.qaiu.top",
     "m.anyew.cn",
     "marketplace.visualstudio.com",
     "material.io",
@@ -940,11 +950,13 @@
     "mcpgolang.com",
     "meetily.ai",
     "metoro.io",
+    "mikanani.me",
     "minwei.wang",
     "mirrors.tuna.tsinghua.edu.cn",
     "mo.fish",
     "mrbird.cc",
     "mujicv.com",
+    "my.frantech.ca",
     "mygoofish.com",
     "nature.com",
     "net-tools.berlios.de",
@@ -976,6 +988,7 @@
     "reserves.lib.tsinghua.edu.cn",
     "rfc-editor.org",
     "roundsync.com",
+    "saber.mashirosaber.work",
     "sandlab.cs.uchicago.edu",
     "savelife.in.ua",
     "scaffrey.coding.net",
@@ -985,6 +998,7 @@
     "silq.ethz.ch",
     "standardnotes.com",
     "start.spring.io",
+    "storebot.me",
     "summerscar.me",
     "survivesjtu.gitbook.io",
     "svn.redmine.org",
@@ -1000,6 +1014,8 @@
     "trino.io",
     "tushare.pro",
     "tz.cloudcpp.com",
+    "universalbus.cn",
+    "upload-dianshi-1255598498.file.myqcloud.com",
     "vika.cn",
     "vim.org",
     "virtualbrowser.cc",
@@ -1014,8 +1030,11 @@
     "xiaolincoding.com",
     "yiyo.io",
     "yolox.readthedocs.io",
+    "yprompt.252035.xyz",
     "yq.aliyun.com",
+    "yunwu.ai",
     "yuque.com",
+    "z.sh",
     "zpic.pro"
    ],
    "kind": "github-search",
@@ -1349,6 +1368,7 @@
    "name": "blog.rawstack.co",
    "base": "https://blog.rawstack.co",
    "sources": [
+    "github-search-airports",
     "telegram-group"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
@@ -1589,6 +1609,7 @@
    "name": "storebot.me",
    "base": "https://storebot.me",
    "sources": [
+    "github-search-airports",
     "telegram-group"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
@@ -1679,6 +1700,7 @@
    "name": "universalbus.cn",
    "base": "https://universalbus.cn",
    "sources": [
+    "github-search-airports",
     "telegram-group"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
@@ -1839,7 +1861,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:34:04+00:00",
+   "last_scanned": "2026-12-31T20:07:48+00:00",
    "status": "qualified",
    "sspanel_mining_label": "Email Validation",
    "probe": true,
@@ -1856,7 +1878,7 @@
    },
    "usable_link_count": 0,
    "verified_total": 39,
-   "verified_at": "2026-12-31T07:35:00.149801+00:00",
+   "verified_at": "2026-12-31T20:09:50.592275+00:00",
    "verified_protocols": {}
   },
   "cv2.fun": {
@@ -1922,12 +1944,12 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:34:07+00:00",
+   "last_scanned": "2026-12-31T20:07:53+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
-   "node_count": 40,
+   "node_count": 41,
    "link_count": 0,
    "note": "复用持久账号登录 (mail126)",
    "registered": true,
@@ -1935,11 +1957,11 @@
    "email_provider": "mail126",
    "plan": "A",
    "protocols": {
-    "vmess": 40
+    "vmess": 41
    },
    "usable_link_count": 0,
-   "verified_total": 40,
-   "verified_at": "2026-12-31T07:35:46.362439+00:00",
+   "verified_total": 41,
+   "verified_at": "2026-12-31T20:10:35.868203+00:00",
    "verified_protocols": {}
   },
   "flexline.xyz": {
@@ -2023,13 +2045,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:34:08+00:00",
+   "last_scanned": "2026-12-31T20:07:51+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 196,
-   "link_count": 66,
+   "link_count": 0,
    "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
@@ -2038,12 +2060,10 @@
    "protocols": {
     "vmess": 196
    },
-   "usable_link_count": 66,
+   "usable_link_count": 0,
    "verified_total": 196,
-   "verified_at": "2026-12-31T07:37:05.934456+00:00",
-   "verified_protocols": {
-    "vmess": 66
-   }
+   "verified_at": "2026-12-31T20:14:06.576261+00:00",
+   "verified_protocols": {}
   },
   "huojian999.xyz": {
    "name": "huojian999.xyz",
@@ -2054,13 +2074,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:34:08+00:00",
+   "last_scanned": "2026-12-31T20:07:51+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 196,
-   "link_count": 66,
+   "link_count": 0,
    "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
@@ -2069,12 +2089,10 @@
    "protocols": {
     "vmess": 196
    },
-   "usable_link_count": 66,
+   "usable_link_count": 0,
    "verified_total": 196,
-   "verified_at": "2026-12-31T07:38:25.891234+00:00",
-   "verified_protocols": {
-    "vmess": 66
-   }
+   "verified_at": "2026-12-31T20:17:36.975292+00:00",
+   "verified_protocols": {}
   },
   "hyss.org": {
    "name": "hyss.org",
@@ -2157,12 +2175,12 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:34:03+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
-   "node_count": 22,
+   "node_count": 21,
    "link_count": 0,
    "note": "复用持久账号登录 (gmail.)",
    "registered": true,
@@ -2170,12 +2188,12 @@
    "email_provider": "gmail.",
    "plan": "A",
    "protocols": {
-    "vmess": 21,
-    "hysteria2": 1
+    "hysteria2": 1,
+    "vmess": 20
    },
    "usable_link_count": 0,
-   "verified_total": 22,
-   "verified_at": "2026-12-31T07:38:40.936077+00:00",
+   "verified_total": 21,
+   "verified_at": "2026-12-31T20:17:52.155872+00:00",
    "verified_protocols": {}
   },
   "luckyant.xyz": {
@@ -2442,13 +2460,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:34:08+00:00",
+   "last_scanned": "2026-12-31T20:07:51+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 196,
-   "link_count": 66,
+   "link_count": 0,
    "note": "复用持久账号登录 (mail126)",
    "email_provider": "mail126",
    "registered": true,
@@ -2457,12 +2475,10 @@
    "protocols": {
     "vmess": 196
    },
-   "usable_link_count": 66,
+   "usable_link_count": 0,
    "verified_total": 196,
-   "verified_at": "2026-12-31T07:40:00.751668+00:00",
-   "verified_protocols": {
-    "vmess": 66
-   }
+   "verified_at": "2026-12-31T20:21:22.315347+00:00",
+   "verified_protocols": {}
   },
   "vjth.de": {
    "name": "vjth.de",
@@ -2585,7 +2601,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:34:01+00:00",
+   "last_scanned": "2026-12-31T20:07:46+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -2602,7 +2618,7 @@
    },
    "usable_link_count": 30,
    "verified_total": 30,
-   "verified_at": "2026-12-31T07:40:12.046683+00:00",
+   "verified_at": "2026-12-31T20:21:31.313199+00:00",
    "verified_protocols": {
     "anytls": 30
    }
@@ -3569,7 +3585,7 @@
     "vpn-deep-test"
    ],
    "first_seen": "2026-12-28T22:55:04+00:00",
-   "last_scanned": "2026-12-31T07:34:39+00:00",
+   "last_scanned": "2026-12-31T20:09:30+00:00",
    "status": "failed",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
@@ -5324,7 +5340,7 @@
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:02+00:00",
    "status": "excluded",
-   "sspanel_mining_label": "请求异常(ERROR:436)",
+   "sspanel_mining_label": "拒绝注册",
    "probe": false,
    "probe_note": "<!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td",
    "node_count": null,
@@ -5952,7 +5968,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T07:34:13+00:00",
+   "last_scanned": "2026-12-31T20:08:01+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -6457,15 +6473,15 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T07:34:08+00:00",
+   "last_scanned": "2026-12-31T20:08:13+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": null,
    "link_count": null,
-   "email_provider": "gmail+",
-   "note": "发送邮箱验证码失败: /auth/send: 邮箱无效; /auth/email/verify/1: HTTP 404; /auth/email/verify/2: HTTP 404",
+   "email_provider": "gmail.",
+   "note": "邮箱验证码已收到，但注册被拒",
    "protocols": null
   },
   "znetvpn.club": {
@@ -13375,7 +13391,7 @@
    "first_seen": "2026-12-31T07:23:13+00:00",
    "last_scanned": "2026-12-31T07:23:25+00:00",
    "status": "excluded",
-   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "sspanel_mining_label": "拒绝注册",
    "probe": false,
    "probe_note": "<!doctype html>\n<html lang=\"zh-CN\" data-theme=\"light\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"widt",
    "node_count": null,
@@ -13877,7 +13893,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-31T07:23:13+00:00",
-   "last_scanned": "2026-12-31T07:34:02+00:00",
+   "last_scanned": "2026-12-31T20:07:51+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -14546,7 +14562,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-31T07:23:13+00:00",
-   "last_scanned": "2026-12-31T07:34:13+00:00",
+   "last_scanned": "2026-12-31T20:08:14+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -14592,6 +14608,262 @@
    "protocols": null,
    "email_provider": null,
    "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "189.qaiu.top": {
+   "name": "189.qaiu.top",
+   "base": "https://189.qaiu.top",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!doctype html><html lang=\"zh-cn\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html><html lang=\"zh-cn\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta"
+  },
+  "aws.amazon.com": {
+   "name": "aws.amazon.com",
+   "base": "https://aws.amazon.com",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:46+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "bgm.tv": {
+   "name": "bgm.tv",
+   "base": "https://bgm.tv",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:46+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "curl.qcloud.com": {
+   "name": "curl.qcloud.com",
+   "base": "https://curl.qcloud.com",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh_CN\">\n<head>\n    <meta charset=\"gbk\">\n    <meta name=\"viewport\" content=\"width=device-widt",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh_CN\">\n<head>\n    <meta charset=\"gbk\">\n    <meta name=\"viewport\" content=\"width=device-widt"
+  },
+  "gitee.com": {
+   "name": "gitee.com",
+   "base": "https://gitee.com",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "item.taobao.com": {
+   "name": "item.taobao.com",
+   "base": "https://item.taobao.com",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:48+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "lcayun.com": {
+   "name": "lcayun.com",
+   "base": "https://lcayun.com",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "lz0.qaiu.top": {
+   "name": "lz0.qaiu.top",
+   "base": "https://lz0.qaiu.top",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!doctype html><html lang=\"zh-cn\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html><html lang=\"zh-cn\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta"
+  },
+  "mikanani.me": {
+   "name": "mikanani.me",
+   "base": "https://mikanani.me",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:48+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "my.frantech.ca": {
+   "name": "my.frantech.ca",
+   "base": "https://my.frantech.ca",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
+   "status": "excluded",
+   "invite_code": "6147",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "saber.mashirosaber.work": {
+   "name": "saber.mashirosaber.work",
+   "base": "https://saber.mashirosaber.work",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:49+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html lang=\"zh-CN\">\n\n<head>\n  <meta charset=\"UTF-8\" />\n  <link rel=\"icon\" type=\"image/x-icon\" href=\"/fav",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html lang=\"zh-CN\">\n\n<head>\n  <meta charset=\"UTF-8\" />\n  <link rel=\"icon\" type=\"image/x-icon\" href=\"/fav"
+  },
+  "upload-dianshi-1255598498.file.myqcloud.com": {
+   "name": "upload-dianshi-1255598498.file.myqcloud.com",
+   "base": "https://upload-dianshi-1255598498.file.myqcloud.com",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:50+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "yprompt.252035.xyz": {
+   "name": "yprompt.252035.xyz",
+   "base": "https://yprompt.252035.xyz",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:08:09+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "yunwu.ai": {
+   "name": "yunwu.ai",
+   "base": "https://yunwu.ai",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:50+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initia",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initia"
+  },
+  "z.sh": {
+   "name": "z.sh",
+   "base": "https://z.sh",
+   "sources": [
+    "github-search-airports"
+   ],
+   "first_seen": "2026-12-31T20:07:46+00:00",
+   "last_scanned": "2026-12-31T20:07:50+00:00",
+   "status": "excluded",
+   "probe": false,
+   "probe_note": "<!doctype html><html lang=\"zh-CN\" data-theme=\"zsh\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=devi",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html><html lang=\"zh-CN\" data-theme=\"zsh\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=devi"
   }
  },
  "whitelist": [

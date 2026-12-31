@@ -9,11 +9,11 @@
  "known_account": true,
  "email_domain": "gmail.com",
  "email_provider": "gmail.",
- "node_count": 22,
- "link_count": 22,
+ "node_count": 21,
+ "link_count": 21,
  "protocols": {
-  "vmess": 21,
-  "hysteria2": 1
+  "hysteria2": 1,
+  "vmess": 20
  },
  "plan": "A",
  "transfer_enable": 107374182

@@ -9,10 +9,10 @@
  "known_account": true,
  "email_domain": "126.com",
  "email_provider": "mail126",
- "node_count": 40,
- "link_count": 40,
+ "node_count": 41,
+ "link_count": 41,
  "protocols": {
-  "vmess": 40
+  "vmess": 41
  },
  "plan": "A",
  "transfer_enable": 0
