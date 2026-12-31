@@ -10,6 +10,9 @@
  "email_domain": "gmail.com",
  "node_count": 30,
  "link_count": 30,
+ "protocols": {
+  "anytls": 30
+ },
  "plan": "A",
  "transfer_enable": 0
 }

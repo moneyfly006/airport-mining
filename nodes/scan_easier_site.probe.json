@@ -9,7 +9,10 @@
  "email_domain": "gmail.com",
  "email_provider": "gmail.",
  "node_count": 40,
- "link_count": 39,
+ "link_count": 40,
+ "protocols": {
+  "vmess": 40
+ },
  "plan": "A",
  "transfer_enable": 0
 }

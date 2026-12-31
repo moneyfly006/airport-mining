@@ -10,6 +10,10 @@
  "email_provider": "gmail.",
  "node_count": 22,
  "link_count": 22,
+ "protocols": {
+  "vmess": 21,
+  "hysteria2": 1
+ },
  "plan": "A",
  "transfer_enable": 107374182
 }

@@ -10,6 +10,9 @@
  "email_provider": "gmail.",
  "node_count": 196,
  "link_count": 196,
+ "protocols": {
+  "vmess": 196
+ },
  "plan": "A",
  "transfer_enable": 10737418240
 }
