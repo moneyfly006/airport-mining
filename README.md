@@ -127,15 +127,18 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 ## 节点可用性验证（2026-12-31）
 
 用 sing-box 1.14.9 对当前 523 条节点做真连接测试（每条节点独立本地 HTTP 入站，
-请求 `api.ipify.org` 成功才算可用）：
+请求 `api.ipify.org` 成功才算可用）。节点可用性会波动，最近一次结果：
 
-- `yiyo.io`: 30/30
-- `huojian999.xyz`: 58/196
-- `user.huojian999.com`: 58/196
+- `huojian999.xyz`: 65/196（中位延迟 1.25s，P90 2.24s）
+- `user.huojian999.com`: 12/196（中位延迟 1.17s，P90 1.51s）
+- `yiyo.io`: 29/30（中位延迟 1.36s，P90 1.89s）
 - `easier.site`: 0/40
 - `linbei.net`: 0/22
 - `bgpnet.org`: 0/39
-- 合计：116/523
+- 合计：106/523（20.3%）
+
+上一轮同一批节点是 146/523（huojian 58、user 58、yiyo 30），说明这些免费站点的
+节点会随线路/时段波动；`user.huojian999.com` 这一轮掉得比较多。
 
 需要特别注意：registry 的 `qualified` 只表示“能注册/登录并拉到节点列表”，
 **不等于节点可连**。例如 `bgpnet.org` 的 39 条 Hysteria2 节点域名
