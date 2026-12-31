@@ -40,13 +40,20 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 - `min_idle_session` / `idle_session_*`，或 `|` + `outside_port` + `sni` + `fp` → AnyTLS
 - `congestion_control` / `udp_relay_mode` / `zero_rtt_handshake` → TUIC
 - 纯域名 → Shadowsocks
-- VMess 中转节点同样带 `relayserver`/`outside_port`，现在先按分号格式识别为 VMess，并把中转目标写入 `add`/`port`，不会再误判成 AnyTLS
+- VMess WS/TCP 节点和 VMess 中转节点同样带 `outside_port`；现在先按分号格式识别为 VMess，再把 `relayserver`/`outside_port` 写入 `add`/`port`，不会因为 `outside_port` 误判成 AnyTLS
+- 之前 `outside_port` 单独就能判 AnyTLS，导致 easier/huojian/linbei 的 VMess WS 节点全部被写成 AnyTLS；2026-12-31 修正后按真实 `raw_node.server` 重新分类
 
-当前 7 个白名单站点的实际协议分布（`probe.json`/registry 新增 `protocols` 字段）：
+当前 6 个白名单站点的实际协议分布（`probe.json`/registry 的 `protocols` 字段）：
 
 - `bgpnet.org`: Hysteria2 ×39
-- `linbei.net`: AnyTLS ×21 + Hysteria2 ×1
-- 其余 5 个（easier/huojian888/huojian999/user.huojian999/yiyo）: AnyTLS
+- `easier.site`: VMess ×40
+- `huojian999.xyz`: VMess ×196
+- `linbei.net`: VMess ×21 + Hysteria2 ×1
+- `user.huojian999.com`: VMess ×196
+- `yiyo.io`: AnyTLS ×30
+
+`huojian888.xyz` 本轮邮箱验证码发送失败，暂时掉出白名单；其余失败项为
+j05/sevenvpn/zifanr。下轮会继续重试这些候选。
 
 ## 目录
 
@@ -106,10 +113,12 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 
 ## 当前结果（2026-12-31）
 
-- registry：319 个机场；7 个 qualified，写入 `whitelist`（最终以
+- registry：319 个机场；6 个 qualified，写入 `whitelist`（最终以
   `nodes/airport_registry.json` 为准）
-- 当前 whitelist：bgpnet.org、easier.site、huojian888.xyz、huojian999.xyz、
-  linbei.net、user.huojian999.com、yiyo.io
+- 当前 whitelist：bgpnet.org、easier.site、huojian999.xyz、linbei.net、
+  user.huojian999.com、yiyo.io
+- `huojian888.xyz` 因本轮邮箱验证码发送失败暂时掉出；`nodes/` 里它上一轮的
+  节点文件还在，但已不是当前白名单
 - yiyo.io 通过 `SCAN_ACCOUNTS` 已有账号登录（Turnstile 无法自动注册）
 - 其它新增站点通过 CF 邮箱或 Gmail 别名 + 邮箱验证码自动注册
 - 站点状态会波动：例如 paofu.cloud 在触发运行中返回 HTTP 404 被排除，
