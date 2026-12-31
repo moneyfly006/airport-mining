@@ -101,6 +101,24 @@ def test_fetch_latest_sspanel_csv_picks_newest():
         module.CLASSIFIER_DIR = orig_classifier
 
 
+def test_github_search_parses_repo_readmes():
+    orig = module.fetch_text
+
+    def fake_fetch(url):
+        if "/search/repositories" in url:
+            return json.dumps({"items": [{"full_name": "owner/airport-list", "default_branch": "main"}]})
+        if url.endswith("owner/airport-list/main/README.md"):
+            return "[机场](https://search-example.com/auth/register)\n"
+        return ""
+
+    module.fetch_text = fake_fetch
+    try:
+        domains = module.fetch_github_search({"query": "机场 推荐", "limit": 2})
+        assert "search-example.com" in domains
+    finally:
+        module.fetch_text = orig
+
+
 def test_registry_whitelist_roundtrip():
     import os
     import tempfile

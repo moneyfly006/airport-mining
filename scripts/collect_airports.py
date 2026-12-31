@@ -149,17 +149,12 @@ SOURCES: dict[str, dict] = {
         "url": "https://raw.githubusercontent.com/songwenquan1985/cheap-vpn-airport/main/README.md",
         "kind": "markdown-with-code",
     },
-    "airport-bookmarks": {
-        "url": "https://raw.githubusercontent.com/seek3621/airport-bookmarks/main/README.md",
-        "kind": "markdown-with-code",
-    },
-    "airport-subscriptions": {
-        "url": "https://raw.githubusercontent.com/shuxuexiaoli/airport-subscriptions/main/README.md",
-        "kind": "markdown-with-code",
-    },
-    "dongchengjie-airport": {
-        "url": "https://raw.githubusercontent.com/dongchengjie/airport/main/README.md",
-        "kind": "markdown-with-code",
+    # 动态 GitHub 搜索：每轮找最近更新的机场推荐仓库并解析 README，避免只依赖静态源
+    "github-search-airports": {
+        "kind": "github-search",
+        # 关键词太宽（如“机场 推荐”）会拉进上千个非 SSPanel 域名，这里定向找 SSPanel 候选
+        "query": "sspanel 机场 in:name,description,readme",
+        "limit": 10,
     },
 }
 
@@ -174,7 +169,8 @@ _SKIP_RE = re.compile(
     r"fastclip|hamibot|gmgn|0xnav|debot|infotelbot|meta\.appinn|racknerd|hostbrr|niceduck|"
     r"vps\.dance|geph|sms-activate|accounts|promote|shop|faka|dash|h5|"
     r"web01|web1|inv06|ivt01|a22|ftzaff|qytaff|lcgoto|go2lk|pages\.dev|"
-    r"go\.chynet|go\.dginv|asus\.im)(\.|$)"
+    r"go\.chynet|go\.dginv|asus\.im|apple\.com|codeberg\.org|ietf\.org|"
+    r"shadowsocks\.org|v2fly\.org|wireguard\.com|hysteria\.network|wikipedia\.org|cloudflare\.com)(\.|$)"
 )
 
 # 机场推荐页常用的跳转短链：先解析到实际机场域名，再决定是否加入候选。
@@ -428,6 +424,41 @@ def parse_airports_json(text: str) -> list[str]:
     return sorted(found)
 
 
+def fetch_github_search(spec: dict) -> list[str]:
+    """用 GitHub Search API 找最近更新的机场推荐仓库，再解析各自 README。"""
+    query = str(spec.get("query") or "机场 推荐").strip()
+    limit = max(1, min(int(spec.get("limit", 20)), 50))
+    api_url = (
+        "https://api.github.com/search/repositories?q="
+        + urllib.parse.quote(query)
+        + f"&sort=updated&order=desc&per_page={limit}"
+    )
+    data = json.loads(fetch_text(api_url))
+    readme_urls = []
+    for repo in data.get("items") or []:
+        if not isinstance(repo, dict):
+            continue
+        full_name = str(repo.get("full_name") or "").strip()
+        branch = str(repo.get("default_branch") or "main").strip()
+        if full_name:
+            readme_urls.append(
+                f"https://raw.githubusercontent.com/{full_name}/{branch}/README.md"
+            )
+
+    def one(url: str) -> str:
+        try:
+            return fetch_text(url)
+        except Exception:  # noqa: BLE001
+            return ""
+
+    domains: set[str] = set()
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for text in pool.map(one, readme_urls):
+            if text:
+                domains.update(parse_markdown_with_codes(text))
+    return sorted(domains)
+
+
 def parse_sspanel_csv(text: str, include: set[str], include_ext: set[str]) -> list[str]:
     """SSPanel Mining CSV: url,label 两列。只返回 include 分类的站点域名。
 
@@ -523,6 +554,28 @@ def collect_domains(refresh: bool) -> tuple[dict, dict]:
                 }
             except Exception as exc:  # noqa: BLE001
                 print(f"  ! 源 {name} 读取失败: {exc}")
+                if prev:
+                    source_domains[name] = list(prev.get("domains", []))
+                    source_meta[name] = prev
+                else:
+                    source_domains[name] = []
+                    source_meta[name] = {"fetched_at": now(), "domains": [], "error": str(exc)}
+            continue
+        if spec.get("kind") == "github-search":
+            prev = registry.get("sources", {}).get(name)
+            if prev and not refresh:
+                source_domains[name] = list(prev.get("domains", []))
+                source_meta[name] = prev
+                continue
+            try:
+                domains = fetch_github_search(spec)
+                source_domains[name] = domains
+                source_meta[name] = {
+                    "fetched_at": now(), "domains": domains,
+                    "kind": spec["kind"], "query": spec.get("query", ""),
+                }
+            except Exception as exc:  # noqa: BLE001
+                print(f"  ! 源 {name} GitHub 搜索失败: {exc}")
                 if prev:
                     source_domains[name] = list(prev.get("domains", []))
                     source_meta[name] = prev

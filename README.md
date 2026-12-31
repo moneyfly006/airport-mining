@@ -17,8 +17,8 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 │  1. 源聚合                                      │
 │     - 本仓库 classifier 最新 CSV 优先           │
 │     - 历史 classifier CSV 并集（补老候选）      │
-│     - 推荐站 GitHub 源 + 短链解析               │
-│       (go.uukk / go2lk / sink.cheapairports)    │
+│     - 推荐站 GitHub 源 + 动态 GitHub 搜索       │
+│     - 短链解析 (go.uukk / go2lk / sink)         │
 │  2. 与 nodes/airport_registry.json 增量对比     │
 │     白名单优先 → 新候选 → 历史并集候选          │
 │  3. 扫描：探测 SSPanel → 登录/注册 → 拉节点    │
