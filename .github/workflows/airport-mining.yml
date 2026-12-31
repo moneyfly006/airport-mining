@@ -83,6 +83,9 @@ jobs:
           # 限制邮箱域名的站点（@gmail.com 等）用 Gmail 加号别名 + IMAP 收码
           GMAIL_BASE: ${{ secrets.GMAIL_BASE }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          # 126.com 收码通道 + 持久账号密码派生盐（已注册账号下一轮直接登录）
+          MAIL126_ACCOUNTS: ${{ secrets.MAIL126_ACCOUNTS }}
+          ACCOUNT_SALT: ${{ secrets.ACCOUNT_SALT }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SCAN_CONCURRENCY: "12"
           SCAN_PER_AIRPORT_TIMEOUT: "150"

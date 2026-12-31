@@ -116,6 +116,25 @@ def test_fetch_nodes_reuses_heduian_parser():
     assert info["protocols"] == {"ss": 1, "vmess": 1, "hysteria2": 1}
 
 
+def test_persistent_password_is_stable_per_site_provider():
+    import os
+
+    original = os.environ.get("ACCOUNT_SALT")
+    os.environ["ACCOUNT_SALT"] = "test-salt"
+    try:
+        first = module._persistent_password("easier.site", "mail126")
+        second = module._persistent_password("easier.site", "mail126")
+        assert first == second
+        assert first != module._persistent_password("easier.site", "gmail.")
+        assert first != module._persistent_password("huojian999.xyz", "mail126")
+        assert first.startswith("Pw!") and len(first) > 12
+    finally:
+        if original is None:
+            os.environ.pop("ACCOUNT_SALT", None)
+        else:
+            os.environ["ACCOUNT_SALT"] = original
+
+
 def test_scan_one_probe_only_mode():
     def fake_request(session, base, path, method="GET", data=None, referer=None):
         if path == "/getnodelist":

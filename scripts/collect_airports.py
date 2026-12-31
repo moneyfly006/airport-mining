@@ -136,6 +136,31 @@ SOURCES: dict[str, dict] = {
         "url": "https://raw.githubusercontent.com/hwanz/SSR-V2ray-Trojan/main/README.md",
         "kind": "markdown-with-code",
     },
+    # 2026-12 新增：全网/GitHub 搜到的机场推荐清单（README 里带注册链接）
+    "nigewen-airports": {
+        "url": "https://raw.githubusercontent.com/nigewen/vpn_airport-note/main/README.md",
+        "kind": "markdown-with-code",
+    },
+    "vpn-proxy-bot-airports": {
+        "url": "https://raw.githubusercontent.com/vpn-proxy-bot/VPN-SSR-V2ray-Trojan/main/README.md",
+        "kind": "markdown-with-code",
+    },
+    "songwenquan-airports": {
+        "url": "https://raw.githubusercontent.com/songwenquan1985/cheap-vpn-airport/main/README.md",
+        "kind": "markdown-with-code",
+    },
+    "airport-bookmarks": {
+        "url": "https://raw.githubusercontent.com/seek3621/airport-bookmarks/main/README.md",
+        "kind": "markdown-with-code",
+    },
+    "airport-subscriptions": {
+        "url": "https://raw.githubusercontent.com/shuxuexiaoli/airport-subscriptions/main/README.md",
+        "kind": "markdown-with-code",
+    },
+    "dongchengjie-airport": {
+        "url": "https://raw.githubusercontent.com/dongchengjie/airport/main/README.md",
+        "kind": "markdown-with-code",
+    },
 }
 
 # 明显非机场的域名（交易所/社交/导航/服务商）：域名中包含以下 token 即跳过

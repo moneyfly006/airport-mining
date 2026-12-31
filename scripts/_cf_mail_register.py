@@ -24,6 +24,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -218,6 +219,11 @@ class CfMailRegister:
         suffix = "".join(random.choices(string.ascii_lowercase + string.digits, k=10))
         return f"mail{suffix}@{domain}"
 
+    def email_for_domain(self, domain: str = "") -> str:
+        """Deterministic address for one site; catch-all means no Worker create needed."""
+        tag = hashlib.sha256(f"{self.domain}:{domain}".encode("utf-8")).hexdigest()[:10]
+        return f"s{tag}@{self.domain}"
+
     def _mails(self, email: str) -> tuple[list[dict], callable]:
         """返回 (邮件列表, 清空函数)。Worker 读信失败自动回退 KV 直读。"""
         if self.provider is not None:
@@ -231,7 +237,7 @@ class CfMailRegister:
             return self.kv.get_inbox(email), self.kv.clear_inbox
         return [], lambda _e: None
 
-    def wait_code(self, email: str, timeout: int = 150) -> str:
+    def wait_code(self, email: str, timeout: int = 150, site_domain: str = "", site_name: str = "") -> str:
         """等 6 位数字验证码。超时返回空串。"""
         deadline = time.time() + timeout
         seen: set[str] = set()

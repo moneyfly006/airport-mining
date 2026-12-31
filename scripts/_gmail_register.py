@@ -14,6 +14,7 @@ GMAIL_BASE 的 +tag 别名注册，再通过 Gmail IMAP 按收件人搜索验证
 from __future__ import annotations
 
 import email
+import hashlib
 import imaplib
 import os
 import random
@@ -72,6 +73,26 @@ class GmailAliasRegister:
                 return addr
         # 极端情况：退回加号别名
         addr = f"{self.local}+sp{secrets.token_hex(5)}@{self.domain}"
+        self._used_aliases.add(addr)
+        self._start_times[addr] = time.time()
+        return addr
+
+    def email_for_domain(self, domain: str, style: str = "dots") -> str:
+        """Deterministic Gmail alias per site, so a previous account can be reused."""
+        base = self.local.split("+", 1)[0].replace(".", "")
+        digest = hashlib.sha256(domain.lower().encode("utf-8")).hexdigest()
+        if style == "plus" or len(base) < 3:
+            addr = f"{base}+{digest[:10]}@{self.domain}"
+        else:
+            gaps = list(range(1, len(base)))
+            count = 1 + int(digest[0], 16) % min(3, max(1, len(gaps)))
+            picks = sorted({gaps[int(digest[i + 1], 16) % len(gaps)] for i in range(count)})
+            parts, prev = [], 0
+            for gap in picks:
+                parts.append(base[prev:gap])
+                prev = gap
+            parts.append(base[prev:])
+            addr = ".".join(parts) + "@" + self.domain
         self._used_aliases.add(addr)
         self._start_times[addr] = time.time()
         return addr
@@ -157,7 +178,7 @@ class GmailAliasRegister:
                     return code
         return ""
 
-    def wait_code(self, email_addr: str, timeout: int = 60) -> str:
+    def wait_code(self, email_addr: str, timeout: int = 60, site_domain: str = "", site_name: str = "") -> str:
         deadline = time.time() + timeout
         imap = None
         try:

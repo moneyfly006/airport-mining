@@ -23,8 +23,11 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 │     白名单优先 → 新候选 → 历史并集候选          │
 │  3. 扫描：探测 SSPanel → 登录/注册 → 拉节点    │
 │     - 已有账号：SCAN_ACCOUNTS (Turnstile 站点)  │
+│     - 持久账号：邮箱按站点固定 + 密码由          │
+│       ACCOUNT_SALT 派生；先登录，失败才注册     │
 │     - CF 邮箱：只读 Token + KV 收件箱           │
-│     - Gmail 点号别名：处理 @gmail.com 限制站点  │
+│     - 126 邮箱：两个账号 + IMAP 收码            │
+│     - Gmail 点号/加号别名：@gmail.com 限制站点  │
 │     - 邮箱验证码：/auth/send 或                 │
 │       /auth/email/verify/1|2                    │
 │  4. 产出 nodes/scan_*_nodes.txt + registry      │
@@ -64,6 +67,7 @@ j05/sevenvpn/zifanr。下轮会继续重试这些候选。
 - `scripts/fetch_heduian.py` — SSPanel `getnodelist` 节点解析；自动识别 VMess / VLESS / Trojan / Shadowsocks / Hysteria2 / AnyTLS / TUIC
 - `scripts/_cf_mail.py` / `_cf_mail_register.py` — CF 邮箱（KV 直读）收码
 - `scripts/_gmail_register.py` — Gmail 点号/加号别名 + IMAP 收码
+- `scripts/_mail126_register.py` — 126.com 共享收件箱 + IMAP 收码（按站点标题/发件人匹配）
 - `nodes/airport_registry.json` — 机场状态 registry（白名单/排除/失败，跨运行持久）
 - `nodes/scan_*_nodes.txt` — 符合条件的机场节点（base64 订阅）
 - `nodes/scan_*.probe.json` — 探测/注册明细
@@ -95,6 +99,8 @@ python scripts/scan_sspanel_airports.py
 | `CF_MAIL_KV_ONLY` | 工作流固定为 `1`：不部署 Worker，只读现有 KV 收件箱 |
 | `SCAN_ACCOUNTS` | 可选 secret：已有账号 JSON；用于 Turnstile/reCAPTCHA/关闭注册的站点 |
 | `GMAIL_BASE` / `GMAIL_APP_PASSWORD` | Gmail 主邮箱 + App Password；处理限制 `@gmail.com` 的站点 |
+| `MAIL126_ACCOUNTS` | JSON 数组：两个 126 邮箱 + IMAP 授权码；CF 不可用时收验证码 |
+| `ACCOUNT_SALT` | secret：按站点/邮箱通道派生稳定账号密码，实现已注册账号直接复用 |
 | `SCAN_CONCURRENCY` | 并发扫描数（默认 8；工作流 12） |
 | `SCAN_PER_AIRPORT_TIMEOUT` | 单机场超时秒（默认 150） |
 | `SCAN_EMAIL_CODE_TIMEOUT` | 等邮箱验证码秒数（默认 60） |

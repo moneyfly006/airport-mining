@@ -33,6 +33,8 @@
 
 from __future__ import annotations
 
+import hashlib
+import hmac
 import json
 import os
 import re
@@ -61,9 +63,15 @@ try:
 except ImportError:  # pragma: no cover
     GmailAliasRegister = None
 
-# CF / Gmail 邮箱注册器单例：只初始化一次（无凭据时初始化失败，之后直接跳过）
+try:
+    from _mail126_register import Mail126Register  # noqa: E402
+except ImportError:  # pragma: no cover
+    Mail126Register = None
+
+# CF / Gmail / 126 邮箱注册器单例：只初始化一次（无凭据时初始化失败，之后直接跳过）
 _cf_register = None
 _gmail_register = None
+_mail126_register = None
 
 
 def _get_cf_register():
@@ -84,6 +92,16 @@ def _get_gmail_register():
         except Exception:  # noqa: BLE001
             _gmail_register = False
     return _gmail_register if _gmail_register else None
+
+
+def _get_126_register():
+    global _mail126_register
+    if _mail126_register is None and Mail126Register is not None:
+        try:
+            _mail126_register = Mail126Register()
+        except Exception:  # noqa: BLE001
+            _mail126_register = False
+    return _mail126_register if _mail126_register else None
 
 SOURCE_NAME = "SSPanelScan"
 TIMEOUT = int(os.getenv("SCAN_TIMEOUT", "20"))
@@ -196,6 +214,31 @@ def _random_email() -> str:
 
 def _random_password() -> str:
     return "".join(secrets.choice(string.ascii_letters + string.digits) for _ in range(12)) + "Aa1!"
+
+
+def _persistent_password(domain: str, provider: str) -> str:
+    """Stable per-site/provider password derived from ACCOUNT_SALT.
+
+    A site account registered with <provider> can then be reused on the next
+    run without storing any password in the public repository.
+    """
+    salt = os.getenv("ACCOUNT_SALT", "").strip()
+    if not salt:
+        return _random_password()
+    digest = hmac.new(
+        salt.encode("utf-8"), f"{provider}:{domain.lower()}".encode("utf-8"), hashlib.sha256
+    ).hexdigest()[:20]
+    return f"Pw!{digest}"
+
+
+def _provider_email(provider, domain: str, style: str = "") -> str:
+    base = _account_key(domain)
+    if hasattr(provider, "email_for_domain"):
+        try:
+            return provider.email_for_domain(base, style) if style else provider.email_for_domain(base)
+        except TypeError:
+            return provider.email_for_domain(base)
+    return provider.new_email(style=style) if style else provider.new_email()
 
 
 def _mask_email(email: str) -> str:
@@ -353,6 +396,27 @@ def send_email_code(
     return False, "; ".join(notes)
 
 
+def _site_brand(session: urllib.request.OpenerDirector, base: str) -> str:
+    """Extract the site brand from the homepage title (for 126 shared-inbox matching)."""
+    for path in ("/", "/auth/register"):
+        try:
+            status, body = _request(session, base, path)
+            if status != 200:
+                continue
+            m = re.search(r"<title[^>]*>(.*?)</title>", body, re.I | re.S)
+            if not m:
+                continue
+            title = re.sub(r"<[^>]+>", "", m.group(1))
+            title = re.sub(r"\s+", " ", title).strip()
+            for sep in (" - ", " | ", "｜", "_"):
+                title = title.split(sep)[0].strip()
+            if len(title) >= 2:
+                return title
+        except Exception:  # noqa: BLE001
+            continue
+    return ""
+
+
 def allowed_email_domains(
     session: urllib.request.OpenerDirector, base: str
 ) -> set[str]:
@@ -435,8 +499,10 @@ def scan_one(airport: dict) -> dict:
     # 2) 自动注册：按注册页允许的邮箱域选择 CF 域名 / Gmail 加号别名
     code = str(airport.get("invite_code") or "0")
     allowed = allowed_email_domains(session, base)
+    site_brand = _site_brand(session, base)
     cf_reg = _get_cf_register()
     gmail_reg = _get_gmail_register()
+    mail126_reg = _get_126_register()
     cf_domain = ""
     if cf_reg is not None:
         cf_domain = "@" + (getattr(cf_reg, "domain", "") or os.getenv("CF_EMAIL_DOMAIN", "")).strip().lower()
@@ -444,6 +510,9 @@ def scan_one(airport: dict) -> dict:
     if allowed:
         if cf_reg is not None and cf_domain in allowed:
             providers.append(("CF", cf_reg, cf_domain, ""))
+        if mail126_reg is not None and "@126.com" in allowed:
+            # CF 域名被限制时，优先使用用户提供的两个 126 邮箱
+            providers.append(("mail126", mail126_reg, "@126.com", ""))
         if gmail_reg is not None and "@gmail.com" in allowed:
             # 点号别名优先：不含 +，能过只允许 [A-Za-z0-9._-] 的严格校验
             providers.append(("gmail.", gmail_reg, "@gmail.com", "dots"))
@@ -452,12 +521,39 @@ def scan_one(airport: dict) -> dict:
             result["note"] = f"站点限制邮箱域名 {sorted(allowed)}，当前收信通道都不支持"
             return result
     else:
-        # 开放域名：CF 优先；部分站点会静默丢弃 CF 域名邮件，再用 Gmail 别名兜底
+        # 开放域名：CF 优先；CF 被静默丢弃时用 126 / Gmail 兜底
         if cf_reg is not None:
             providers.append(("CF", cf_reg, cf_domain, ""))
+        if mail126_reg is not None:
+            providers.append(("mail126", mail126_reg, "@126.com", ""))
         if gmail_reg is not None:
             providers.append(("gmail.", gmail_reg, "@gmail.com", "dots"))
             providers.append(("gmail+", gmail_reg, "@gmail.com", "plus"))
+
+    # 2a) 持久账号优先：同一站点之前注册过则直接登录。
+    # 邮箱由 provider 按站点确定，密码由 ACCOUNT_SALT 派生，无需公开存密码。
+    site_key = _account_key(base)
+    for provider_name, provider, provider_domain, style in providers:
+        try:
+            email = _provider_email(provider, site_key, style)
+            password = _persistent_password(site_key, provider_name)
+            if login(session, base, email, password):
+                result["known_account"] = True
+                result["registered"] = True
+                result["login"] = True
+                result["email_domain"] = email.split("@")[1]
+                result["email_provider"] = provider_name
+                result["note"] = f"复用持久账号登录 ({provider_name})"
+                links, info = fetch_nodes(session, base)
+                info = dict(info)
+                info.pop("email", None)
+                result["links"] = links
+                result.update(info)
+                if not links:
+                    result["note"] = f"持久账号登录成功，但无可用节点 ({provider_name})"
+                return result
+        except Exception as exc:  # noqa: BLE001
+            print(f"    [!] 持久账号 {provider_name} 登录异常: {exc}")
 
     email, password = "", ""
     registered = False
@@ -468,8 +564,8 @@ def scan_one(airport: dict) -> dict:
             # 点号别名已经成功发码到同一个 Gmail 收件箱，加号变体不会带来新结果
             continue
         try:
-            email = provider.new_email(style=style) if style else provider.new_email()
-            password = _random_password()
+            email = _provider_email(provider, site_key, style)
+            password = _persistent_password(site_key, provider_name)
             result["email_domain"] = email.split("@")[1]
             result["email_provider"] = provider_name
             # 2a) 先不带邮箱验证码注册（Normal 站点可以直接成功）
@@ -484,7 +580,10 @@ def scan_one(airport: dict) -> dict:
                 if provider_name.startswith("gmail"):
                     gmail_send_succeeded = True
                 print(f"    [i] 发送验证码: {send_note}")
-                code_value = provider.wait_code(email, timeout=EMAIL_CODE_TIMEOUT)
+                code_value = provider.wait_code(
+                    email, timeout=EMAIL_CODE_TIMEOUT,
+                    site_domain=site_key, site_name=site_brand or name,
+                )
                 if code_value:
                     email_code_used = True
                     print(f"    [+] 收到邮箱验证码: {code_value}")
