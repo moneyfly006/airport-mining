@@ -16,7 +16,8 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 ┌─ Step 2: collect_airports.py（本仓库聚合器）─┐
 │  1. 源聚合                                      │
 │     - 本仓库 classifier 最新 CSV 优先           │
-│     - 历史 classifier CSV 并集（补老候选）      │
+│     - 本仓库 253 + lkmvip 远程 881 个历史 CSV   │
+│       的候选并集（补老候选）                    │
 │     - 推荐站 GitHub 源 + 动态 GitHub 搜索       │
 │     - 短链解析 (go.uukk / go2lk / sink)         │
 │  2. 与 nodes/airport_registry.json 增量对比     │

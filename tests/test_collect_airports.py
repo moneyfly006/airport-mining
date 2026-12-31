@@ -101,6 +101,36 @@ def test_fetch_latest_sspanel_csv_picks_newest():
         module.CLASSIFIER_DIR = orig_classifier
 
 
+def test_remote_sspanel_union_merges_candidates():
+    orig = module.fetch_text
+
+    def fake_fetch(url):
+        if "/contents/" in url:
+            return json.dumps([
+                {"name": "mining_2023-01-01 00-00-00.csv"},
+                {"name": "mining_2024-01-01 00-00-00.csv"},
+            ])
+        if "2023" in url:
+            return "url,label\nhttps://old-airport.com/auth/register,Normal\n"
+        if "2024" in url:
+            return "url,label\nhttps://new-airport.com/auth/register,Email Validation\n"
+        return ""
+
+    module.fetch_text = fake_fetch
+    try:
+        domains, n = module.fetch_remote_sspanel_union({
+            "url": "https://api.github.com/repos/x/contents/classifier",
+            "raw_base": "https://raw.example.com/classifier/",
+            "include_labels": ["Normal", "Email Validation"],
+            "include_labels_ext": ["限制注册(邮箱)"],
+        })
+        assert n == 2
+        assert "old-airport.com" in domains
+        assert "new-airport.com" in domains
+    finally:
+        module.fetch_text = orig
+
+
 def test_github_search_parses_repo_readmes():
     orig = module.fetch_text
 

@@ -122,6 +122,17 @@ SOURCES: dict[str, dict] = {
         # 限制注册(邮箱) 也纳入尝试（黑名单域名可能只封部分邮箱，随机邮箱可过）
         "include_labels_ext": ["限制注册(邮箱)"],
     },
+    # lkmvip 远程 881 个历史 classifier 快照的候选并集：本地只有 253 个快照，
+    # 远程历史能补出更多曾经可注册的 SSPanel（2023-2025），单独标注、逐轮验证。
+    "sspanel-mining-remote-union": {
+        "url": ("https://api.github.com/repos/lkmvip/sspanel-mining/contents/"
+                "src/database/sspanel_hosts/classifier"),
+        "raw_base": ("https://raw.githubusercontent.com/lkmvip/sspanel-mining/main/"
+                     "src/database/sspanel_hosts/classifier/"),
+        "kind": "sspanel-csv-remote-union",
+        "include_labels": ["Normal", "Email Validation"],
+        "include_labels_ext": ["限制注册(邮箱)"],
+    },
     # 本仓库历史 classifier CSV 并集：最新一轮只覆盖 371 个站点，历史快照里
     # 还有更多曾经可注册的 SSPanel 站点；按候选标签并集补进扫描队列。
     "local-classifier-union": {
@@ -502,6 +513,34 @@ def parse_local_sspanel_csv_union(spec: dict) -> tuple[list[str], int]:
     return sorted(found), len(files)
 
 
+def fetch_remote_sspanel_union(spec: dict) -> tuple[list[str], int]:
+    """下载 lkmvip 远程 classifier 全部快照，返回候选标签域名并集。"""
+    listing = json.loads(fetch_text(spec["url"]))
+    files = sorted(
+        item["name"]
+        for item in listing
+        if isinstance(item, dict)
+        and str(item.get("name") or "").startswith("mining_")
+        and str(item.get("name") or "").endswith(".csv")
+    )
+    raw_base = str(spec.get("raw_base") or "").strip()
+    include = set(spec.get("include_labels", []))
+    include_ext = set(spec.get("include_labels_ext", []))
+
+    def one(name: str) -> str:
+        try:
+            return fetch_text(raw_base + urllib.parse.quote(name))
+        except Exception:  # noqa: BLE001
+            return ""
+
+    found: set[str] = set()
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        for text in pool.map(one, files):
+            if text:
+                found.update(parse_sspanel_csv(text, include, include_ext))
+    return sorted(found), len(files)
+
+
 def load_registry() -> dict:
     if REGISTRY_FILE.exists():
         try:
@@ -542,6 +581,28 @@ def collect_domains(refresh: bool) -> tuple[dict, dict]:
         if spec.get("fetched"):
             source_domains[name] = list(spec["domains"])
             source_meta[name] = {"fetched_at": now(), "domains": list(spec["domains"]), "builtin": True}
+            continue
+        if spec.get("kind") == "sspanel-csv-remote-union":
+            prev = registry.get("sources", {}).get(name)
+            if prev and not refresh:
+                source_domains[name] = list(prev.get("domains", []))
+                source_meta[name] = prev
+                continue
+            try:
+                domains, file_count = fetch_remote_sspanel_union(spec)
+                source_domains[name] = domains
+                source_meta[name] = {
+                    "fetched_at": now(), "domains": domains,
+                    "kind": spec["kind"], "files": file_count,
+                }
+            except Exception as exc:  # noqa: BLE001
+                print(f"  ! 源 {name} 远程 classifier 读取失败: {exc}")
+                if prev:
+                    source_domains[name] = list(prev.get("domains", []))
+                    source_meta[name] = prev
+                else:
+                    source_domains[name] = []
+                    source_meta[name] = {"fetched_at": now(), "domains": [], "error": str(exc)}
             continue
         if spec.get("kind") == "local-sspanel-csv-union":
             prev = registry.get("sources", {}).get(name)
