@@ -46,17 +46,18 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 - VMess WS/TCP 节点和 VMess 中转节点同样带 `outside_port`；现在先按分号格式识别为 VMess，再把 `relayserver`/`outside_port` 写入 `add`/`port`，不会因为 `outside_port` 误判成 AnyTLS
 - 之前 `outside_port` 单独就能判 AnyTLS，导致 easier/huojian/linbei 的 VMess WS 节点全部被写成 AnyTLS；2026-12-31 修正后按真实 `raw_node.server` 重新分类
 
-当前 6 个白名单站点的实际协议分布（`probe.json`/registry 的 `protocols` 字段）：
+当前 7 个白名单站点的实际协议分布（`probe.json`/registry 的 `protocols` 字段）：
 
 - `bgpnet.org`: Hysteria2 ×39
 - `easier.site`: VMess ×40
+- `huojian888.xyz`: VMess ×196
 - `huojian999.xyz`: VMess ×196
 - `linbei.net`: VMess ×21 + Hysteria2 ×1
 - `user.huojian999.com`: VMess ×196
 - `yiyo.io`: AnyTLS ×30
 
-`huojian888.xyz` 本轮邮箱验证码发送失败，暂时掉出白名单；其余失败项为
-j05/sevenvpn/zifanr。下轮会继续重试这些候选。
+失败项为 j05/sevenvpn/zifanr；`huojian888.xyz` 在 2026-12-31 的补跑中恢复并重新入
+白名单。
 
 ## 目录
 
@@ -119,21 +120,23 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 
 ## 当前结果（2026-12-31）
 
-- registry：319 个机场；6 个 qualified，写入 `whitelist`（最终以
+- registry：340 个机场；7 个 qualified，写入 `whitelist`（最终以
   `nodes/airport_registry.json` 为准）
-- 当前 whitelist：bgpnet.org、easier.site、huojian999.xyz、linbei.net、
-  user.huojian999.com、yiyo.io
-- `huojian888.xyz` 因本轮邮箱验证码发送失败暂时掉出；`nodes/` 里它上一轮的
-  节点文件还在，但已不是当前白名单
+- 当前 whitelist：bgpnet.org、easier.site、huojian888.xyz、huojian999.xyz、
+  linbei.net、user.huojian999.com、yiyo.io
+- 2026-12-31 补跑中 `easier`/`huojian999`/`linbei` 通过持久 Gmail 账号直接登录，
+  `user.huojian999` 通过 126 邮箱持久账号登录，`huojian888` 恢复注册
 - yiyo.io 通过 `SCAN_ACCOUNTS` 已有账号登录（Turnstile 无法自动注册）
-- 其它新增站点通过 CF 邮箱或 Gmail 别名 + 邮箱验证码自动注册
+- 新增站点优先 CF，CF 域名受限制时用 126（两个邮箱）或 Gmail 别名 + 验证码；
+  已注册账号通过 `ACCOUNT_SALT` 派生密码，下一轮先登录复用
 - 站点状态会波动：例如 paofu.cloud 在触发运行中返回 HTTP 404 被排除，
   下一轮若恢复且再次进入候选，仍会重新扫描
 
 ## 节点可用性验证（2026-12-31）
 
-用 sing-box 1.14.9 对当前 523 条节点做真连接测试（每条节点独立本地 HTTP 入站，
-请求 `api.ipify.org` 成功才算可用）。节点可用性会波动，最近一次结果：
+用 sing-box 1.14.9 对当轮 6 个白名单站点（523 条节点）做真连接测试（每条节点
+独立本地 HTTP 入站，请求 `api.ipify.org` 成功才算可用）。`huojian888.xyz` 在
+该轮之后恢复，新增加的 196 条 VMess 尚未纳入这次测试。节点可用性会波动，最近一次结果：
 
 - `huojian999.xyz`: 65/196（中位延迟 1.25s，P90 2.24s）
 - `user.huojian999.com`: 12/196（中位延迟 1.17s，P90 1.51s）
