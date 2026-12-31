@@ -50,8 +50,9 @@ def test_skip_regex_not_kill_airports():
 def test_clean_domain_normalization():
     assert module._clean_domain("WWW.Example.COM/") == "example.com"
     assert module._clean_domain("Example.COM/path?x=1") == "example.com"
-    # 带端口/非域名字符会被正则拒绝（registry 以纯域名为键）
-    assert module._clean_domain("www.example.com:443") == ""
+    # 允许 host:port（推荐站里存在直接暴露非标端口的 SSPanel 机场）
+    assert module._clean_domain("www.example.com:443") == "example.com:443"
+    assert module._clean_domain("Example.COM:8443/path") == "example.com:8443"
     assert module._clean_domain("xn--4gq62f52gdss.top") == "xn--4gq62f52gdss.top"
     assert module._clean_domain("not a domain!!") == ""
 
@@ -68,6 +69,12 @@ def test_fetch_latest_sspanel_csv_picks_newest():
     ])
     orig_fetch = module.fetch_text
     orig_urlopen = module.urllib.request.urlopen
+    orig_classifier = module.CLASSIFIER_DIR
+    empty = ROOT / ".cache" / "empty-classifier"
+    empty.mkdir(parents=True, exist_ok=True)
+    for child in empty.glob("mining_*.csv"):
+        child.unlink()
+    module.CLASSIFIER_DIR = empty
 
     calls = []
 
@@ -91,9 +98,11 @@ def test_fetch_latest_sspanel_csv_picks_newest():
     finally:
         module.fetch_text = orig_fetch
         module.urllib.request.urlopen = orig_urlopen
+        module.CLASSIFIER_DIR = orig_classifier
 
 
 def test_registry_whitelist_roundtrip():
+    import os
     import tempfile
 
     reg = {
@@ -107,7 +116,9 @@ def test_registry_whitelist_roundtrip():
         },
         "whitelist": [],
     }
-    tmp = Path(tempfile.mkdtemp()) / "reg.json"
+    base = Path(os.environ.get("AIRPORT_CACHE_DIR", tempfile.gettempdir()))
+    base.mkdir(parents=True, exist_ok=True)
+    tmp = base / "reg-test.json"
     orig_file = module.REGISTRY_FILE
     module.REGISTRY_FILE = tmp
     try:

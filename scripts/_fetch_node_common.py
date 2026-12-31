@@ -8,7 +8,7 @@ from _repo_paths import NODES_DIR
 
 
 LINK_RE = re.compile(
-    r"(?i)\b(?:ss|ssr|vmess|vless|trojan|hysteria2|hysteria|hy2|anytls|socks|socks5|wireguard)://[^\s\"'<>\\]+"
+    r"(?i)\b(?:ss|ssr|vmess|vless|trojan|hysteria2|hysteria|hy2|anytls|tuic|socks|socks5|wireguard)://[^\s\"'<>\\]+"
 )
 
 

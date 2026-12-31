@@ -9,8 +9,8 @@
        随机 163/126/qq/outlook 邮箱（heduian 实测 icandoit.eu.org 被封）
   3. 登录：POST /auth/login {email,passwd}（保持 cookie）
   4. 拉节点：GET /getnodelist → nodeinfo.nodes[].raw_node.server 特征判断协议
-     （VMess 分号格式 / Hysteria2 port=&obfs= / SS plain），用账号 uuid/passwd
-     拼接链接 —— 解析复用 scripts/fetch_heduian.py
+     （VMess / VLESS / Trojan 分号格式、Hysteria2、AnyTLS、TUIC、Shadowsocks），
+     用账号 uuid/passwd 拼接链接 —— 解析复用 scripts/fetch_heduian.py
 
 机场清单来源（按优先级）：
   - 环境变量 SCAN_AIRPORTS：JSON 数组 [{"name":"x","base":"https://x.com"}, ...]
@@ -42,6 +42,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -386,6 +387,7 @@ def fetch_nodes(
     return links, {
         "node_count": len(nodeinfo.get("nodes", [])),
         "link_count": len(links),
+        "protocols": dict(Counter(link.split("://", 1)[0] for link in links)),
         "plan": user.get("plan"),
         "transfer_enable": user.get("transfer_enable"),
         "email": user.get("email"),

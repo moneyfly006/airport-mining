@@ -31,13 +31,30 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 └────────────────────────────────────────────┘
 ```
 
+## 节点类型自动识别（不是所有站点都是 AnyTLS）
+
+`fetch_heduian.py` 每次按 `nodeinfo.nodes[].raw_node` 判断协议，而不是写死 AnyTLS：
+
+- 分号格式 `host;port;aid;net;tls;...` → VMess / VLESS / Trojan（再看 `type`/`protocol`/`flow`/`pbk`/`sid`）
+- `port=...&obfs=...` → Hysteria2
+- `min_idle_session` / `idle_session_*`，或 `|` + `outside_port` + `sni` + `fp` → AnyTLS
+- `congestion_control` / `udp_relay_mode` / `zero_rtt_handshake` → TUIC
+- 纯域名 → Shadowsocks
+- VMess 中转节点同样带 `relayserver`/`outside_port`，现在先按分号格式识别为 VMess，并把中转目标写入 `add`/`port`，不会再误判成 AnyTLS
+
+当前 7 个白名单站点的实际协议分布（`probe.json`/registry 新增 `protocols` 字段）：
+
+- `bgpnet.org`: Hysteria2 ×39
+- `linbei.net`: AnyTLS ×21 + Hysteria2 ×1
+- 其余 5 个（easier/huojian888/huojian999/user.huojian999/yiyo）: AnyTLS
+
 ## 目录
 
 - `src/` — sspanel-mining 原版采集器（collector / classifier）
 - `src/database/sspanel_hosts/classifier/mining_*.csv` — 采集分类快照（自动更新）
 - `scripts/collect_airports.py` — 聚合 + 来源解析 + 增量对比 + 并发扫描（核心）
 - `scripts/scan_sspanel_airports.py` — 单机场扫描（探测/已有账号/邮箱注册/解析）
-- `scripts/fetch_heduian.py` — SSPanel `getnodelist` 节点解析（VMess / Hysteria2 / SS / AnyTLS）
+- `scripts/fetch_heduian.py` — SSPanel `getnodelist` 节点解析；自动识别 VMess / VLESS / Trojan / Shadowsocks / Hysteria2 / AnyTLS / TUIC
 - `scripts/_cf_mail.py` / `_cf_mail_register.py` — CF 邮箱（KV 直读）收码
 - `scripts/_gmail_register.py` — Gmail 点号/加号别名 + IMAP 收码
 - `nodes/airport_registry.json` — 机场状态 registry（白名单/排除/失败，跨运行持久）
@@ -87,9 +104,9 @@ python scripts/scan_sspanel_airports.py
 `CF_TOKEN_ENC` 只读 Token 直读 `CF_EMAIL_DOMAIN` 对应 Worker 的 KV。不要把 Worker 部署/切换
 catch-all 到其它脚本，否则会抢走面板的收信路由。
 
-## 当前结果（2026-12-30）
+## 当前结果（2026-12-31）
 
-- registry：318 个机场；7 个 qualified，写入 `whitelist`（最终以
+- registry：319 个机场；7 个 qualified，写入 `whitelist`（最终以
   `nodes/airport_registry.json` 为准）
 - 当前 whitelist：bgpnet.org、easier.site、huojian888.xyz、huojian999.xyz、
   linbei.net、user.huojian999.com、yiyo.io

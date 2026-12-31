@@ -71,6 +71,8 @@ from _repo_paths import NODES_DIR  # noqa: E402
 
 # registry 放 nodes/ 下（artifacts/ 被 gitignore，无法跨 CI 持久化增量对比）
 REGISTRY_FILE = NODES_DIR / "airport_registry.json"
+CLASSIFIER_DIR = (Path(__file__).resolve().parent.parent / "src" / "database"
+                  / "sspanel_hosts" / "classifier")
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0"
 
 # 多源机场清单（有人专门整理，定期更新）。值为 (repo, path, 解析函数)。
@@ -185,8 +187,7 @@ def fetch_latest_sspanel_csv(api_dir_url: str) -> str:
     本地没有文件时才回退到 GitHub API（带 GITHUB_TOKEN 避免匿名 403 限流）。
     """
     global _LAST_CSV_NAME
-    local_dir = (Path(__file__).resolve().parent.parent / "src" / "database"
-                 / "sspanel_hosts" / "classifier")
+    local_dir = CLASSIFIER_DIR
     local_files = sorted(local_dir.glob("mining_*.csv")) if local_dir.is_dir() else []
     if local_files:
         latest_local = local_files[-1]
@@ -684,6 +685,7 @@ def main() -> int:
                 links = result.get("links") or []
                 a["node_count"] = result.get("node_count")
                 a["link_count"] = result.get("link_count")
+                a["protocols"] = result.get("protocols")
                 if result.get("registered"):
                     a["registered"] = True
                     a["email_domain"] = result.get("email_domain")
@@ -730,6 +732,7 @@ def main() -> int:
             links = result.get("links") or []
             a["node_count"] = result.get("node_count")
             a["link_count"] = result.get("link_count")
+            a["protocols"] = result.get("protocols")
             if result.get("registered"):
                 a["registered"] = True
                 a["email_domain"] = result.get("email_domain")

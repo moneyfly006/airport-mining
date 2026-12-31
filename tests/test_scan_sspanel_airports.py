@@ -23,8 +23,10 @@ def test_load_airports_from_env_json():
     os.environ.pop("SCAN_AIRPORTS_FILE", None)
     airports = module.load_airports()
     assert len(airports) == 2
-    assert airports[0] == {"name": "a", "base": "https://a.com"}
-    assert airports[1] == {"name": "b", "base": "https://b.com"}  # 自动补 https
+    assert airports[0]["name"] == "a"
+    assert airports[0]["base"] == "https://a.com"
+    assert airports[1]["name"] == "b"
+    assert airports[1]["base"] == "https://b.com"  # 自动补 https
     os.environ.pop("SCAN_AIRPORTS", None)
 
 
@@ -71,7 +73,7 @@ def test_probe_rejects_html():
 def test_register_checks_ret_1():
     captured = {}
 
-    def fake_request(session, base, path, method="GET", data=None):
+    def fake_request(session, base, path, method="GET", data=None, referer=None):
         captured["path"] = path
         captured["data"] = data
         return 200, '{"ret":1,"msg":"注册成功"}'
@@ -87,7 +89,7 @@ def test_register_checks_ret_1():
 
 
 def test_fetch_nodes_reuses_heduian_parser():
-    """SSPanel nodeinfo 结构 → 三协议链接（复用 fetch_heduian.extract_links）。"""
+    """SSPanel nodeinfo 结构 → 多协议链接（复用 fetch_heduian.extract_links）。"""
     nodeinfo = {
         "nodes": [
             {"raw_node": {"name": "ss1", "server": "s18.hdacd.com", "method": "aes-256-cfb"}},
@@ -111,15 +113,22 @@ def test_fetch_nodes_reuses_heduian_parser():
     assert any(l.startswith("ss://") for l in links)
     assert any(l.startswith("vmess://") for l in links)
     assert any(l.startswith("hysteria2://") for l in links)
+    assert info["protocols"] == {"ss": 1, "vmess": 1, "hysteria2": 1}
 
 
 def test_scan_one_probe_only_mode():
-    import os
+    def fake_request(session, base, path, method="GET", data=None, referer=None):
+        if path == "/getnodelist":
+            return 200, '{"ret":-1}'
+        return 200, "{}"
 
+    original = module._request
+    module._request = fake_request
     module.ONLY_PROBE = True
     try:
         result = module.scan_one({"name": "x", "base": "https://x.com"})
-        assert "probe" in result
+        assert result["probe"] is True
         assert result["registered"] is False
     finally:
         module.ONLY_PROBE = False
+        module._request = original

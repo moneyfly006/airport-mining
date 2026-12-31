@@ -4,12 +4,16 @@
 对应服务: heduian.my (SSPanel 后端, 免流机场)
 - 登录: POST /auth/login {email, passwd, remember_me}
 - 节点: GET /getnodelist (需登录 cookie)
-- 协议: VMess(分号格式), Hysteria2(port= + obfs=salamander), Shadowsocks(plain)
+- 协议: 自动识别 VMess / VLESS / Trojan / Shadowsocks / Hysteria2 / AnyTLS / TUIC
 
-节点格式说明 (raw_node.server 三种形态, 2026-08-26 实测 20 节点):
-  1. "host;port;aid;net;;path=|host="        -> VMess (12 个)
-  2. "host;port=30832&up_mbps=...&obfs=salamander&..." -> Hysteria2 (6 个)
-  3. "s18.hdacd.com" (纯域名, method=aes-256-cfb) -> Shadowsocks (2 个)
+节点格式说明 (raw_node.server 常见形态, 2026-12 实测):
+  1. "host;port;aid;net;tls;;path=|host="          -> VMess/Trojan/VLESS (分号格式)
+     中转: "...|relayserver=...|outside_port=..." -> 不能用 outside_port 直接判 AnyTLS
+  2. "host;port=30832&up_mbps=...&obfs=salamander" -> Hysteria2
+  3. "host;port=443|sni=...|insecure=1|outside_port=...|fp=chrome|
+      min_idle_session=5|..."                      -> AnyTLS
+  4. "host;port=443&congestion_control=bbr&...|sni=..." -> TUIC
+  5. "s18.hdacd.com" (纯域名, method=aes-256-cfb) -> Shadowsocks
 
 SSPanel 的 user 对象提供:
   uuid    -> VMess/VLESS 通用 id
@@ -111,40 +115,303 @@ def quote_tag(name: str) -> str:
     return urllib.parse.quote(str(name) or "Node")
 
 
-def vmess_link(node: dict[str, Any], uuid: str) -> str:
-    """SSPanel 分号格式: host;port;aid;net;;path=|host=..."""
+_PROTOCOLS = ("vmess", "vless", "trojan", "anytls", "hysteria2", "tuic")
+_NODE_TYPE_PROTOCOLS = {
+    "2": "vmess", "3": "trojan", "4": "vless",
+    "5": "hysteria2", "11": "vmess", "14": "trojan",
+    "17": "vless", "18": "anytls",
+}
+
+
+def _pipe_params(raw: str) -> dict[str, str]:
+    """Parse the `|` / `;` options after the 5th semicolon of a V2Ray node."""
+    parts = raw.split(";")
+    if len(parts) <= 5:
+        return {}
+    params: dict[str, str] = {}
+    for item in ";".join(parts[5:]).split("|"):
+        item = item.strip().lstrip(";").strip()
+        if "=" not in item:
+            continue
+        key, value = item.split("=", 1)
+        key = key.strip()
+        params[key] = value.strip()
+        params[key.lower()] = value.strip()
+    return params
+
+
+def _raw_params(raw: str) -> dict[str, str]:
+    """Parse `host;port=...&foo=...|bar=...` styles used by Hy2/TUIC/AnyTLS."""
+    _, _, rest = raw.partition(";")
+    params: dict[str, str] = {}
+    for item in rest.replace("|", "&").split("&"):
+        for piece in item.split(";"):
+            if "=" not in piece:
+                continue
+            key, value = piece.split("=", 1)
+            key = key.strip()
+            params[key] = value.strip()
+            params[key.lower()] = value.strip()
+    return params
+
+
+def _node_protocol(node: dict[str, Any], params: dict[str, str]) -> str:
+    """Decide VMess/Trojan/VLESS for a semicolon-format node.
+
+    `raw_node.type` is the legacy SSPanel protocol number on many sites
+    (2=VMess, 3=Trojan, 4=VLESS); newer installs use 11/14/17. AnyTLS is
+    detected from the server string, not from `type` (custom forks differ).
+    """
+    for key in ("protocol", "proto", "security_protocol"):
+        value = str(node.get(key) or "").strip().lower()
+        if value in _PROTOCOLS:
+            return value
+    for key in ("protocol", "proto"):
+        value = str(params.get(key) or "").strip().lower()
+        if value in _PROTOCOLS:
+            return value
+    type_value = str(node.get("type") or "").strip().lower()
+    if type_value in _NODE_TYPE_PROTOCOLS:
+        return _NODE_TYPE_PROTOCOLS[type_value]
+    for key in ("method", "network", "obfs"):
+        value = str(node.get(key) or "").strip().lower()
+        if value in ("vmess", "vless", "trojan"):
+            return value
+    if params.get("flow") or params.get("pbk") or params.get("sid") or params.get("reality"):
+        return "vless"
+    if params.get("congestion_control") or params.get("udp_relay_mode") or params.get("zero_rtt_handshake"):
+        return "tuic"
+    return "vmess"
+
+
+def _looks_tuic(raw: str) -> bool:
+    low = raw.lower()
+    return any(token in low for token in (
+        "congestion_control=", "udp_relay_mode=", "zero_rtt_handshake=", "reduce_rtt=",
+    ))
+
+
+def _looks_anytls(raw: str) -> bool:
+    low = raw.lower()
+    if any(token in low for token in (
+        "min_idle_session=", "idle_session_check_interval=", "idle_session_timeout=",
+    )):
+        return True
+    # Pipe format + TLS fingerprint fields. A VMess relay also uses
+    # outside_port, but it has semicolons and no sni/fp; never treat it as AnyTLS.
+    return "|" in raw and "outside_port=" in low and "sni=" in low and "fp=" in low
+
+
+def v2ray_link(node: dict[str, Any], user: dict[str, Any], protocol: str = "vmess") -> str:
+    """Build VMess/Trojan/VLESS from SSPanel's `host;port;aid;net;tls;...` format.
+
+    Handles relay parameters (`relayserver` + `outside_port`), TLS, WS/grpc
+    transport, SNI, Reality (`pbk`/`sid`/`fp`) and `flow`.
+    """
     raw = str(node.get("server", ""))
     parts = raw.split(";")
-    server = parts[0]
-    port = parts[1] if len(parts) > 1 else ""
-    aid = parts[2] if len(parts) > 2 and parts[2] else "0"
-    net = parts[3] if len(parts) > 3 and parts[3] else "tcp"
-    host, path = "", ""
-    if len(parts) > 5 and parts[5]:
-        for item in parts[5].split("|"):
-            if item.startswith("path="):
-                path = item[5:]
-            elif item.startswith("host="):
-                host = item[5:]
-    if not (server and port and uuid):
+    if len(parts) < 4:
         return ""
-    config = {
-        "v": "2",
-        "ps": str(node.get("name") or "Node"),
-        "add": server,
-        "port": port,
-        "id": uuid,
-        "aid": aid,
-        "scy": "auto",
-        "net": net,
-        "type": "none",
-        "host": host,
-        "path": path,
-        "tls": "",
-    }
-    return "vmess://" + base64.b64encode(
-        json.dumps(config, separators=(",", ":")).encode("utf-8")
-    ).decode("ascii")
+    server = parts[0].strip()
+    port = parts[1].strip()
+    aid = parts[2].strip() or "0"
+    net = parts[3].strip() or "tcp"
+    tls_flag = parts[4].strip().lower() if len(parts) > 4 else ""
+    params = _pipe_params(raw)
+    net = str(params.get("network") or params.get("net") or net).strip() or "tcp"
+    if net.lower() in ("", "none"):
+        net = str(params.get("type") or "tcp").strip() or "tcp"
+    host = str(params.get("host") or params.get("ws_host") or "").strip()
+    path = str(params.get("path") or params.get("ws_path") or "").strip()
+    service_name = str(
+        params.get("serviceName") or params.get("servicename")
+        or params.get("service_name") or ""
+    ).strip()
+    mode = str(params.get("mode") or "").strip()
+    if net.lower() == "grpc" and service_name and not path:
+        path = service_name
+    final_server = str(
+        params.get("relayserver") or params.get("relay_server")
+        or params.get("relayServer") or server
+    ).strip()
+    final_port = str(
+        params.get("outside_port") or params.get("port") or port
+    ).strip()
+    security = str(params.get("security") or "").strip().lower()
+    pbk = str(params.get("pbk") or params.get("publicKey") or "").strip()
+    sid = str(params.get("sid") or params.get("shortId") or "").strip()
+    reality = bool(
+        pbk or sid or str(params.get("reality") or "").lower() in ("1", "true")
+        or security == "reality"
+    )
+    tls_on = (
+        tls_flag in ("tls", "xtls", "1", "true")
+        or str(params.get("tls") or "").lower() in ("1", "true", "tls")
+        or security in ("tls", "xtls", "reality")
+        or reality
+    )
+    sni = str(
+        params.get("sni") or params.get("serverName") or params.get("servername")
+        or params.get("peer") or ""
+    ).strip()
+    tls_like = tls_on or protocol == "trojan" or reality
+    if not sni and tls_like:
+        sni = host or server
+    fp = str(params.get("fp") or params.get("fingerprint") or "").strip()
+    if reality and not fp:
+        fp = "chrome"
+    alpn = str(params.get("alpn") or "").strip()
+    allow_insecure = str(
+        params.get("allowInsecure") or params.get("allow_insecure")
+        or params.get("insecure") or ""
+    ).strip().lower() in ("1", "true")
+    flow = str(params.get("flow") or "").strip()
+    name = str(node.get("name") or "Node")
+    if not final_server or not final_port:
+        return ""
+
+    if protocol == "vmess":
+        uuid = str(user.get("uuid") or "").strip()
+        if not uuid:
+            return ""
+        header_type = str(
+            params.get("headerType") or params.get("header_type")
+            or ("gun" if net.lower() == "grpc" else "none")
+        ).strip() or "none"
+        config = {
+            "v": "2",
+            "ps": name,
+            "add": final_server,
+            "port": final_port,
+            "id": uuid,
+            "aid": aid,
+            "scy": "auto",
+            "net": net,
+            "type": header_type,
+            "host": host,
+            "path": path,
+            "tls": "tls" if tls_on else "",
+        }
+        if tls_like:
+            if sni:
+                config["sni"] = sni
+            if fp:
+                config["fp"] = fp
+            if alpn:
+                config["alpn"] = alpn
+        if allow_insecure:
+            config["allowInsecure"] = True
+        return "vmess://" + base64.b64encode(
+            json.dumps(config, separators=(",", ":")).encode("utf-8")
+        ).decode("ascii")
+
+    if protocol == "trojan":
+        password = str(user.get("uuid") or user.get("passwd") or "").strip()
+        if not password:
+            return ""
+        sec = "reality" if reality else "tls"
+        query: list[tuple[str, str]] = [("security", sec)]
+        if sni:
+            query.append(("sni", sni))
+        if net:
+            query.append(("type", net))
+        if host:
+            query.append(("host", host))
+        if path:
+            query.append(("path", path))
+        if service_name:
+            query.append(("serviceName", service_name))
+        if mode:
+            query.append(("mode", mode))
+        if pbk:
+            query.append(("pbk", pbk))
+        if sid:
+            query.append(("sid", sid))
+        if fp:
+            query.append(("fp", fp))
+        if alpn:
+            query.append(("alpn", alpn))
+        if allow_insecure:
+            query.append(("allowInsecure", "1"))
+        host_text = f"[{final_server}]" if ":" in final_server and not final_server.startswith("[") else final_server
+        return (
+            f"trojan://{urllib.parse.quote(password, safe='')}@{host_text}:{final_port}"
+            f"?{urllib.parse.urlencode(query)}#{quote_tag(name)}"
+        )
+
+    if protocol == "vless":
+        uuid = str(user.get("uuid") or "").strip()
+        if not uuid:
+            return ""
+        sec = "reality" if reality else ("tls" if tls_on else "none")
+        query = [("encryption", "none"), ("security", sec)]
+        if sni:
+            query.append(("sni", sni))
+        if flow:
+            query.append(("flow", flow))
+        if net:
+            query.append(("type", net))
+        if host:
+            query.append(("host", host))
+        if path:
+            query.append(("path", path))
+        if service_name:
+            query.append(("serviceName", service_name))
+        if mode:
+            query.append(("mode", mode))
+        if pbk:
+            query.append(("pbk", pbk))
+        if sid:
+            query.append(("sid", sid))
+        if fp:
+            query.append(("fp", fp))
+        if alpn:
+            query.append(("alpn", alpn))
+        if allow_insecure:
+            query.append(("allowInsecure", "1"))
+        host_text = f"[{final_server}]" if ":" in final_server and not final_server.startswith("[") else final_server
+        return (
+            f"vless://{urllib.parse.quote(uuid, safe='')}@{host_text}:{final_port}"
+            f"?{urllib.parse.urlencode(query)}#{quote_tag(name)}"
+        )
+
+    return ""
+
+
+def vmess_link(node: dict[str, Any], uuid: str) -> str:
+    """Backward-compatible VMess-only wrapper."""
+    return v2ray_link(node, {"uuid": uuid}, "vmess")
+
+
+def tuic_link(node: dict[str, Any], user: dict[str, Any]) -> str:
+    """SSPanel TUIC: host;port=443&congestion_control=bbr&...|sni=..."""
+    raw = str(node.get("server", ""))
+    host, _, _ = raw.partition(";")
+    host = host.strip()
+    params = _raw_params(raw)
+    port = str(params.get("outside_port") or params.get("port") or "").strip()
+    uuid = str(user.get("uuid") or "").strip()
+    password = str(user.get("passwd") or "").strip()
+    if not (host and port and uuid and password):
+        return ""
+    query: list[tuple[str, str]] = [
+        ("congestion_control", params.get("congestion_control") or "bbr"),
+        ("udp_relay_mode", params.get("udp_relay_mode") or params.get("udp-relay-mode") or "native"),
+        ("alpn", params.get("alpn") or "h3"),
+        ("sni", params.get("sni") or params.get("host") or host),
+    ]
+    if str(params.get("zero_rtt_handshake") or params.get("reduce_rtt") or "").lower() in ("1", "true"):
+        query.append(("reduce_rtt", "1"))
+    if str(params.get("allow_insecure") or params.get("insecure") or params.get("allowinsecure") or "").lower() in ("1", "true"):
+        query.append(("allow_insecure", "1"))
+    if str(params.get("disable_sni") or "").lower() in ("1", "true"):
+        query.append(("disable_sni", "1"))
+    qs = urllib.parse.urlencode([(k, v) for k, v in query if v])
+    host_text = f"[{host}]" if ":" in host and not host.startswith("[") else host
+    return (
+        f"tuic://{urllib.parse.quote(uuid, safe='')}:{urllib.parse.quote(password, safe='')}"
+        f"@{host_text}:{port}?{qs}#{quote_tag(node.get('name', ''))}"
+    )
 
 
 def hysteria2_link(node: dict[str, Any], user: dict[str, Any]) -> str:
@@ -244,13 +511,32 @@ def anytls_link(node: dict[str, Any], user: dict[str, Any]) -> str:
 
 def node_link(node: dict[str, Any], user: dict[str, Any]) -> str:
     raw = str(node.get("server", ""))
-    # yiyo 这类 AnyTLS：分号 segment 用 | 分隔，带 outside_port 和 idle_session 参数
-    if "outside_port=" in raw or ("|" in raw and "min_idle_session=" in raw):
-        return anytls_link(node, user)
+    if not raw:
+        return ""
+    raw_low = raw.lower()
+    # 1) SSPanel 的 V2Ray 分号格式优先判断：host;port;aid;net;tls;...
+    #    VMess 中转同样带 outside_port，必须在 AnyTLS 之前识别，否则会误判。
     if raw.count(";") >= 3:
-        return vmess_link(node, str(user.get("uuid", "")))
-    if "port=" in raw:
+        proto = _node_protocol(node, _pipe_params(raw))
+        if proto in ("vmess", "vless", "trojan"):
+            return v2ray_link(node, user, proto)
+        if proto == "tuic":
+            return tuic_link(node, user)
+        if proto == "anytls":
+            return anytls_link(node, user)
+        if proto == "hysteria2":
+            return hysteria2_link(node, user)
+        return v2ray_link(node, user, "vmess")
+    # 2) TUIC 的 congestion_control/udp_relay_mode 等特征
+    if _looks_tuic(raw):
+        return tuic_link(node, user)
+    # 3) AnyTLS（min_idle_session 或 pipe + outside_port/sni/fp）
+    if _looks_anytls(raw):
+        return anytls_link(node, user)
+    # 4) Hysteria2（port= + &/obfs= 参数）
+    if "port=" in raw_low:
         return hysteria2_link(node, user)
+    # 5) 纯域名 -> Shadowsocks
     return shadowsocks_link(node, user)
 
 

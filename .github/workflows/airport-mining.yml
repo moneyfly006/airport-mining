@@ -51,7 +51,11 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-          pip install pyyaml
+          pip install pyyaml pytest
+
+      # 解析器回归测试：防止把 VMess 中转/Hy2/SS 等误判成 AnyTLS
+      - name: Run parser tests
+        run: python -m pytest -q tests
 
       # Step 1: sspanel-mining 采集器（尽力而为；Google 限制时跳过不影响主流程）
       - name: Run sspanel-mining collector + classifier
