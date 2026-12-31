@@ -123,13 +123,12 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 
 ## 当前结果（2026-12-31）
 
-- registry：777 个机场；6 个 qualified，写入 `whitelist`（最终以
+- registry：777 个机场；7 个 qualified，写入 `whitelist`（最终以
   `nodes/airport_registry.json` 为准）
 - 当前 whitelist：bgpnet.org、easier.site、huojian888.xyz、huojian999.xyz、
-  linbei.net、yiyo.io
-- `user.huojian999.com` 本轮掉出白名单（注册/登录链路失败）；其余 5 个
-  `bgpnet`/`huojian888`/`huojian999`/`linbei` 复用持久 Gmail，`easier`
-  复用 126，`yiyo` 仍用 `SCAN_ACCOUNTS`
+  linbei.net、user.huojian999.com、yiyo.io
+- `user.huojian999.com` 已恢复；`bgpnet`/`huojian888`/`huojian999`/`linbei`
+  复用持久 Gmail，`easier`/`user` 复用 126，`yiyo` 仍用 `SCAN_ACCOUNTS`
 - 新增 `sspanel-mining-remote-union` 后，lkmvip 881 个历史 CSV 补出 410 个候选，
   registry 从 519 到 777；但本轮仍没有新增 qualified，说明历史 SSPanel 候选
   大多已经失效
@@ -141,20 +140,21 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 
 ## 节点可用性验证（2026-12-31）
 
-用 sing-box 1.14.9 对当轮 6 个白名单站点（523 条节点）做真连接测试（每条节点
-独立本地 HTTP 入站，请求 `api.ipify.org` 成功才算可用）。`huojian888.xyz` 在
-该轮之后恢复，新增加的 196 条 VMess 尚未纳入这次测试。节点可用性会波动，最近一次结果：
+工作流现在会在提交前用 sing-box 1.14.9 对 7 个白名单站点的全部节点做真连接
+测试（每条节点独立本地 HTTP 入站，请求 `api.ipify.org` 成功才算可用），并只把
+通过的链接写回 `nodes/scan_*_nodes.txt`。2026-12-31 07:40 UTC 的最新结果：
 
-- `huojian999.xyz`: 65/196（中位延迟 1.25s，P90 2.24s）
-- `user.huojian999.com`: 12/196（中位延迟 1.17s，P90 1.51s）
-- `yiyo.io`: 29/30（中位延迟 1.36s，P90 1.89s）
+- `huojian888.xyz`: 66/196
+- `huojian999.xyz`: 66/196
+- `user.huojian999.com`: 66/196
+- `yiyo.io`: 30/30
 - `easier.site`: 0/40
 - `linbei.net`: 0/22
 - `bgpnet.org`: 0/39
-- 合计：106/523（20.3%）
+- 合计：**228/719（31.7%）**
 
-上一轮同一批节点是 146/523（huojian 58、user 58、yiyo 30），说明这些免费站点的
-节点会随线路/时段波动；`user.huojian999.com` 这一轮掉得比较多。
+作为对比，上一轮手动测试是 106/523；节点会随线路/时段波动，手动结果和 CI 结果
+不应直接等同。`verify_report.json` 每轮记录 total/usable 和各站明细。
 
 需要特别注意：registry 的 `qualified` 只表示“能注册/登录并拉到节点列表”，
 **不等于节点可连**。例如 `bgpnet.org` 的 39 条 Hysteria2 节点域名
