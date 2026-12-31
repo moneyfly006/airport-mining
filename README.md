@@ -121,13 +121,16 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 
 ## 当前结果（2026-12-31）
 
-- registry：519 个机场；7 个 qualified，写入 `whitelist`（最终以
+- registry：777 个机场；6 个 qualified，写入 `whitelist`（最终以
   `nodes/airport_registry.json` 为准）
 - 当前 whitelist：bgpnet.org、easier.site、huojian888.xyz、huojian999.xyz、
-  linbei.net、user.huojian999.com、yiyo.io
-- 2026-12-31 的运行中 `bgpnet`/`huojian888`/`huojian999`/`linbei` 复用持久 Gmail，
-  `user.huojian999` 复用 126，`easier` 用 126 注册；动态 GitHub 搜索把候选从
-  340 推到 519，但本轮还没有新增 qualified
+  linbei.net、yiyo.io
+- `user.huojian999.com` 本轮掉出白名单（注册/登录链路失败）；其余 5 个
+  `bgpnet`/`huojian888`/`huojian999`/`linbei` 复用持久 Gmail，`easier`
+  复用 126，`yiyo` 仍用 `SCAN_ACCOUNTS`
+- 新增 `sspanel-mining-remote-union` 后，lkmvip 881 个历史 CSV 补出 410 个候选，
+  registry 从 519 到 777；但本轮仍没有新增 qualified，说明历史 SSPanel 候选
+  大多已经失效
 - yiyo.io 通过 `SCAN_ACCOUNTS` 已有账号登录（Turnstile 无法自动注册）
 - 新增站点优先 CF，CF 域名受限制时用 126（两个邮箱）或 Gmail 别名 + 验证码；
   已注册账号通过 `ACCOUNT_SALT` 派生密码，下一轮先登录复用
