@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T07:13:07+00:00",
+ "updated_at": "2026-12-31T07:24:53+00:00",
  "sources": {
   "builtin": {
-   "fetched_at": "2026-12-31T07:11:03+00:00",
+   "fetched_at": "2026-12-31T07:22:49+00:00",
    "domains": [
     "heduian.my"
    ],
    "builtin": true
   },
   "jichang-tuijian": {
-   "fetched_at": "2026-12-31T07:11:05+00:00",
+   "fetched_at": "2026-12-31T07:22:51+00:00",
    "domains": [
     "a05.fcvipaffa08.cc",
     "b8cfff2a4jquxdbmwbaj.wgetcloud.org",
@@ -60,7 +60,7 @@
    "csv": ""
   },
   "cheap-airports": {
-   "fetched_at": "2026-12-31T07:11:07+00:00",
+   "fetched_at": "2026-12-31T07:22:52+00:00",
    "domains": [
     "154.36.174.92:4433",
     "app.yue.to",
@@ -73,7 +73,7 @@
    "csv": ""
   },
   "vpn-deep-test": {
-   "fetched_at": "2026-12-31T07:11:09+00:00",
+   "fetched_at": "2026-12-31T07:22:54+00:00",
    "domains": [
     "j05.tbcache.us",
     "xn--mes358a9urctx.com"
@@ -82,7 +82,7 @@
    "csv": ""
   },
   "airport-recommendations-2026": {
-   "fetched_at": "2026-12-31T07:11:14+00:00",
+   "fetched_at": "2026-12-31T07:23:04+00:00",
    "domains": [
     "01.yuzoucloud.cc",
     "1.xn--66tw07h.com",
@@ -116,6 +116,7 @@
     "flafflnk01.flaff9.cc",
     "go.nicecc.cc",
     "happyvless.com",
+    "hyy.52kok.cn",
     "in.mesl.cloud",
     "lajiaoyun.xyz",
     "lm.civetxx.cfd",
@@ -126,7 +127,6 @@
     "u.bws.lol",
     "vfdgd5.fedttt.my",
     "vpsknow.yifanaff.com",
-    "vv3dbvb.guangnianertt1.homes",
     "wwwshare.xingdaoaqatt.homes",
     "yingzi01.com",
     "zhilianzl.cc"
@@ -135,7 +135,7 @@
    "csv": ""
   },
   "telegram-group": {
-   "fetched_at": "2026-12-31T07:11:15+00:00",
+   "fetched_at": "2026-12-31T07:23:04+00:00",
    "domains": [
     "accboy9tgge.acceboy.com",
     "blog.rawstack.co",
@@ -151,7 +151,7 @@
    "csv": ""
   },
   "sspanel-mining": {
-   "fetched_at": "2026-12-31T07:11:15+00:00",
+   "fetched_at": "2026-12-31T07:23:04+00:00",
    "domains": [
     "amatrixap.com",
     "anegg.win",
@@ -179,10 +179,427 @@
     "yiyo.io"
    ],
    "kind": "sspanel-csv-latest",
-   "csv": "mining_2026-12-31 15-11-03.csv"
+   "csv": "mining_2026-12-31 15-22-48.csv"
+  },
+  "sspanel-mining-remote-union": {
+   "fetched_at": "2026-12-31T07:23:11+00:00",
+   "domains": [
+    "1.mjjspeed.com",
+    "10cloud.xyz",
+    "11v.io",
+    "16288.top",
+    "2021.moct.cloud",
+    "20212345.xyz",
+    "22044.xyz",
+    "2233.wtf",
+    "2333turbo.art",
+    "299.best",
+    "4thunter.net",
+    "500ml.buzz",
+    "500ml.win",
+    "521ssr.xyz",
+    "52jingtanhao.men",
+    "52node.xyz",
+    "58ftq.com",
+    "7cc.buzz",
+    "7sucloud.xyz",
+    "8787js.com",
+    "8d8x.xyz",
+    "91ftq.com",
+    "98yys.pw",
+    "999527.info",
+    "99ftq.xyz",
+    "99rocket.xyz",
+    "99ssc.xyz",
+    "9d9x.xyz",
+    "a.cokovps.com",
+    "a.sdmone.pro",
+    "a.sjys6.cloud",
+    "aaxc.club",
+    "abc-vpn.com",
+    "admin.dogvpn.me",
+    "aff01.fyb-aff01.com",
+    "amatrixap.com",
+    "anegg.win",
+    "anway.wiki",
+    "anway.xyz",
+    "api-pf.xyz",
+    "applegame.xyz",
+    "arssr.top",
+    "atomdos.com",
+    "atomdos.org",
+    "atomdos.xyz",
+    "auvau.com",
+    "avjbd.club",
+    "avjbd.icu",
+    "avjbd.xyz",
+    "ayucloud.services",
+    "ayucloudservices.com",
+    "az.yunyunyun.date",
+    "bananasuperman.cf",
+    "baozi.bgpnet.org",
+    "bcloudv.com",
+    "beebeeline.biz",
+    "bessr.top",
+    "bfgok.top",
+    "bgpnet.org",
+    "bigm.cc",
+    "budog.xyz",
+    "call.chenxing.gq",
+    "cat.cloudnetwork.pro",
+    "cesmax.com",
+    "cesuser.com",
+    "chenxing.gq",
+    "client.cloudnetwork.pro",
+    "codedog.zone",
+    "cokocloud.org",
+    "csvpn.xyz",
+    "cv2.fun",
+    "cv2.info",
+    "cv2.link",
+    "cv2.us",
+    "cv2.work",
+    "cylink.app",
+    "d-vpn.xyz",
+    "dabai.in",
+    "dadiangan.com",
+    "dadiangan.xyz",
+    "dash.tail.one",
+    "ddjppt.shop",
+    "de1.foreign-expat-tv.win",
+    "defucloud.vip",
+    "doggetech.com",
+    "dot86.xyz",
+    "dukan.monster",
+    "dy.feixia99.top",
+    "easier.site",
+    "eastwindcloud.com",
+    "echo99.xyz",
+    "eelvee.net",
+    "eelvee.org",
+    "eelvee.xyz",
+    "eifa.cloud",
+    "eins-klien.top",
+    "fafoot.net",
+    "fafoot.org",
+    "fanqiev2.com",
+    "fanqiev2.work",
+    "fastfox.cc",
+    "fastgor.xyz",
+    "fastnode.info",
+    "fastnode.me",
+    "fastone.top",
+    "fastvpn.top",
+    "fbi.sale",
+    "feixia66.xyz",
+    "fhuotz.com",
+    "fhuovp.com",
+    "flexline.xyz",
+    "flexline0.com",
+    "flyall.me",
+    "flysocks.pw",
+    "flysocks.tools",
+    "freedog.pw",
+    "ftqpro.com",
+    "g01.info",
+    "gamingssr.w0rkupa.me",
+    "gc-ss.s-cat.win",
+    "gcphk.bananapro.live",
+    "geekspeed.app",
+    "gflink.net",
+    "gftech.cc",
+    "gg.miaomiaowu114514.xyz",
+    "gkd.support",
+    "go.mllss.com",
+    "gogoo.cyou",
+    "gogoveepien8.xyz",
+    "gotonet.xyz",
+    "gowindong.com",
+    "greenlights.info",
+    "gs1024.com",
+    "gsssr.xyz",
+    "guaiguaitu8.com",
+    "guangsu.buzz",
+    "hanryrdios.me",
+    "haohaolaowang.xyz",
+    "hasa.gay",
+    "heisenberg.club",
+    "hjtnt.buzz",
+    "hjtnt.cc",
+    "hjtnt.link",
+    "hjtnt.vip",
+    "hkcom.xyz",
+    "hntaohai.xyz",
+    "hnyhgl.com",
+    "htavpn.com",
+    "huajic.link",
+    "huajic.xyz",
+    "huasuyun.net",
+    "huojian888.xyz",
+    "huojian999.xyz",
+    "hyss.org",
+    "iceyun.one",
+    "ikuuu.co",
+    "ikuuu.dev",
+    "ikuuu.live",
+    "ikuuu.ltd",
+    "ikuuu.org",
+    "invite.ayucloud.io",
+    "invite.cloudnetwork.pro",
+    "ipyipy.cc",
+    "iqiaqia.xyz",
+    "ivpnpro.org",
+    "iwuji.xyz",
+    "jafiyun.cc",
+    "jafiyun.fun",
+    "jafiyun.live",
+    "jikuaigo.com",
+    "jindcloud.net",
+    "jisu569.com",
+    "jisutizi.com",
+    "jisutizi.xyz",
+    "jljs.pro",
+    "jobjapan.com",
+    "joinus.cloud",
+    "joyssr.com",
+    "jsmao.net",
+    "jsmao.org",
+    "jsmao.xyz",
+    "jssj.cyou",
+    "jssj.xyz",
+    "kaikaiyun.online",
+    "kakaovpn.com",
+    "keycat.xyz",
+    "kirssr.live",
+    "kmajsq.com",
+    "kmbyun.com",
+    "koolink.net",
+    "kthjsq.com",
+    "ktyjsq.com",
+    "ktykty.com",
+    "kuailian-vpn.de",
+    "kuaiyu2.xyz",
+    "kuaiyun999.cc",
+    "kuaiyun999.vip",
+    "kuaiyun999.xyz",
+    "lanlianhuayun.com",
+    "laochuanzhang.top",
+    "laov888.com",
+    "laowuhk.xyz",
+    "ledlandi.com",
+    "leocloud.ga",
+    "light-up.cc",
+    "lilyco.cc",
+    "linbei.net",
+    "linkhub.asia",
+    "linkhub.mobi",
+    "linkhub.today",
+    "littleq.me",
+    "littleqqq.com",
+    "lse112233.icu",
+    "lse112233.ml",
+    "luckyair.xyz",
+    "luckyant.xyz",
+    "m.lemon77.im",
+    "maomi.in",
+    "maoqiang.vip",
+    "maoqiang.xyz",
+    "marst1.com",
+    "matrixap.com",
+    "mgnet.vip",
+    "miao2022.xyz",
+    "miaomiaowu114514.xyz",
+    "miku.pm",
+    "mixhost.cf",
+    "mjjspeed.com",
+    "muguaone.com",
+    "mukurl.com",
+    "mukusc.com",
+    "mukusd.com",
+    "mukvps.com",
+    "mxwljsq.com",
+    "mxwljsq.top",
+    "mxyssr.fun",
+    "nagao.club",
+    "netpad.cloud",
+    "netpad.rocks",
+    "netsky.club",
+    "network.ayucloud.shop",
+    "niulaoban.shop",
+    "niulaoban.xyz",
+    "noir1216.fun",
+    "noir1216.online",
+    "noir1216.xyz",
+    "nsfwcloud.com",
+    "oceancloud.asia",
+    "oceanss.club",
+    "oceanss.lol",
+    "ofor.cc",
+    "onecat.cc",
+    "onelight.cc",
+    "ooaa.me",
+    "ooaady.com",
+    "oxopron.top",
+    "paimon.cc",
+    "panel.testred.xyz",
+    "pangyu888.com",
+    "paofu.cloud",
+    "physicxx.com",
+    "pilor.net",
+    "pixiv.digital",
+    "pluto.aaxc.club",
+    "popocloud.xyz",
+    "powa.ink",
+    "ppcloud.xyz",
+    "prime.ypork.com",
+    "promey.pro",
+    "pucloud.live",
+    "pupucloud.live",
+    "pupuup.tools",
+    "purefast.net",
+    "pwjsq.asia",
+    "q.92cloud.club",
+    "q.92vpn.co",
+    "qfculture.xyz",
+    "qiaqia.io",
+    "qtycloud.xyz",
+    "rabbitairlines.com",
+    "raycloud.icu",
+    "relx.host",
+    "renshui.so-fast.org",
+    "renzhe.cloud",
+    "rickroll.one",
+    "riyumi.xyz",
+    "roka.cc",
+    "roki.cc",
+    "s-cat.win",
+    "savier.club",
+    "savier.xyz",
+    "savier168.xyz",
+    "sdmone.pro",
+    "seecloud.lol",
+    "seecloud.top",
+    "sevenvpn.top",
+    "shadowrocket.co",
+    "shangwangke.org",
+    "share.ayucloud.io",
+    "situcloud.ml",
+    "sjys6.com",
+    "skc.bar",
+    "skr.bar",
+    "sks.skin",
+    "slinkage.cc",
+    "so-fast.org",
+    "socloud.cc",
+    "socloud.fun",
+    "socloud.me",
+    "somersaultcloud.top",
+    "soulss.cloud",
+    "speedsocks.xyz",
+    "srg.bar",
+    "srk.bar",
+    "ss.abab.link",
+    "ss.mugua.one",
+    "ss.nanlili.com",
+    "ss.yunyunyun.top",
+    "sspans.com",
+    "ssr012.xyz",
+    "ssr016.xyz",
+    "stconnect.net",
+    "sufeiyun.com",
+    "surfduck.co",
+    "suwebrocket.club",
+    "tail.one",
+    "taiyun.cc",
+    "tanjirou.xyz",
+    "tgzm.xyz",
+    "tianhang.shop",
+    "tikfk.com",
+    "tiramisu.link",
+    "tiyunzong.cloud",
+    "topssr.top",
+    "tudouvp.club",
+    "tudouvp.top",
+    "tui889.xyz",
+    "turbolink.xyz",
+    "u.vpork.com",
+    "ufox.me",
+    "umsitio.com",
+    "user.58ppyun.com",
+    "user.huojian999.com",
+    "v.500ml.xyz",
+    "v2find.club",
+    "v2ray.mom",
+    "vfentou.com",
+    "vhwke.com",
+    "vjth.de",
+    "vjth.win",
+    "vpiv.app",
+    "vpn200.net",
+    "vprays.xv.cm",
+    "vtol.pw",
+    "wangmen.xyz",
+    "wangpengfei.xyz",
+    "web.bananaspeed.site",
+    "weilan.app",
+    "weixiaojiasu.xyz",
+    "weixiaovpn.com",
+    "wjn13.com",
+    "wkl368.com",
+    "woc666.com",
+    "wocaovee.xyz",
+    "woccloud.io",
+    "wol.company",
+    "wolaile.icu",
+    "worldnod.com",
+    "worldnod.top",
+    "wssss.shop",
+    "wwa.qtycloud.xyz",
+    "xfjsq.shop",
+    "xhxjsq.com",
+    "xiaobai.network",
+    "xiaodeng.pro",
+    "xiaoliebao.xyz",
+    "xixi0001.com",
+    "xixi55.net",
+    "xixicats.pw",
+    "xjycloud.org",
+    "xmfjsq.com",
+    "xmrth.com",
+    "xmrth.vip",
+    "xmyjsq.com",
+    "xniuniu888.site",
+    "xport.cc",
+    "xtspeeder.com",
+    "xxuan1.icu",
+    "xxuan2.icu",
+    "xxuan3.icu",
+    "xyss.cc",
+    "xyss.xyz",
+    "yesdaddy.win",
+    "yiyo.io",
+    "yiyo.mobi",
+    "ytdy666.buzz",
+    "yuejisu.cc",
+    "yunyunyun.date",
+    "zc001.xyz",
+    "zcssr.com",
+    "zerocloud.biz",
+    "zerocloud.works",
+    "zeroclouds.xyz",
+    "zerozero.life",
+    "zifaner.com",
+    "zifanr.net",
+    "znet-client.club",
+    "znetvpn.club",
+    "znetvpn.xyz",
+    "zzkayun.com"
+   ],
+   "kind": "sspanel-csv-remote-union",
+   "files": 881
   },
   "local-classifier-union": {
-   "fetched_at": "2026-12-31T07:11:15+00:00",
+   "fetched_at": "2026-12-31T07:23:11+00:00",
    "domains": [
     "1.mjjspeed.com",
     "11v.io",
@@ -342,10 +759,10 @@
     "znetvpn.xyz"
    ],
    "kind": "local-sspanel-csv-union",
-   "files": 258
+   "files": 260
   },
   "hwanz-airports": {
-   "fetched_at": "2026-12-31T07:11:15+00:00",
+   "fetched_at": "2026-12-31T07:23:11+00:00",
    "domains": [
     "1.2beibei.com",
     "222.boostnet3.com",
@@ -378,10 +795,10 @@
     "zhu.haita.io"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-11-03.csv"
+   "csv": "mining_2026-12-31 15-22-48.csv"
   },
   "nigewen-airports": {
-   "fetched_at": "2026-12-31T07:11:15+00:00",
+   "fetched_at": "2026-12-31T07:23:11+00:00",
    "domains": [
     "feimiaoyun.xyz",
     "fmyun.top",
@@ -397,29 +814,29 @@
     "xnyun.wiki"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-11-03.csv"
+   "csv": "mining_2026-12-31 15-22-48.csv"
   },
   "vpn-proxy-bot-airports": {
-   "fetched_at": "2026-12-31T07:11:16+00:00",
+   "fetched_at": "2026-12-31T07:23:11+00:00",
    "domains": [
     "cjmy.xyz",
     "zutizi.com"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-11-03.csv"
+   "csv": "mining_2026-12-31 15-22-48.csv"
   },
   "songwenquan-airports": {
-   "fetched_at": "2026-12-31T07:11:16+00:00",
+   "fetched_at": "2026-12-31T07:23:11+00:00",
    "domains": [
     "dwz.zzmy.dpdns.org",
     "jc.bb6.cc.cd",
     "jc.zzmy.dpdns.org"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-11-03.csv"
+   "csv": "mining_2026-12-31 15-22-48.csv"
   },
   "github-search-airports": {
-   "fetched_at": "2026-12-31T07:11:17+00:00",
+   "fetched_at": "2026-12-31T07:23:13+00:00",
    "domains": [
     "127.0.0.1:8787",
     "157.230.57.119:8888",
@@ -1311,7 +1728,8 @@
    "base": "https://2233.wtf",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:10+00:00",
@@ -1328,7 +1746,8 @@
    "base": "https://4thunter.net",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:13+00:00",
@@ -1345,7 +1764,8 @@
    "base": "https://a.sdmone.pro",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:11+00:00",
@@ -1362,7 +1782,8 @@
    "base": "https://anegg.win",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:13+00:00",
@@ -1379,7 +1800,8 @@
    "base": "https://applegame.xyz",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:13+00:00",
@@ -1396,7 +1818,8 @@
    "base": "https://bcloudv.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-10-25T05:08:44+00:00",
@@ -1413,10 +1836,11 @@
    "base": "https://bgpnet.org",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:11:20+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
    "status": "qualified",
    "sspanel_mining_label": "Email Validation",
    "probe": true,
@@ -1437,7 +1861,8 @@
    "base": "https://cv2.fun",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:13+00:00",
@@ -1454,7 +1879,8 @@
    "base": "https://cv2.info",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:13+00:00",
@@ -1471,7 +1897,8 @@
    "base": "https://cv2.link",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:14+00:00",
@@ -1488,10 +1915,11 @@
    "base": "https://easier.site",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:11:23+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1512,7 +1940,8 @@
    "base": "https://flexline.xyz",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:13+00:00",
@@ -1529,7 +1958,8 @@
    "base": "https://flexline0.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:14+00:00",
@@ -1546,7 +1976,8 @@
    "base": "https://flyall.me",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-12-11T06:08:01+00:00",
@@ -1563,7 +1994,8 @@
    "base": "https://gcphk.bananapro.live",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:13+00:00",
@@ -1580,10 +2012,11 @@
    "base": "https://huojian888.xyz",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:11:25+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1604,10 +2037,11 @@
    "base": "https://huojian999.xyz",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:11:25+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1628,7 +2062,8 @@
    "base": "https://hyss.org",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:14+00:00",
@@ -1645,7 +2080,8 @@
    "base": "https://jobjapan.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:17+00:00",
@@ -1662,7 +2098,8 @@
    "base": "https://kmbyun.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-10-23T17:25:10+00:00",
@@ -1679,7 +2116,8 @@
    "base": "https://ktyjsq.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:17+00:00",
@@ -1696,10 +2134,11 @@
    "base": "https://linbei.net",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:11:21+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -1721,7 +2160,8 @@
    "base": "https://luckyant.xyz",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:16+00:00",
@@ -1738,7 +2178,8 @@
    "base": "https://mgnet.vip",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-11-24T10:19:42+00:00",
@@ -1758,7 +2199,8 @@
    "base": "https://mxwljsq.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:16+00:00",
@@ -1775,7 +2217,8 @@
    "base": "https://mxwljsq.top",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:17+00:00",
@@ -1792,7 +2235,8 @@
    "base": "https://netsky.club",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:17+00:00",
@@ -1809,7 +2253,8 @@
    "base": "https://onecat.cc",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:18+00:00",
@@ -1826,7 +2271,8 @@
    "base": "https://onelight.cc",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:17+00:00",
@@ -1843,7 +2289,8 @@
    "base": "https://prime.ypork.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:19+00:00",
@@ -1860,7 +2307,8 @@
    "base": "https://qiaqia.io",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-10-19T05:09:41+00:00",
@@ -1877,7 +2325,8 @@
    "base": "https://sdmone.pro",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:18+00:00",
@@ -1894,7 +2343,8 @@
    "base": "https://socloud.cc",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:19+00:00",
@@ -1911,7 +2361,8 @@
    "base": "https://socloud.fun",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:27+00:00",
@@ -1928,7 +2379,8 @@
    "base": "https://socloud.me",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:19+00:00",
@@ -1945,7 +2397,8 @@
    "base": "https://surfduck.co",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:19+00:00",
@@ -1962,31 +2415,31 @@
    "base": "https://user.huojian999.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:11:25+00:00",
-   "status": "qualified",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "failed",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
-   "node_count": 196,
-   "link_count": 196,
-   "note": "复用持久账号登录 (mail126)",
-   "email_provider": "mail126",
+   "node_count": null,
+   "link_count": null,
+   "note": "发送邮箱验证码失败: /auth/send: 非 JSON; /auth/email/verify/1: 邮箱地址格式不正确; /auth/email/verify/2: 邮箱地址格式不正确",
+   "email_provider": "gmail+",
    "registered": true,
    "email_domain": "126.com",
    "plan": "A",
-   "protocols": {
-    "vmess": 196
-   }
+   "protocols": null
   },
   "vjth.de": {
    "name": "vjth.de",
    "base": "https://vjth.de",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-10-23T17:25:10+00:00",
@@ -2003,7 +2456,8 @@
    "base": "https://vjth.win",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-10-23T17:25:09+00:00",
@@ -2020,7 +2474,8 @@
    "base": "https://web.bananaspeed.site",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:24+00:00",
@@ -2037,7 +2492,8 @@
    "base": "https://xixi0001.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:20+00:00",
@@ -2054,7 +2510,8 @@
    "base": "https://xixicats.pw",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-10-23T17:25:10+00:00",
@@ -2074,7 +2531,8 @@
    "base": "https://xmyjsq.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-08-28T03:07:22+00:00",
@@ -2092,10 +2550,11 @@
    "sources": [
     "github-search-airports",
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:11:18+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -2116,7 +2575,8 @@
    "base": "https://yiyo.mobi",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
    "last_scanned": "2026-12-30T07:03:20+00:00",
@@ -2703,7 +3163,8 @@
    "base": "https://amatrixap.com",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:19:15+00:00",
    "last_scanned": "2026-08-28T03:19:30+00:00",
@@ -2771,7 +3232,8 @@
    "base": "https://renzhe.cloud",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:19:15+00:00",
    "last_scanned": "2026-08-28T03:19:33+00:00",
@@ -3070,7 +3532,7 @@
     "vpn-deep-test"
    ],
    "first_seen": "2026-12-28T22:55:04+00:00",
-   "last_scanned": "2026-12-31T07:13:07+00:00",
+   "last_scanned": "2026-12-31T07:24:53+00:00",
    "status": "failed",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
@@ -4096,7 +4558,8 @@
    "base": "https://paofu.cloud",
    "sources": [
     "local-classifier-union",
-    "sspanel-mining"
+    "sspanel-mining",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:01:37+00:00",
    "last_scanned": "2026-12-30T08:18:20+00:00",
@@ -4116,7 +4579,8 @@
    "name": "1.mjjspeed.com",
    "base": "https://1.mjjspeed.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:38+00:00",
@@ -4133,7 +4597,8 @@
    "name": "11v.io",
    "base": "https://11v.io",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:41+00:00",
@@ -4150,7 +4615,8 @@
    "name": "22044.xyz",
    "base": "https://22044.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:35+00:00",
@@ -4167,7 +4633,8 @@
    "name": "299.best",
    "base": "https://299.best",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:37+00:00",
@@ -4184,7 +4651,8 @@
    "name": "500ml.buzz",
    "base": "https://500ml.buzz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:38+00:00",
@@ -4201,7 +4669,8 @@
    "name": "500ml.win",
    "base": "https://500ml.win",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:39+00:00",
@@ -4218,7 +4687,8 @@
    "name": "7sucloud.xyz",
    "base": "https://7sucloud.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:40+00:00",
@@ -4235,7 +4705,8 @@
    "name": "8d8x.xyz",
    "base": "https://8d8x.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:40+00:00",
@@ -4252,7 +4723,8 @@
    "name": "98yys.pw",
    "base": "https://98yys.pw",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:41+00:00",
@@ -4269,7 +4741,8 @@
    "name": "99ssc.xyz",
    "base": "https://99ssc.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:41+00:00",
@@ -4286,7 +4759,8 @@
    "name": "9d9x.xyz",
    "base": "https://9d9x.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:00+00:00",
@@ -4303,7 +4777,8 @@
    "name": "aff01.fyb-aff01.com",
    "base": "https://aff01.fyb-aff01.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:42+00:00",
@@ -4320,7 +4795,8 @@
    "name": "api-pf.xyz",
    "base": "https://api-pf.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:43+00:00",
@@ -4337,7 +4813,8 @@
    "name": "baozi.bgpnet.org",
    "base": "https://baozi.bgpnet.org",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:43+00:00",
@@ -4354,7 +4831,8 @@
    "name": "bfgok.top",
    "base": "https://bfgok.top",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:43+00:00",
@@ -4371,7 +4849,8 @@
    "name": "cat.cloudnetwork.pro",
    "base": "https://cat.cloudnetwork.pro",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:44+00:00",
@@ -4388,7 +4867,8 @@
    "name": "client.cloudnetwork.pro",
    "base": "https://client.cloudnetwork.pro",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:44+00:00",
@@ -4405,7 +4885,8 @@
    "name": "cv2.us",
    "base": "https://cv2.us",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:04+00:00",
@@ -4422,7 +4903,8 @@
    "name": "cv2.work",
    "base": "https://cv2.work",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:04+00:00",
@@ -4439,7 +4921,8 @@
    "name": "dash.tail.one",
    "base": "https://dash.tail.one",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:45+00:00",
@@ -4456,7 +4939,8 @@
    "name": "ddjppt.shop",
    "base": "https://ddjppt.shop",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:47+00:00",
@@ -4473,7 +4957,8 @@
    "name": "defucloud.vip",
    "base": "https://defucloud.vip",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:54+00:00",
@@ -4490,7 +4975,8 @@
    "name": "dukan.monster",
    "base": "https://dukan.monster",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:55+00:00",
@@ -4507,7 +4993,8 @@
    "name": "dy.feixia99.top",
    "base": "https://dy.feixia99.top",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:55+00:00",
@@ -4524,7 +5011,8 @@
    "name": "echo99.xyz",
    "base": "https://echo99.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:55+00:00",
@@ -4541,7 +5029,8 @@
    "name": "eifa.cloud",
    "base": "https://eifa.cloud",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:56+00:00",
@@ -4558,7 +5047,8 @@
    "name": "fastnode.me",
    "base": "https://fastnode.me",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:02+00:00",
@@ -4575,7 +5065,8 @@
    "name": "fhuovp.com",
    "base": "https://fhuovp.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:57+00:00",
@@ -4592,7 +5083,8 @@
    "name": "flysocks.tools",
    "base": "https://flysocks.tools",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:57+00:00",
@@ -4609,7 +5101,8 @@
    "name": "freedog.pw",
    "base": "https://freedog.pw",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:58+00:00",
@@ -4626,7 +5119,8 @@
    "name": "g01.info",
    "base": "https://g01.info",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:58+00:00",
@@ -4643,7 +5137,8 @@
    "name": "heisenberg.club",
    "base": "https://heisenberg.club",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:58+00:00",
@@ -4660,7 +5155,8 @@
    "name": "hjtnt.cc",
    "base": "https://hjtnt.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:58+00:00",
@@ -4677,7 +5173,8 @@
    "name": "hjtnt.link",
    "base": "https://hjtnt.link",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:00+00:00",
@@ -4694,7 +5191,8 @@
    "name": "hjtnt.vip",
    "base": "https://hjtnt.vip",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:00+00:00",
@@ -4711,7 +5209,8 @@
    "name": "htavpn.com",
    "base": "https://htavpn.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:00+00:00",
@@ -4728,7 +5227,8 @@
    "name": "ikuuu.org",
    "base": "https://ikuuu.org",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:03+00:00",
@@ -4745,7 +5245,8 @@
    "name": "invite.cloudnetwork.pro",
    "base": "https://invite.cloudnetwork.pro",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:02+00:00",
@@ -4762,7 +5263,8 @@
    "name": "ipyipy.cc",
    "base": "https://ipyipy.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:03+00:00",
@@ -4779,7 +5281,8 @@
    "name": "iqiaqia.xyz",
    "base": "https://iqiaqia.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:02+00:00",
@@ -4796,7 +5299,8 @@
    "name": "iwuji.xyz",
    "base": "https://iwuji.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:03+00:00",
@@ -4813,7 +5317,8 @@
    "name": "jafiyun.cc",
    "base": "https://jafiyun.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:03+00:00",
@@ -4830,7 +5335,8 @@
    "name": "jafiyun.fun",
    "base": "https://jafiyun.fun",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:03+00:00",
@@ -4847,7 +5353,8 @@
    "name": "jafiyun.live",
    "base": "https://jafiyun.live",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:05+00:00",
@@ -4864,7 +5371,8 @@
    "name": "jisutizi.xyz",
    "base": "https://jisutizi.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:05+00:00",
@@ -4881,7 +5389,8 @@
    "name": "kaikaiyun.online",
    "base": "https://kaikaiyun.online",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:05+00:00",
@@ -4898,7 +5407,8 @@
    "name": "kthjsq.com",
    "base": "https://kthjsq.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:05+00:00",
@@ -4915,7 +5425,8 @@
    "name": "kuaiyun999.cc",
    "base": "https://kuaiyun999.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:05+00:00",
@@ -4932,7 +5443,8 @@
    "name": "kuaiyun999.vip",
    "base": "https://kuaiyun999.vip",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:07+00:00",
@@ -4949,7 +5461,8 @@
    "name": "lanlianhuayun.com",
    "base": "https://lanlianhuayun.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:06+00:00",
@@ -4966,7 +5479,8 @@
    "name": "leocloud.ga",
    "base": "https://leocloud.ga",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:06+00:00",
@@ -4983,7 +5497,8 @@
    "name": "lilyco.cc",
    "base": "https://lilyco.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:06+00:00",
@@ -5000,7 +5515,8 @@
    "name": "linkhub.mobi",
    "base": "https://linkhub.mobi",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:06+00:00",
@@ -5017,7 +5533,8 @@
    "name": "luckyair.xyz",
    "base": "https://luckyair.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:07+00:00",
@@ -5034,7 +5551,8 @@
    "name": "m.lemon77.im",
    "base": "https://m.lemon77.im",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:07+00:00",
@@ -5051,7 +5569,8 @@
    "name": "marst1.com",
    "base": "https://marst1.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:09+00:00",
@@ -5068,7 +5587,8 @@
    "name": "mjjspeed.com",
    "base": "https://mjjspeed.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:08+00:00",
@@ -5085,7 +5605,8 @@
    "name": "nagao.club",
    "base": "https://nagao.club",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:07+00:00",
@@ -5102,7 +5623,8 @@
    "name": "network.ayucloud.shop",
    "base": "https://network.ayucloud.shop",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:08+00:00",
@@ -5119,7 +5641,8 @@
    "name": "niulaoban.shop",
    "base": "https://niulaoban.shop",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:08+00:00",
@@ -5136,7 +5659,8 @@
    "name": "niulaoban.xyz",
    "base": "https://niulaoban.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:08+00:00",
@@ -5153,7 +5677,8 @@
    "name": "noir1216.xyz",
    "base": "https://noir1216.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:09+00:00",
@@ -5170,7 +5695,8 @@
    "name": "pangyu888.com",
    "base": "https://pangyu888.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:09+00:00",
@@ -5187,7 +5713,8 @@
    "name": "popocloud.xyz",
    "base": "https://popocloud.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:10+00:00",
@@ -5204,7 +5731,8 @@
    "name": "ppcloud.xyz",
    "base": "https://ppcloud.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:12+00:00",
@@ -5221,7 +5749,8 @@
    "name": "promey.pro",
    "base": "https://promey.pro",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:10+00:00",
@@ -5238,7 +5767,8 @@
    "name": "qfculture.xyz",
    "base": "https://qfculture.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:10+00:00",
@@ -5255,7 +5785,8 @@
    "name": "renshui.so-fast.org",
    "base": "https://renshui.so-fast.org",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:10+00:00",
@@ -5272,7 +5803,8 @@
    "name": "rickroll.one",
    "base": "https://rickroll.one",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:11+00:00",
@@ -5289,7 +5821,8 @@
    "name": "roka.cc",
    "base": "https://roka.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:10+00:00",
@@ -5306,7 +5839,8 @@
    "name": "roki.cc",
    "base": "https://roki.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:10+00:00",
@@ -5323,7 +5857,8 @@
    "name": "s-cat.win",
    "base": "https://s-cat.win",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:11+00:00",
@@ -5340,7 +5875,8 @@
    "name": "seecloud.lol",
    "base": "https://seecloud.lol",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:11+00:00",
@@ -5357,7 +5893,8 @@
    "name": "seecloud.top",
    "base": "https://seecloud.top",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:31+00:00",
@@ -5374,10 +5911,11 @@
    "name": "sevenvpn.top",
    "base": "https://sevenvpn.top",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T07:11:49+00:00",
+   "last_scanned": "2026-12-31T07:23:37+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -5392,7 +5930,8 @@
    "name": "shadowrocket.co",
    "base": "https://shadowrocket.co",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:15+00:00",
@@ -5409,7 +5948,8 @@
    "name": "skc.bar",
    "base": "https://skc.bar",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:13+00:00",
@@ -5426,7 +5966,8 @@
    "name": "skr.bar",
    "base": "https://skr.bar",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:12+00:00",
@@ -5443,7 +5984,8 @@
    "name": "sks.skin",
    "base": "https://sks.skin",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:13+00:00",
@@ -5460,7 +6002,8 @@
    "name": "slinkage.cc",
    "base": "https://slinkage.cc",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:13+00:00",
@@ -5477,7 +6020,8 @@
    "name": "so-fast.org",
    "base": "https://so-fast.org",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:13+00:00",
@@ -5494,7 +6038,8 @@
    "name": "somersaultcloud.top",
    "base": "https://somersaultcloud.top",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:14+00:00",
@@ -5511,7 +6056,8 @@
    "name": "ss.mugua.one",
    "base": "https://ss.mugua.one",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:15+00:00",
@@ -5528,7 +6074,8 @@
    "name": "sufeiyun.com",
    "base": "https://sufeiyun.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:16+00:00",
@@ -5545,7 +6092,8 @@
    "name": "tail.one",
    "base": "https://tail.one",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:15+00:00",
@@ -5562,7 +6110,8 @@
    "name": "tui889.xyz",
    "base": "https://tui889.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:15+00:00",
@@ -5579,7 +6128,8 @@
    "name": "user.58ppyun.com",
    "base": "https://user.58ppyun.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:16+00:00",
@@ -5596,7 +6146,8 @@
    "name": "v.500ml.xyz",
    "base": "https://v.500ml.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:16+00:00",
@@ -5613,7 +6164,8 @@
    "name": "v2find.club",
    "base": "https://v2find.club",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:16+00:00",
@@ -5630,7 +6182,8 @@
    "name": "vpiv.app",
    "base": "https://vpiv.app",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:16+00:00",
@@ -5647,7 +6200,8 @@
    "name": "vprays.xv.cm",
    "base": "https://vprays.xv.cm",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:19+00:00",
@@ -5664,7 +6218,8 @@
    "name": "weixiaovpn.com",
    "base": "https://weixiaovpn.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:17+00:00",
@@ -5681,7 +6236,8 @@
    "name": "wkl368.com",
    "base": "https://wkl368.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:17+00:00",
@@ -5698,7 +6254,8 @@
    "name": "woccloud.io",
    "base": "https://woccloud.io",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:18+00:00",
@@ -5715,7 +6272,8 @@
    "name": "worldnod.top",
    "base": "https://worldnod.top",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:18+00:00",
@@ -5732,7 +6290,8 @@
    "name": "xmfjsq.com",
    "base": "https://xmfjsq.com",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:18+00:00",
@@ -5749,7 +6308,8 @@
    "name": "xniuniu888.site",
    "base": "https://xniuniu888.site",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:19+00:00",
@@ -5766,7 +6326,8 @@
    "name": "ytdy666.buzz",
    "base": "https://ytdy666.buzz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:19+00:00",
@@ -5783,7 +6344,8 @@
    "name": "zerocloud.biz",
    "base": "https://zerocloud.biz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:37+00:00",
@@ -5800,7 +6362,8 @@
    "name": "zerocloud.works",
    "base": "https://zerocloud.works",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:20+00:00",
@@ -5817,7 +6380,8 @@
    "name": "zeroclouds.xyz",
    "base": "https://zeroclouds.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:20+00:00",
@@ -5834,7 +6398,8 @@
    "name": "zerozero.life",
    "base": "https://zerozero.life",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:19+00:00",
@@ -5851,25 +6416,27 @@
    "name": "zifanr.net",
    "base": "https://zifanr.net",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T07:12:00+00:00",
+   "last_scanned": "2026-12-31T07:23:45+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": null,
    "link_count": null,
-   "email_provider": "gmail.",
-   "note": "邮箱验证码已收到，但注册被拒",
+   "email_provider": "gmail+",
+   "note": "发送邮箱验证码失败: /auth/send: 邮箱无效; /auth/email/verify/1: HTTP 404; /auth/email/verify/2: HTTP 404",
    "protocols": null
   },
   "znetvpn.club": {
    "name": "znetvpn.club",
    "base": "https://znetvpn.club",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:20+00:00",
@@ -5886,7 +6453,8 @@
    "name": "znetvpn.xyz",
    "base": "https://znetvpn.xyz",
    "sources": [
-    "local-classifier-union"
+    "local-classifier-union",
+    "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:22+00:00",
@@ -9358,6 +9926,4635 @@
    "protocols": null,
    "email_provider": null,
    "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-wi"
+  },
+  "10cloud.xyz": {
+   "name": "10cloud.xyz",
+   "base": "https://10cloud.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html lang=\"en-us\" q:render=\"ssr\" q:route=\"/\" q:container=\"paused\" q:version=\"1.20.5-dev+06e67c2\" q:base=",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html lang=\"en-us\" q:render=\"ssr\" q:route=\"/\" q:container=\"paused\" q:version=\"1.20.5-dev+06e67c2\" q:base="
+  },
+  "16288.top": {
+   "name": "16288.top",
+   "base": "https://16288.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "2021.moct.cloud": {
+   "name": "2021.moct.cloud",
+   "base": "https://2021.moct.cloud",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "20212345.xyz": {
+   "name": "20212345.xyz",
+   "base": "https://20212345.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\r\n<html lang=\"zh-CN\">\r\n  <head>\r\n    <meta charset=\"UTF-8\" />\r\n    <link rel=\"icon\" href=\"/favicon.ico\" /",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\r\n<html lang=\"zh-CN\">\r\n  <head>\r\n    <meta charset=\"UTF-8\" />\r\n    <link rel=\"icon\" href=\"/favicon.ico\" /"
+  },
+  "2333turbo.art": {
+   "name": "2333turbo.art",
+   "base": "https://2333turbo.art",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "521ssr.xyz": {
+   "name": "521ssr.xyz",
+   "base": "https://521ssr.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2F521ssr.xyz%",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2F521ssr.xyz%"
+  },
+  "52jingtanhao.men": {
+   "name": "52jingtanhao.men",
+   "base": "https://52jingtanhao.men",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "52node.xyz": {
+   "name": "52node.xyz",
+   "base": "https://52node.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "58ftq.com": {
+   "name": "58ftq.com",
+   "base": "https://58ftq.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "7cc.buzz": {
+   "name": "7cc.buzz",
+   "base": "https://7cc.buzz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "8787js.com": {
+   "name": "8787js.com",
+   "base": "https://8787js.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "91ftq.com": {
+   "name": "91ftq.com",
+   "base": "https://91ftq.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "999527.info": {
+   "name": "999527.info",
+   "base": "https://999527.info",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "99ftq.xyz": {
+   "name": "99ftq.xyz",
+   "base": "https://99ftq.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "99rocket.xyz": {
+   "name": "99rocket.xyz",
+   "base": "https://99rocket.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2F99rocket.xy",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2F99rocket.xy"
+  },
+  "a.cokovps.com": {
+   "name": "a.cokovps.com",
+   "base": "https://a.cokovps.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "a.sjys6.cloud": {
+   "name": "a.sjys6.cloud",
+   "base": "https://a.sjys6.cloud",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "aaxc.club": {
+   "name": "aaxc.club",
+   "base": "https://aaxc.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "abc-vpn.com": {
+   "name": "abc-vpn.com",
+   "base": "https://abc-vpn.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:530)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "admin.dogvpn.me": {
+   "name": "admin.dogvpn.me",
+   "base": "https://admin.dogvpn.me",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "anway.wiki": {
+   "name": "anway.wiki",
+   "base": "https://anway.wiki",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "anway.xyz": {
+   "name": "anway.xyz",
+   "base": "https://anway.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "arssr.top": {
+   "name": "arssr.top",
+   "base": "https://arssr.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "atomdos.com": {
+   "name": "atomdos.com",
+   "base": "https://atomdos.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "atomdos.org": {
+   "name": "atomdos.org",
+   "base": "https://atomdos.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "atomdos.xyz": {
+   "name": "atomdos.xyz",
+   "base": "https://atomdos.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "auvau.com": {
+   "name": "auvau.com",
+   "base": "https://auvau.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "avjbd.club": {
+   "name": "avjbd.club",
+   "base": "https://avjbd.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "avjbd.icu": {
+   "name": "avjbd.icu",
+   "base": "https://avjbd.icu",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "avjbd.xyz": {
+   "name": "avjbd.xyz",
+   "base": "https://avjbd.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ayucloud.services": {
+   "name": "ayucloud.services",
+   "base": "https://ayucloud.services",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "ayucloudservices.com": {
+   "name": "ayucloudservices.com",
+   "base": "https://ayucloudservices.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "az.yunyunyun.date": {
+   "name": "az.yunyunyun.date",
+   "base": "https://az.yunyunyun.date",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "bananasuperman.cf": {
+   "name": "bananasuperman.cf",
+   "base": "https://bananasuperman.cf",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:523)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "beebeeline.biz": {
+   "name": "beebeeline.biz",
+   "base": "https://beebeeline.biz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "bessr.top": {
+   "name": "bessr.top",
+   "base": "https://bessr.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "bigm.cc": {
+   "name": "bigm.cc",
+   "base": "https://bigm.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "budog.xyz": {
+   "name": "budog.xyz",
+   "base": "https://budog.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:500)",
+   "probe": false,
+   "probe_note": "HTTP 500",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 500"
+  },
+  "call.chenxing.gq": {
+   "name": "call.chenxing.gq",
+   "base": "https://call.chenxing.gq",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "cesmax.com": {
+   "name": "cesmax.com",
+   "base": "https://cesmax.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "cesuser.com": {
+   "name": "cesuser.com",
+   "base": "https://cesuser.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Email Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "chenxing.gq": {
+   "name": "chenxing.gq",
+   "base": "https://chenxing.gq",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "codedog.zone": {
+   "name": "codedog.zone",
+   "base": "https://codedog.zone",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "cokocloud.org": {
+   "name": "cokocloud.org",
+   "base": "https://cokocloud.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "csvpn.xyz": {
+   "name": "csvpn.xyz",
+   "base": "https://csvpn.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "cylink.app": {
+   "name": "cylink.app",
+   "base": "https://cylink.app",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "d-vpn.xyz": {
+   "name": "d-vpn.xyz",
+   "base": "https://d-vpn.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fd-vpn.xyz%2",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fd-vpn.xyz%2"
+  },
+  "dabai.in": {
+   "name": "dabai.in",
+   "base": "https://dabai.in",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 301",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 301"
+  },
+  "dadiangan.com": {
+   "name": "dadiangan.com",
+   "base": "https://dadiangan.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "dadiangan.xyz": {
+   "name": "dadiangan.xyz",
+   "base": "https://dadiangan.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "de1.foreign-expat-tv.win": {
+   "name": "de1.foreign-expat-tv.win",
+   "base": "https://de1.foreign-expat-tv.win",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "doggetech.com": {
+   "name": "doggetech.com",
+   "base": "https://doggetech.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "dot86.xyz": {
+   "name": "dot86.xyz",
+   "base": "https://dot86.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:436)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td"
+  },
+  "eastwindcloud.com": {
+   "name": "eastwindcloud.com",
+   "base": "https://eastwindcloud.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "eelvee.net": {
+   "name": "eelvee.net",
+   "base": "https://eelvee.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "eelvee.org": {
+   "name": "eelvee.org",
+   "base": "https://eelvee.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "eelvee.xyz": {
+   "name": "eelvee.xyz",
+   "base": "https://eelvee.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "eins-klien.top": {
+   "name": "eins-klien.top",
+   "base": "https://eins-klien.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fafoot.net": {
+   "name": "fafoot.net",
+   "base": "https://fafoot.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fafoot.org": {
+   "name": "fafoot.org",
+   "base": "https://fafoot.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fanqiev2.com": {
+   "name": "fanqiev2.com",
+   "base": "https://fanqiev2.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:36+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fanqiev2.work": {
+   "name": "fanqiev2.work",
+   "base": "https://fanqiev2.work",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "fastfox.cc": {
+   "name": "fastfox.cc",
+   "base": "https://fastfox.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\r\n<html>\r\n\r\n<head>\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\r\n    <meta ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\r\n<html>\r\n\r\n<head>\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\r\n    <meta "
+  },
+  "fastgor.xyz": {
+   "name": "fastgor.xyz",
+   "base": "https://fastgor.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fastnode.info": {
+   "name": "fastnode.info",
+   "base": "https://fastnode.info",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fastone.top": {
+   "name": "fastone.top",
+   "base": "https://fastone.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fastvpn.top": {
+   "name": "fastvpn.top",
+   "base": "https://fastvpn.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fbi.sale": {
+   "name": "fbi.sale",
+   "base": "https://fbi.sale",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, "
+  },
+  "feixia66.xyz": {
+   "name": "feixia66.xyz",
+   "base": "https://feixia66.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "fhuotz.com": {
+   "name": "fhuotz.com",
+   "base": "https://fhuotz.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "flysocks.pw": {
+   "name": "flysocks.pw",
+   "base": "https://flysocks.pw",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ftqpro.com": {
+   "name": "ftqpro.com",
+   "base": "https://ftqpro.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "gamingssr.w0rkupa.me": {
+   "name": "gamingssr.w0rkupa.me",
+   "base": "https://gamingssr.w0rkupa.me",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "gc-ss.s-cat.win": {
+   "name": "gc-ss.s-cat.win",
+   "base": "https://gc-ss.s-cat.win",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "geekspeed.app": {
+   "name": "geekspeed.app",
+   "base": "https://geekspeed.app",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "gflink.net": {
+   "name": "gflink.net",
+   "base": "https://gflink.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "gftech.cc": {
+   "name": "gftech.cc",
+   "base": "https://gftech.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "gg.miaomiaowu114514.xyz": {
+   "name": "gg.miaomiaowu114514.xyz",
+   "base": "https://gg.miaomiaowu114514.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<title>身份验证</title>\n\t<meta name=\"viewport\" content=\"width=device-width, init",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<title>身份验证</title>\n\t<meta name=\"viewport\" content=\"width=device-width, init"
+  },
+  "gkd.support": {
+   "name": "gkd.support",
+   "base": "https://gkd.support",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "go.mllss.com": {
+   "name": "go.mllss.com",
+   "base": "https://go.mllss.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邀请)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "gogoo.cyou": {
+   "name": "gogoo.cyou",
+   "base": "https://gogoo.cyou",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "gogoveepien8.xyz": {
+   "name": "gogoveepien8.xyz",
+   "base": "https://gogoveepien8.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "gotonet.xyz": {
+   "name": "gotonet.xyz",
+   "base": "https://gotonet.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "gowindong.com": {
+   "name": "gowindong.com",
+   "base": "https://gowindong.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "greenlights.info": {
+   "name": "greenlights.info",
+   "base": "https://greenlights.info",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "gs1024.com": {
+   "name": "gs1024.com",
+   "base": "https://gs1024.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "gsssr.xyz": {
+   "name": "gsssr.xyz",
+   "base": "https://gsssr.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:521)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "guaiguaitu8.com": {
+   "name": "guaiguaitu8.com",
+   "base": "https://guaiguaitu8.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "guangsu.buzz": {
+   "name": "guangsu.buzz",
+   "base": "https://guangsu.buzz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "hanryrdios.me": {
+   "name": "hanryrdios.me",
+   "base": "https://hanryrdios.me",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "haohaolaowang.xyz": {
+   "name": "haohaolaowang.xyz",
+   "base": "https://haohaolaowang.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\" >\n    <head>\n        <meta charset=\"utf-8\"/>\n        <title>发生错误 &mdash; 老王Vee Pee Nen</",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\" >\n    <head>\n        <meta charset=\"utf-8\"/>\n        <title>发生错误 &mdash; 老王Vee Pee Nen</"
+  },
+  "hasa.gay": {
+   "name": "hasa.gay",
+   "base": "https://hasa.gay",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "hjtnt.buzz": {
+   "name": "hjtnt.buzz",
+   "base": "https://hjtnt.buzz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "hkcom.xyz": {
+   "name": "hkcom.xyz",
+   "base": "https://hkcom.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "hntaohai.xyz": {
+   "name": "hntaohai.xyz",
+   "base": "https://hntaohai.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fhntaohai.xy",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fhntaohai.xy"
+  },
+  "hnyhgl.com": {
+   "name": "hnyhgl.com",
+   "base": "https://hnyhgl.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:17+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "huajic.link": {
+   "name": "huajic.link",
+   "base": "https://huajic.link",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\" >\n    <head>\n        <meta charset=\"utf-8\"/>\n        <title>发生错误 &mdash; 滑稽场</title>\n   ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\" >\n    <head>\n        <meta charset=\"utf-8\"/>\n        <title>发生错误 &mdash; 滑稽场</title>\n   "
+  },
+  "huajic.xyz": {
+   "name": "huajic.xyz",
+   "base": "https://huajic.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "huasuyun.net": {
+   "name": "huasuyun.net",
+   "base": "https://huasuyun.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "iceyun.one": {
+   "name": "iceyun.one",
+   "base": "https://iceyun.one",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ikuuu.co": {
+   "name": "ikuuu.co",
+   "base": "https://ikuuu.co",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "ikuuu.dev": {
+   "name": "ikuuu.dev",
+   "base": "https://ikuuu.dev",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <title>iKuuuVPN最新域名 2026-09-11</title>\n    <meta http-equiv=\"Content-Type",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <title>iKuuuVPN最新域名 2026-09-11</title>\n    <meta http-equiv=\"Content-Type"
+  },
+  "ikuuu.live": {
+   "name": "ikuuu.live",
+   "base": "https://ikuuu.live",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <title>iKuuuVPN最新域名 2026-09-11</title>\n    <meta http-equiv=\"Content-Type",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <title>iKuuuVPN最新域名 2026-09-11</title>\n    <meta http-equiv=\"Content-Type"
+  },
+  "ikuuu.ltd": {
+   "name": "ikuuu.ltd",
+   "base": "https://ikuuu.ltd",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "invite.ayucloud.io": {
+   "name": "invite.ayucloud.io",
+   "base": "https://invite.ayucloud.io",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "ivpnpro.org": {
+   "name": "ivpnpro.org",
+   "base": "https://ivpnpro.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:18+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jikuaigo.com": {
+   "name": "jikuaigo.com",
+   "base": "https://jikuaigo.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jindcloud.net": {
+   "name": "jindcloud.net",
+   "base": "https://jindcloud.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:39+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jisu569.com": {
+   "name": "jisu569.com",
+   "base": "https://jisu569.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jisutizi.com": {
+   "name": "jisutizi.com",
+   "base": "https://jisutizi.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jljs.pro": {
+   "name": "jljs.pro",
+   "base": "https://jljs.pro",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "joinus.cloud": {
+   "name": "joinus.cloud",
+   "base": "https://joinus.cloud",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fjoinus.clou",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fjoinus.clou"
+  },
+  "joyssr.com": {
+   "name": "joyssr.com",
+   "base": "https://joyssr.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jsmao.net": {
+   "name": "jsmao.net",
+   "base": "https://jsmao.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:39+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jsmao.org": {
+   "name": "jsmao.org",
+   "base": "https://jsmao.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:20+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "jsmao.xyz": {
+   "name": "jsmao.xyz",
+   "base": "https://jsmao.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "jssj.cyou": {
+   "name": "jssj.cyou",
+   "base": "https://jssj.cyou",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "jssj.xyz": {
+   "name": "jssj.xyz",
+   "base": "https://jssj.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:20+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "kakaovpn.com": {
+   "name": "kakaovpn.com",
+   "base": "https://kakaovpn.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:20+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "keycat.xyz": {
+   "name": "keycat.xyz",
+   "base": "https://keycat.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:20+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "kirssr.live": {
+   "name": "kirssr.live",
+   "base": "https://kirssr.live",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:20+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "kmajsq.com": {
+   "name": "kmajsq.com",
+   "base": "https://kmajsq.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html>\n<head>\n    <meta charset=\"utf-8\">\n    <title>..</title>\n    <style>\n        .container {\n        ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html>\n<head>\n    <meta charset=\"utf-8\">\n    <title>..</title>\n    <style>\n        .container {\n        "
+  },
+  "koolink.net": {
+   "name": "koolink.net",
+   "base": "https://koolink.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ktykty.com": {
+   "name": "ktykty.com",
+   "base": "https://ktykty.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html>\n<head>\n    <meta charset=\"utf-8\">\n    <title>..</title>\n    <style>\n        .container {\n        ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html>\n<head>\n    <meta charset=\"utf-8\">\n    <title>..</title>\n    <style>\n        .container {\n        "
+  },
+  "kuailian-vpn.de": {
+   "name": "kuailian-vpn.de",
+   "base": "https://kuailian-vpn.de",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "kuaiyu2.xyz": {
+   "name": "kuaiyu2.xyz",
+   "base": "https://kuaiyu2.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:41+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "kuaiyun999.xyz": {
+   "name": "kuaiyun999.xyz",
+   "base": "https://kuaiyun999.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "laochuanzhang.top": {
+   "name": "laochuanzhang.top",
+   "base": "https://laochuanzhang.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "laov888.com": {
+   "name": "laov888.com",
+   "base": "https://laov888.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "laowuhk.xyz": {
+   "name": "laowuhk.xyz",
+   "base": "https://laowuhk.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ledlandi.com": {
+   "name": "ledlandi.com",
+   "base": "https://ledlandi.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:530)",
+   "probe": false,
+   "probe_note": "HTTP 530",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 530"
+  },
+  "light-up.cc": {
+   "name": "light-up.cc",
+   "base": "https://light-up.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, in",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, in"
+  },
+  "linkhub.asia": {
+   "name": "linkhub.asia",
+   "base": "https://linkhub.asia",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "linkhub.today": {
+   "name": "linkhub.today",
+   "base": "https://linkhub.today",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:436)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td"
+  },
+  "littleq.me": {
+   "name": "littleq.me",
+   "base": "https://littleq.me",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "littleqqq.com": {
+   "name": "littleqqq.com",
+   "base": "https://littleqqq.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "lse112233.icu": {
+   "name": "lse112233.icu",
+   "base": "https://lse112233.icu",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta content=\"width=device-width, initial-scale=1, "
+  },
+  "lse112233.ml": {
+   "name": "lse112233.ml",
+   "base": "https://lse112233.ml",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "maomi.in": {
+   "name": "maomi.in",
+   "base": "https://maomi.in",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html lang=\"en-GB\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<link rel=\"apple-touch-icon\" sizes=\"180x180\" h",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html lang=\"en-GB\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<link rel=\"apple-touch-icon\" sizes=\"180x180\" h"
+  },
+  "maoqiang.vip": {
+   "name": "maoqiang.vip",
+   "base": "https://maoqiang.vip",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "maoqiang.xyz": {
+   "name": "maoqiang.xyz",
+   "base": "https://maoqiang.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "matrixap.com": {
+   "name": "matrixap.com",
+   "base": "https://matrixap.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "miao2022.xyz": {
+   "name": "miao2022.xyz",
+   "base": "https://miao2022.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:22+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "miaomiaowu114514.xyz": {
+   "name": "miaomiaowu114514.xyz",
+   "base": "https://miaomiaowu114514.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<title>身份验证</title>\n\t<meta name=\"viewport\" content=\"width=device-width, init",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<title>身份验证</title>\n\t<meta name=\"viewport\" content=\"width=device-width, init"
+  },
+  "miku.pm": {
+   "name": "miku.pm",
+   "base": "https://miku.pm",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "mixhost.cf": {
+   "name": "mixhost.cf",
+   "base": "https://mixhost.cf",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "muguaone.com": {
+   "name": "muguaone.com",
+   "base": "https://muguaone.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Email Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "mukurl.com": {
+   "name": "mukurl.com",
+   "base": "https://mukurl.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "mukusc.com": {
+   "name": "mukusc.com",
+   "base": "https://mukusc.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "mukusd.com": {
+   "name": "mukusd.com",
+   "base": "https://mukusd.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "mukvps.com": {
+   "name": "mukvps.com",
+   "base": "https://mukvps.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "mxyssr.fun": {
+   "name": "mxyssr.fun",
+   "base": "https://mxyssr.fun",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "netpad.cloud": {
+   "name": "netpad.cloud",
+   "base": "https://netpad.cloud",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "netpad.rocks": {
+   "name": "netpad.rocks",
+   "base": "https://netpad.rocks",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "noir1216.fun": {
+   "name": "noir1216.fun",
+   "base": "https://noir1216.fun",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "noir1216.online": {
+   "name": "noir1216.online",
+   "base": "https://noir1216.online",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "nsfwcloud.com": {
+   "name": "nsfwcloud.com",
+   "base": "https://nsfwcloud.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "oceancloud.asia": {
+   "name": "oceancloud.asia",
+   "base": "https://oceancloud.asia",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "oceanss.club": {
+   "name": "oceanss.club",
+   "base": "https://oceanss.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "oceanss.lol": {
+   "name": "oceanss.lol",
+   "base": "https://oceanss.lol",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ofor.cc": {
+   "name": "ofor.cc",
+   "base": "https://ofor.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ooaa.me": {
+   "name": "ooaa.me",
+   "base": "https://ooaa.me",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ooaady.com": {
+   "name": "ooaady.com",
+   "base": "https://ooaady.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "oxopron.top": {
+   "name": "oxopron.top",
+   "base": "https://oxopron.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邀请)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "paimon.cc": {
+   "name": "paimon.cc",
+   "base": "https://paimon.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:43+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "panel.testred.xyz": {
+   "name": "panel.testred.xyz",
+   "base": "https://panel.testred.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html lang=\"en\" >\n    <head>\n        <meta charset=\"utf-8\"/>\n        <title>发生错误 &mdash; 下北沢红茶馆</title>\n",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html lang=\"en\" >\n    <head>\n        <meta charset=\"utf-8\"/>\n        <title>发生错误 &mdash; 下北沢红茶馆</title>\n"
+  },
+  "physicxx.com": {
+   "name": "physicxx.com",
+   "base": "https://physicxx.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "pilor.net": {
+   "name": "pilor.net",
+   "base": "https://pilor.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "pixiv.digital": {
+   "name": "pixiv.digital",
+   "base": "https://pixiv.digital",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "pluto.aaxc.club": {
+   "name": "pluto.aaxc.club",
+   "base": "https://pluto.aaxc.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "powa.ink": {
+   "name": "powa.ink",
+   "base": "https://powa.ink",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "pucloud.live": {
+   "name": "pucloud.live",
+   "base": "https://pucloud.live",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:23+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "pupucloud.live": {
+   "name": "pupucloud.live",
+   "base": "https://pupucloud.live",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:44+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "pupuup.tools": {
+   "name": "pupuup.tools",
+   "base": "https://pupuup.tools",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "purefast.net": {
+   "name": "purefast.net",
+   "base": "https://purefast.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "pwjsq.asia": {
+   "name": "pwjsq.asia",
+   "base": "https://pwjsq.asia",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "q.92cloud.club": {
+   "name": "q.92cloud.club",
+   "base": "https://q.92cloud.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "q.92vpn.co": {
+   "name": "q.92vpn.co",
+   "base": "https://q.92vpn.co",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "qtycloud.xyz": {
+   "name": "qtycloud.xyz",
+   "base": "https://qtycloud.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html lang=\"en-us\" q:render=\"ssr\" q:route=\"/\" q:container=\"paused\" q:version=\"1.20.5-dev+06e67c2\" q:base=",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html lang=\"en-us\" q:render=\"ssr\" q:route=\"/\" q:container=\"paused\" q:version=\"1.20.5-dev+06e67c2\" q:base="
+  },
+  "rabbitairlines.com": {
+   "name": "rabbitairlines.com",
+   "base": "https://rabbitairlines.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "raycloud.icu": {
+   "name": "raycloud.icu",
+   "base": "https://raycloud.icu",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "relx.host": {
+   "name": "relx.host",
+   "base": "https://relx.host",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "riyumi.xyz": {
+   "name": "riyumi.xyz",
+   "base": "https://riyumi.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:436)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td"
+  },
+  "savier.club": {
+   "name": "savier.club",
+   "base": "https://savier.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Email Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "savier.xyz": {
+   "name": "savier.xyz",
+   "base": "https://savier.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "savier168.xyz": {
+   "name": "savier168.xyz",
+   "base": "https://savier168.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "shangwangke.org": {
+   "name": "shangwangke.org",
+   "base": "https://shangwangke.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "share.ayucloud.io": {
+   "name": "share.ayucloud.io",
+   "base": "https://share.ayucloud.io",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "situcloud.ml": {
+   "name": "situcloud.ml",
+   "base": "https://situcloud.ml",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:24+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "sjys6.com": {
+   "name": "sjys6.com",
+   "base": "https://sjys6.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "<!doctype html>\n<html lang=\"zh-CN\" data-theme=\"light\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"widt",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html>\n<html lang=\"zh-CN\" data-theme=\"light\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"widt"
+  },
+  "soulss.cloud": {
+   "name": "soulss.cloud",
+   "base": "https://soulss.cloud",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "speedsocks.xyz": {
+   "name": "speedsocks.xyz",
+   "base": "https://speedsocks.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:436)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6Td"
+  },
+  "srg.bar": {
+   "name": "srg.bar",
+   "base": "https://srg.bar",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "srk.bar": {
+   "name": "srk.bar",
+   "base": "https://srk.bar",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ss.abab.link": {
+   "name": "ss.abab.link",
+   "base": "https://ss.abab.link",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Email Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ss.nanlili.com": {
+   "name": "ss.nanlili.com",
+   "base": "https://ss.nanlili.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邀请)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ss.yunyunyun.top": {
+   "name": "ss.yunyunyun.top",
+   "base": "https://ss.yunyunyun.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:25+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邀请)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "sspans.com": {
+   "name": "sspans.com",
+   "base": "https://sspans.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ssr012.xyz": {
+   "name": "ssr012.xyz",
+   "base": "https://ssr012.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ssr016.xyz": {
+   "name": "ssr016.xyz",
+   "base": "https://ssr016.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "stconnect.net": {
+   "name": "stconnect.net",
+   "base": "https://stconnect.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "suwebrocket.club": {
+   "name": "suwebrocket.club",
+   "base": "https://suwebrocket.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Email Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "taiyun.cc": {
+   "name": "taiyun.cc",
+   "base": "https://taiyun.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:521)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "tanjirou.xyz": {
+   "name": "tanjirou.xyz",
+   "base": "https://tanjirou.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "tgzm.xyz": {
+   "name": "tgzm.xyz",
+   "base": "https://tgzm.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "tianhang.shop": {
+   "name": "tianhang.shop",
+   "base": "https://tianhang.shop",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 468",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 468"
+  },
+  "tikfk.com": {
+   "name": "tikfk.com",
+   "base": "https://tikfk.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "tiramisu.link": {
+   "name": "tiramisu.link",
+   "base": "https://tiramisu.link",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "tiyunzong.cloud": {
+   "name": "tiyunzong.cloud",
+   "base": "https://tiyunzong.cloud",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "topssr.top": {
+   "name": "topssr.top",
+   "base": "https://topssr.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "tudouvp.club": {
+   "name": "tudouvp.club",
+   "base": "https://tudouvp.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "tudouvp.top": {
+   "name": "tudouvp.top",
+   "base": "https://tudouvp.top",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "turbolink.xyz": {
+   "name": "turbolink.xyz",
+   "base": "https://turbolink.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:27+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "u.vpork.com": {
+   "name": "u.vpork.com",
+   "base": "https://u.vpork.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "ufox.me": {
+   "name": "ufox.me",
+   "base": "https://ufox.me",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "umsitio.com": {
+   "name": "umsitio.com",
+   "base": "https://umsitio.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:26+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "v2ray.mom": {
+   "name": "v2ray.mom",
+   "base": "https://v2ray.mom",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:27+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 404",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 404"
+  },
+  "vfentou.com": {
+   "name": "vfentou.com",
+   "base": "https://vfentou.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:36+00:00",
+   "status": "failed",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": true,
+   "probe_note": "{\"ret\":-1}",
+   "node_count": 0,
+   "link_count": 0,
+   "protocols": {},
+   "registered": true,
+   "email_domain": "icandoit.eu.org",
+   "email_provider": "CF",
+   "plan": "A",
+   "note": "登录成功但无可用节点（可能无试用流量）"
+  },
+  "vhwke.com": {
+   "name": "vhwke.com",
+   "base": "https://vhwke.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:27+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "vpn200.net": {
+   "name": "vpn200.net",
+   "base": "https://vpn200.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:27+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "vtol.pw": {
+   "name": "vtol.pw",
+   "base": "https://vtol.pw",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:27+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "wangmen.xyz": {
+   "name": "wangmen.xyz",
+   "base": "https://wangmen.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:27+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "wangpengfei.xyz": {
+   "name": "wangpengfei.xyz",
+   "base": "https://wangpengfei.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:27+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fwangpengfei",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fwangpengfei"
+  },
+  "weilan.app": {
+   "name": "weilan.app",
+   "base": "https://weilan.app",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:28+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"referrer\" content=\"no-referrer\"><meta name=\"viewport\" conte",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"referrer\" content=\"no-referrer\"><meta name=\"viewport\" conte"
+  },
+  "weixiaojiasu.xyz": {
+   "name": "weixiaojiasu.xyz",
+   "base": "https://weixiaojiasu.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:28+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "wjn13.com": {
+   "name": "wjn13.com",
+   "base": "https://wjn13.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:28+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "限制注册(邮箱)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "woc666.com": {
+   "name": "woc666.com",
+   "base": "https://woc666.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:48+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "wocaovee.xyz": {
+   "name": "wocaovee.xyz",
+   "base": "https://wocaovee.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "wol.company": {
+   "name": "wol.company",
+   "base": "https://wol.company",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:522)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "wolaile.icu": {
+   "name": "wolaile.icu",
+   "base": "https://wolaile.icu",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "worldnod.com": {
+   "name": "worldnod.com",
+   "base": "https://worldnod.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "wssss.shop": {
+   "name": "wssss.shop",
+   "base": "https://wssss.shop",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "wwa.qtycloud.xyz": {
+   "name": "wwa.qtycloud.xyz",
+   "base": "https://wwa.qtycloud.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html><html lang=\"en-us\" q:render=\"ssr\" q:route=\"/\" q:container=\"paused\" q:version=\"1.20.5-dev+06e67c2\" q:base=",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html><html lang=\"en-us\" q:render=\"ssr\" q:route=\"/\" q:container=\"paused\" q:version=\"1.20.5-dev+06e67c2\" q:base="
+  },
+  "xfjsq.shop": {
+   "name": "xfjsq.shop",
+   "base": "https://xfjsq.shop",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:24:14+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xhxjsq.com": {
+   "name": "xhxjsq.com",
+   "base": "https://xhxjsq.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Email Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xiaobai.network": {
+   "name": "xiaobai.network",
+   "base": "https://xiaobai.network",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xiaodeng.pro": {
+   "name": "xiaodeng.pro",
+   "base": "https://xiaodeng.pro",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xiaoliebao.xyz": {
+   "name": "xiaoliebao.xyz",
+   "base": "https://xiaoliebao.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xixi55.net": {
+   "name": "xixi55.net",
+   "base": "https://xixi55.net",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "xjycloud.org": {
+   "name": "xjycloud.org",
+   "base": "https://xjycloud.org",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xmrth.com": {
+   "name": "xmrth.com",
+   "base": "https://xmrth.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:34+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "probe": false,
+   "probe_note": "HTTP 403",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 403"
+  },
+  "xmrth.vip": {
+   "name": "xmrth.vip",
+   "base": "https://xmrth.vip",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:35+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 468",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 468"
+  },
+  "xport.cc": {
+   "name": "xport.cc",
+   "base": "https://xport.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:35+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xtspeeder.com": {
+   "name": "xtspeeder.com",
+   "base": "https://xtspeeder.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:55+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xxuan1.icu": {
+   "name": "xxuan1.icu",
+   "base": "https://xxuan1.icu",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:36+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xxuan2.icu": {
+   "name": "xxuan2.icu",
+   "base": "https://xxuan2.icu",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:36+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xxuan3.icu": {
+   "name": "xxuan3.icu",
+   "base": "https://xxuan3.icu",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:36+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "xyss.cc": {
+   "name": "xyss.cc",
+   "base": "https://xyss.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:38+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\r\n<html>\r\n\r\n<head>\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\r\n    <meta ",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\r\n<html>\r\n\r\n<head>\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\r\n    <meta "
+  },
+  "xyss.xyz": {
+   "name": "xyss.xyz",
+   "base": "https://xyss.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:36+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "GeeTest Validation",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "yesdaddy.win": {
+   "name": "yesdaddy.win",
+   "base": "https://yesdaddy.win",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:37+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "yuejisu.cc": {
+   "name": "yuejisu.cc",
+   "base": "https://yuejisu.cc",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:37+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "yunyunyun.date": {
+   "name": "yunyunyun.date",
+   "base": "https://yunyunyun.date",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:37+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "Normal",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "zc001.xyz": {
+   "name": "zc001.xyz",
+   "base": "https://zc001.xyz",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:57+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "zcssr.com": {
+   "name": "zcssr.com",
+   "base": "https://zcssr.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:37+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "<!DOCTYPE html>\n<html\n  lang=\"en\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  data-a11",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: <!DOCTYPE html>\n<html\n  lang=\"en\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  data-a11"
+  },
+  "zifaner.com": {
+   "name": "zifaner.com",
+   "base": "https://zifaner.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:53+00:00",
+   "status": "failed",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": true,
+   "probe_note": "{\"ret\":-1}",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": "gmail.",
+   "note": "邮箱验证码已收到，但注册被拒"
+  },
+  "znet-client.club": {
+   "name": "znet-client.club",
+   "base": "https://znet-client.club",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:39+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "拒绝注册",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
+  },
+  "zzkayun.com": {
+   "name": "zzkayun.com",
+   "base": "https://zzkayun.com",
+   "sources": [
+    "sspanel-mining-remote-union"
+   ],
+   "first_seen": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:23:39+00:00",
+   "status": "excluded",
+   "sspanel_mining_label": "危险通信(HTTP)",
+   "probe": false,
+   "probe_note": "HTTP 0",
+   "node_count": null,
+   "link_count": null,
+   "protocols": null,
+   "email_provider": null,
+   "note": "非 SSPanel vue 版: HTTP 0"
   }
  },
  "whitelist": [
@@ -9366,7 +14563,6 @@
   "huojian888.xyz",
   "huojian999.xyz",
   "linbei.net",
-  "user.huojian999.com",
   "yiyo.io"
  ]
 }
