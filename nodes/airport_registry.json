@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T07:24:53+00:00",
+ "updated_at": "2026-12-31T07:34:40+00:00",
  "sources": {
   "builtin": {
-   "fetched_at": "2026-12-31T07:22:49+00:00",
+   "fetched_at": "2026-12-31T07:33:33+00:00",
    "domains": [
     "heduian.my"
    ],
    "builtin": true
   },
   "jichang-tuijian": {
-   "fetched_at": "2026-12-31T07:22:51+00:00",
+   "fetched_at": "2026-12-31T07:33:36+00:00",
    "domains": [
     "a05.fcvipaffa08.cc",
     "b8cfff2a4jquxdbmwbaj.wgetcloud.org",
@@ -60,7 +60,7 @@
    "csv": ""
   },
   "cheap-airports": {
-   "fetched_at": "2026-12-31T07:22:52+00:00",
+   "fetched_at": "2026-12-31T07:33:38+00:00",
    "domains": [
     "154.36.174.92:4433",
     "app.yue.to",
@@ -73,7 +73,7 @@
    "csv": ""
   },
   "vpn-deep-test": {
-   "fetched_at": "2026-12-31T07:22:54+00:00",
+   "fetched_at": "2026-12-31T07:33:39+00:00",
    "domains": [
     "j05.tbcache.us",
     "xn--mes358a9urctx.com"
@@ -82,7 +82,7 @@
    "csv": ""
   },
   "airport-recommendations-2026": {
-   "fetched_at": "2026-12-31T07:23:04+00:00",
+   "fetched_at": "2026-12-31T07:33:51+00:00",
    "domains": [
     "01.yuzoucloud.cc",
     "1.xn--66tw07h.com",
@@ -116,7 +116,6 @@
     "flafflnk01.flaff9.cc",
     "go.nicecc.cc",
     "happyvless.com",
-    "hyy.52kok.cn",
     "in.mesl.cloud",
     "lajiaoyun.xyz",
     "lm.civetxx.cfd",
@@ -135,7 +134,7 @@
    "csv": ""
   },
   "telegram-group": {
-   "fetched_at": "2026-12-31T07:23:04+00:00",
+   "fetched_at": "2026-12-31T07:33:51+00:00",
    "domains": [
     "accboy9tgge.acceboy.com",
     "blog.rawstack.co",
@@ -151,7 +150,7 @@
    "csv": ""
   },
   "sspanel-mining": {
-   "fetched_at": "2026-12-31T07:23:04+00:00",
+   "fetched_at": "2026-12-31T07:33:51+00:00",
    "domains": [
     "amatrixap.com",
     "anegg.win",
@@ -179,10 +178,10 @@
     "yiyo.io"
    ],
    "kind": "sspanel-csv-latest",
-   "csv": "mining_2026-12-31 15-22-48.csv"
+   "csv": "mining_2026-12-31 15-33-32.csv"
   },
   "sspanel-mining-remote-union": {
-   "fetched_at": "2026-12-31T07:23:11+00:00",
+   "fetched_at": "2026-12-31T07:33:58+00:00",
    "domains": [
     "1.mjjspeed.com",
     "10cloud.xyz",
@@ -599,7 +598,7 @@
    "files": 881
   },
   "local-classifier-union": {
-   "fetched_at": "2026-12-31T07:23:11+00:00",
+   "fetched_at": "2026-12-31T07:33:58+00:00",
    "domains": [
     "1.mjjspeed.com",
     "11v.io",
@@ -759,10 +758,10 @@
     "znetvpn.xyz"
    ],
    "kind": "local-sspanel-csv-union",
-   "files": 260
+   "files": 261
   },
   "hwanz-airports": {
-   "fetched_at": "2026-12-31T07:23:11+00:00",
+   "fetched_at": "2026-12-31T07:33:58+00:00",
    "domains": [
     "1.2beibei.com",
     "222.boostnet3.com",
@@ -795,10 +794,10 @@
     "zhu.haita.io"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-22-48.csv"
+   "csv": "mining_2026-12-31 15-33-32.csv"
   },
   "nigewen-airports": {
-   "fetched_at": "2026-12-31T07:23:11+00:00",
+   "fetched_at": "2026-12-31T07:33:58+00:00",
    "domains": [
     "feimiaoyun.xyz",
     "fmyun.top",
@@ -814,29 +813,29 @@
     "xnyun.wiki"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-22-48.csv"
+   "csv": "mining_2026-12-31 15-33-32.csv"
   },
   "vpn-proxy-bot-airports": {
-   "fetched_at": "2026-12-31T07:23:11+00:00",
+   "fetched_at": "2026-12-31T07:33:58+00:00",
    "domains": [
     "cjmy.xyz",
     "zutizi.com"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-22-48.csv"
+   "csv": "mining_2026-12-31 15-33-32.csv"
   },
   "songwenquan-airports": {
-   "fetched_at": "2026-12-31T07:23:11+00:00",
+   "fetched_at": "2026-12-31T07:33:59+00:00",
    "domains": [
     "dwz.zzmy.dpdns.org",
     "jc.bb6.cc.cd",
     "jc.zzmy.dpdns.org"
    ],
    "kind": "markdown-with-code",
-   "csv": "mining_2026-12-31 15-22-48.csv"
+   "csv": "mining_2026-12-31 15-33-32.csv"
   },
   "github-search-airports": {
-   "fetched_at": "2026-12-31T07:23:13+00:00",
+   "fetched_at": "2026-12-31T07:34:00+00:00",
    "domains": [
     "127.0.0.1:8787",
     "157.230.57.119:8888",
@@ -1840,13 +1839,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:23:15+00:00",
+   "last_scanned": "2026-12-31T07:34:04+00:00",
    "status": "qualified",
    "sspanel_mining_label": "Email Validation",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 39,
-   "link_count": 39,
+   "link_count": 0,
    "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
@@ -1854,7 +1853,11 @@
    "plan": "A",
    "protocols": {
     "hysteria2": 39
-   }
+   },
+   "usable_link_count": 0,
+   "verified_total": 39,
+   "verified_at": "2026-12-31T07:35:00.149801+00:00",
+   "verified_protocols": {}
   },
   "cv2.fun": {
    "name": "cv2.fun",
@@ -1919,13 +1922,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:23:19+00:00",
+   "last_scanned": "2026-12-31T07:34:07+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 40,
-   "link_count": 40,
+   "link_count": 0,
    "note": "复用持久账号登录 (mail126)",
    "registered": true,
    "email_domain": "126.com",
@@ -1933,7 +1936,11 @@
    "plan": "A",
    "protocols": {
     "vmess": 40
-   }
+   },
+   "usable_link_count": 0,
+   "verified_total": 40,
+   "verified_at": "2026-12-31T07:35:46.362439+00:00",
+   "verified_protocols": {}
   },
   "flexline.xyz": {
    "name": "flexline.xyz",
@@ -2016,13 +2023,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "last_scanned": "2026-12-31T07:34:08+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 196,
-   "link_count": 196,
+   "link_count": 66,
    "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
@@ -2030,6 +2037,12 @@
    "plan": "A",
    "protocols": {
     "vmess": 196
+   },
+   "usable_link_count": 66,
+   "verified_total": 196,
+   "verified_at": "2026-12-31T07:37:05.934456+00:00",
+   "verified_protocols": {
+    "vmess": 66
    }
   },
   "huojian999.xyz": {
@@ -2041,13 +2054,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:23:21+00:00",
+   "last_scanned": "2026-12-31T07:34:08+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 196,
-   "link_count": 196,
+   "link_count": 66,
    "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
@@ -2055,6 +2068,12 @@
    "plan": "A",
    "protocols": {
     "vmess": 196
+   },
+   "usable_link_count": 66,
+   "verified_total": 196,
+   "verified_at": "2026-12-31T07:38:25.891234+00:00",
+   "verified_protocols": {
+    "vmess": 66
    }
   },
   "hyss.org": {
@@ -2138,13 +2157,13 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:23:16+00:00",
+   "last_scanned": "2026-12-31T07:34:03+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
    "node_count": 22,
-   "link_count": 22,
+   "link_count": 0,
    "note": "复用持久账号登录 (gmail.)",
    "registered": true,
    "email_domain": "gmail.com",
@@ -2153,7 +2172,11 @@
    "protocols": {
     "vmess": 21,
     "hysteria2": 1
-   }
+   },
+   "usable_link_count": 0,
+   "verified_total": 22,
+   "verified_at": "2026-12-31T07:38:40.936077+00:00",
+   "verified_protocols": {}
   },
   "luckyant.xyz": {
    "name": "luckyant.xyz",
@@ -2419,19 +2442,27 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:23:19+00:00",
-   "status": "failed",
+   "last_scanned": "2026-12-31T07:34:08+00:00",
+   "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
-   "node_count": null,
-   "link_count": null,
-   "note": "发送邮箱验证码失败: /auth/send: 非 JSON; /auth/email/verify/1: 邮箱地址格式不正确; /auth/email/verify/2: 邮箱地址格式不正确",
-   "email_provider": "gmail+",
+   "node_count": 196,
+   "link_count": 66,
+   "note": "复用持久账号登录 (mail126)",
+   "email_provider": "mail126",
    "registered": true,
    "email_domain": "126.com",
    "plan": "A",
-   "protocols": null
+   "protocols": {
+    "vmess": 196
+   },
+   "usable_link_count": 66,
+   "verified_total": 196,
+   "verified_at": "2026-12-31T07:40:00.751668+00:00",
+   "verified_protocols": {
+    "vmess": 66
+   }
   },
   "vjth.de": {
    "name": "vjth.de",
@@ -2554,7 +2585,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-08-28T03:07:10+00:00",
-   "last_scanned": "2026-12-31T07:23:13+00:00",
+   "last_scanned": "2026-12-31T07:34:01+00:00",
    "status": "qualified",
    "sspanel_mining_label": "限制注册(邮箱)",
    "probe": true,
@@ -2567,6 +2598,12 @@
    "email_provider": null,
    "plan": "A",
    "protocols": {
+    "anytls": 30
+   },
+   "usable_link_count": 30,
+   "verified_total": 30,
+   "verified_at": "2026-12-31T07:40:12.046683+00:00",
+   "verified_protocols": {
     "anytls": 30
    }
   },
@@ -3532,7 +3569,7 @@
     "vpn-deep-test"
    ],
    "first_seen": "2026-12-28T22:55:04+00:00",
-   "last_scanned": "2026-12-31T07:24:53+00:00",
+   "last_scanned": "2026-12-31T07:34:39+00:00",
    "status": "failed",
    "probe": true,
    "probe_note": "{\"ret\":-1}",
@@ -4657,7 +4694,7 @@
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:07:38+00:00",
    "status": "excluded",
-   "sspanel_mining_label": "拒绝注册",
+   "sspanel_mining_label": "请求异常(ERROR:302)",
    "probe": false,
    "probe_note": "HTTP 0",
    "node_count": null,
@@ -5323,7 +5360,7 @@
    "first_seen": "2026-12-30T08:07:34+00:00",
    "last_scanned": "2026-12-30T08:08:03+00:00",
    "status": "excluded",
-   "sspanel_mining_label": "请求异常(ERROR:403)",
+   "sspanel_mining_label": "请求异常(ERROR:404)",
    "probe": false,
    "probe_note": "HTTP 0",
    "node_count": null,
@@ -5915,7 +5952,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T07:23:37+00:00",
+   "last_scanned": "2026-12-31T07:34:13+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -6420,7 +6457,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-30T08:07:34+00:00",
-   "last_scanned": "2026-12-31T07:23:45+00:00",
+   "last_scanned": "2026-12-31T07:34:08+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -13840,7 +13877,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-31T07:23:13+00:00",
-   "last_scanned": "2026-12-31T07:23:36+00:00",
+   "last_scanned": "2026-12-31T07:34:02+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -13852,7 +13889,7 @@
    "email_domain": "icandoit.eu.org",
    "email_provider": "CF",
    "plan": "A",
-   "note": "登录成功但无可用节点（可能无试用流量）"
+   "note": "持久账号登录成功，但无可用节点 (CF)"
   },
   "vhwke.com": {
    "name": "vhwke.com",
@@ -14509,7 +14546,7 @@
     "sspanel-mining-remote-union"
    ],
    "first_seen": "2026-12-31T07:23:13+00:00",
-   "last_scanned": "2026-12-31T07:23:53+00:00",
+   "last_scanned": "2026-12-31T07:34:13+00:00",
    "status": "failed",
    "sspanel_mining_label": "拒绝注册",
    "probe": true,
@@ -14563,6 +14600,7 @@
   "huojian888.xyz",
   "huojian999.xyz",
   "linbei.net",
+  "user.huojian999.com",
   "yiyo.io"
  ]
 }

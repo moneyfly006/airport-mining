@@ -1,0 +1,57 @@
+{
+ "verified_at": "2026-12-31T07:40:12.057838+00:00",
+ "total": 719,
+ "usable": 228,
+ "sites": [
+  {
+   "domain": "bgpnet.org",
+   "total": 39,
+   "usable": 0,
+   "protocols": {}
+  },
+  {
+   "domain": "easier.site",
+   "total": 40,
+   "usable": 0,
+   "protocols": {}
+  },
+  {
+   "domain": "huojian888.xyz",
+   "total": 196,
+   "usable": 66,
+   "protocols": {
+    "vmess": 66
+   }
+  },
+  {
+   "domain": "huojian999.xyz",
+   "total": 196,
+   "usable": 66,
+   "protocols": {
+    "vmess": 66
+   }
+  },
+  {
+   "domain": "linbei.net",
+   "total": 22,
+   "usable": 0,
+   "protocols": {}
+  },
+  {
+   "domain": "user.huojian999.com",
+   "total": 196,
+   "usable": 66,
+   "protocols": {
+    "vmess": 66
+   }
+  },
+  {
+   "domain": "yiyo.io",
+   "total": 30,
+   "usable": 30,
+   "protocols": {
+    "anytls": 30
+   }
+  }
+ ]
+}
