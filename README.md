@@ -32,6 +32,7 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 │     - 邮箱验证码：/auth/send 或                 │
 │       /auth/email/verify/1|2                    │
 │  4. 产出 nodes/scan_*_nodes.txt + registry      │
+│  5. sing-box 真连验活，只保留可用节点           │
 └────────────────────────────────────────────┘
 ```
 
@@ -66,6 +67,7 @@ SSPanel 机场列表采集 + 分类 + 节点获取（一体化）
 - `src/database/sspanel_hosts/classifier/mining_*.csv` — 采集分类快照（自动更新）
 - `scripts/collect_airports.py` — 聚合 + 来源解析 + 增量对比 + 并发扫描（核心）
 - `scripts/scan_sspanel_airports.py` — 单机场扫描（探测/已有账号/邮箱注册/解析）
+- `scripts/verify_nodes.py` / `_singbox_verify.py` — sing-box 节点验活并过滤 dead 节点
 - `scripts/fetch_heduian.py` — SSPanel `getnodelist` 节点解析；自动识别 VMess / VLESS / Trojan / Shadowsocks / Hysteria2 / AnyTLS / TUIC
 - `scripts/_cf_mail.py` / `_cf_mail_register.py` — CF 邮箱（KV 直读）收码
 - `scripts/_gmail_register.py` — Gmail 点号/加号别名 + IMAP 收码
@@ -157,8 +159,9 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 需要特别注意：registry 的 `qualified` 只表示“能注册/登录并拉到节点列表”，
 **不等于节点可连**。例如 `bgpnet.org` 的 39 条 Hysteria2 节点域名
 `311xx tj.oocnodebgp.com` 全部 NXDOMAIN、4 条 `1.1.1.1` 是占位，
-`eplcgame.com` 也不解析。`airport-mining` 后续应接入 sing-box 验活后再写
-`nodes/`，否则会把 dead 节点当成可用节点。
+`eplcgame.com` 也不解析。工作流现在会在提交前运行 `verify_nodes.py`：用
+sing-box 1.14.9 对每个 node 文件逐条真连，只保留能访问 `api.ipify.org` 的链接，
+并写入 `usable_link_count` / `verified_at` / `nodes/verify_report.json`。
 
 ## License
 
