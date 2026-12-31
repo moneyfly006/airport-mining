@@ -46,6 +46,13 @@ def test_vmess_relay_is_not_misclassified_as_anytls():
     assert cfg["net"] == "ws"
 
 
+def test_vmess_port_trailing_comma():
+    server = "aaa.com;13555;0;ws;;path=/anytls|host=main.akmdd.asia|outside_port=13555,"
+    link = _link(server, type=11)
+    cfg = json.loads(base64.b64decode(link[8:]))
+    assert cfg["port"] == "13555"
+
+
 def test_vmess_tls_keeps_sni_and_host():
     server = "vm.example.com;443;0;ws;tls;;path=/ws|host=cdn.example.com|sni=cdn.example.com"
     link = _link(server, type=11)
@@ -84,6 +91,20 @@ def test_hysteria2():
         type=5,
     )
     assert link.startswith("hysteria2://")
+
+
+def test_hysteria2_port_hash_host_sni():
+    """SSPanel Hy2: port=外部端口#内部端口|host=SNI; old code put # into the URI."""
+    link = _link("1.1.1.1;port=31123#31123|host=eplcgame.com&obfs_password=k", type=5)
+    assert link.startswith("hysteria2://k@1.1.1.1:31123?")
+    assert "sni=eplcgame.com" in link
+    assert "#t" in link
+    assert "31123#31123" not in link
+
+    link2 = _link("tw.easylink1.com;port=13078#10550|host=hk.aaa.com&obfs_password=k", type=5)
+    assert link2.startswith("hysteria2://k@tw.easylink1.com:13078?")
+    assert "sni=hk.aaa.com" in link2
+    assert "13078#10550" not in link2
 
 
 def test_shadowsocks():

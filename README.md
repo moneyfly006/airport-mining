@@ -124,6 +124,25 @@ catch-all 到其它脚本，否则会抢走面板的收信路由。
 - 站点状态会波动：例如 paofu.cloud 在触发运行中返回 HTTP 404 被排除，
   下一轮若恢复且再次进入候选，仍会重新扫描
 
+## 节点可用性验证（2026-12-31）
+
+用 sing-box 1.14.9 对当前 523 条节点做真连接测试（每条节点独立本地 HTTP 入站，
+请求 `api.ipify.org` 成功才算可用）：
+
+- `yiyo.io`: 30/30
+- `huojian999.xyz`: 58/196
+- `user.huojian999.com`: 58/196
+- `easier.site`: 0/40
+- `linbei.net`: 0/22
+- `bgpnet.org`: 0/39
+- 合计：116/523
+
+需要特别注意：registry 的 `qualified` 只表示“能注册/登录并拉到节点列表”，
+**不等于节点可连**。例如 `bgpnet.org` 的 39 条 Hysteria2 节点域名
+`311xx tj.oocnodebgp.com` 全部 NXDOMAIN、4 条 `1.1.1.1` 是占位，
+`eplcgame.com` 也不解析。`airport-mining` 后续应接入 sing-box 验活后再写
+`nodes/`，否则会把 dead 节点当成可用节点。
+
 ## License
 
 [MPL-2.0](LICENSE)（继承 sspanel-mining）

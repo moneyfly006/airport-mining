@@ -123,6 +123,14 @@ _NODE_TYPE_PROTOCOLS = {
 }
 
 
+def _numeric_port(value: Any) -> str:
+    """Port values from SSPanel occasionally carry trailing commas/extra fields."""
+    text = str(value or "").strip()
+    for sep in (",", "|", "#", ";", " "):
+        text = text.split(sep, 1)[0]
+    return text.strip()
+
+
 def _pipe_params(raw: str) -> dict[str, str]:
     """Parse the `|` / `;` options after the 5th semicolon of a V2Ray node."""
     parts = raw.split(";")
@@ -234,9 +242,7 @@ def v2ray_link(node: dict[str, Any], user: dict[str, Any], protocol: str = "vmes
         params.get("relayserver") or params.get("relay_server")
         or params.get("relayServer") or server
     ).strip()
-    final_port = str(
-        params.get("outside_port") or params.get("port") or port
-    ).strip()
+    final_port = _numeric_port(params.get("outside_port") or params.get("port") or port)
     security = str(params.get("security") or "").strip().lower()
     pbk = str(params.get("pbk") or params.get("publicKey") or "").strip()
     sid = str(params.get("sid") or params.get("shortId") or "").strip()
@@ -389,7 +395,7 @@ def tuic_link(node: dict[str, Any], user: dict[str, Any]) -> str:
     host, _, _ = raw.partition(";")
     host = host.strip()
     params = _raw_params(raw)
-    port = str(params.get("outside_port") or params.get("port") or "").strip()
+    port = _numeric_port(params.get("outside_port") or params.get("port") or "")
     uuid = str(user.get("uuid") or "").strip()
     password = str(user.get("passwd") or "").strip()
     if not (host and port and uuid and password):
@@ -429,7 +435,17 @@ def hysteria2_link(node: dict[str, Any], user: dict[str, Any]) -> str:
             if "=" in item:
                 key, value = item.split("=", 1)
                 params[key] = value
-    port = params.get("port", "")
+    port_value = params.get("port", "")
+    # SSPanel 的 Hy2 节点: port=外部端口#内部端口|host=SNI
+    port = _numeric_port(port_value.split("#", 1)[0])
+    extra = port_value.split("#", 1)[1] if "#" in port_value else ""
+    host = ""
+    for item in extra.split("|"):
+        if "=" in item:
+            key, value = item.split("=", 1)
+            if key.strip().lower() in ("host", "sni", "servername"):
+                host = value.strip()
+    host = host or params.get("host") or params.get("sni") or params.get("serverName") or ""
     obfs = params.get("obfs", "")
     obfs_password = params.get("obfs_password", params.get("obfs-password", ""))
     if not (server and port):
@@ -445,8 +461,8 @@ def hysteria2_link(node: dict[str, Any], user: dict[str, Any]) -> str:
     for key in ("upmbps", "downmbps"):
         if params.get(key):
             query[key] = params[key]
-    if params.get("sni") or params.get("serverName"):
-        query["sni"] = params.get("sni") or params.get("serverName") or ""
+    if host:
+        query["sni"] = host
     query_str = urllib.parse.urlencode({k: v for k, v in query.items() if v})
     suffix = f"?{query_str}" if query_str else ""
     return f"hysteria2://{urllib.parse.quote(auth, safe='')}@{server}:{port}{suffix}#{quote_tag(node.get('name', ''))}"
@@ -481,7 +497,7 @@ def anytls_link(node: dict[str, Any], user: dict[str, Any]) -> str:
             key, value = part.split("=", 1)
             params[key.strip()] = value.strip()
     try:
-        port = int(params.get("outside_port") or params.get("port") or 443)
+        port = int(_numeric_port(params.get("outside_port") or params.get("port") or 443))
     except (TypeError, ValueError):
         return ""
     password = str(user.get("uuid") or user.get("passwd") or "").strip()
