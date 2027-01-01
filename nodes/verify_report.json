@@ -1,6 +1,6 @@
 {
- "verified_at": "2027-01-01T07:42:43.628265+00:00",
- "total": 719,
+ "verified_at": "2027-01-01T20:33:37.179199+00:00",
+ "total": 720,
  "usable": 30,
  "sites": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "domain": "easier.site",
-   "total": 41,
+   "total": 42,
    "usable": 0,
    "protocols": {}
   },
